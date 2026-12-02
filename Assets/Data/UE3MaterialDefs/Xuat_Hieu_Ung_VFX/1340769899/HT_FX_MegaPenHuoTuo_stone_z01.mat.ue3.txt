@@ -1,0 +1,2 @@
+Diffuse=megaliekongzuo_magma_z01
+Opacity=T_FX_zhucheng_shuimian

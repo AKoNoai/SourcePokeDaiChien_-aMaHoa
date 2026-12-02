@@ -1,0 +1,618 @@
+fileFormatVersion: 2
+guid: 64d3b52783c65651883d087502705306
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 41776517170402048
+    second: Dongtaitouxiang_suoluoyake_00
+  - first:
+      213: 50293351185840812
+    second: Dongtaitouxiang_suoluoyake_01
+  - first:
+      213: 55447447033660586
+    second: Dongtaitouxiang_suoluoyake_02
+  - first:
+      213: 5711224474005559
+    second: Dongtaitouxiang_suoluoyake_03
+  - first:
+      213: 49371906703941593
+    second: Dongtaitouxiang_suoluoyake_04
+  - first:
+      213: 43589746785116251
+    second: Dongtaitouxiang_suoluoyake_05
+  - first:
+      213: 6261652392787571
+    second: Dongtaitouxiang_suoluoyake_06
+  - first:
+      213: 17216906803847327
+    second: Dongtaitouxiang_suoluoyake_07
+  - first:
+      213: 17268216011831550
+    second: Dongtaitouxiang_suoluoyake_08
+  - first:
+      213: 25069275307841631
+    second: Dongtaitouxiang_suoluoyake_09
+  - first:
+      213: 21199229628004234
+    second: Dongtaitouxiang_suoluoyake_10
+  - first:
+      213: 49875571244698204
+    second: Dongtaitouxiang_suoluoyake_11
+  - first:
+      213: 41896498816232545
+    second: Dongtaitouxiang_suoluoyake_12
+  - first:
+      213: 17665816802875470
+    second: Dongtaitouxiang_suoluoyake_13
+  - first:
+      213: 14443213787497498
+    second: Dongtaitouxiang_suoluoyake_14
+  - first:
+      213: 51567503162252373
+    second: Dongtaitouxiang_suoluoyake_15
+  - first:
+      213: 17976338996563686
+    second: Dongtaitouxiang_suoluoyake_16
+  - first:
+      213: 4779601992074548
+    second: Dongtaitouxiang_suoluoyake_17
+  - first:
+      213: 60947098720179041
+    second: Dongtaitouxiang_suoluoyake_18
+  - first:
+      213: 22269835172633423
+    second: Dongtaitouxiang_suoluoyake_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  doesMipmapHaveCorrectPhysicalSize: 1
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dongtaitouxiang_suoluoyake_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7403222ecf2a116dfd3a05896c51dc4
+      internalID: 41776517170402048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang_suoluoyake_01
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f745a4ec0d026e83e6118f72a6359b
+      internalID: 50293351185840812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang_suoluoyake_02
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b348acb8280c809cfa26bec577ab43fa
+      internalID: 55447447033660586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang_suoluoyake_03
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b92a759c51590dd3abe5a9cae8506df
+      internalID: 5711224474005559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang_suoluoyake_04
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c48c53ae3e1954ee6a72480bb2538a3
+      internalID: 49371906703941593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang_suoluoyake_05
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61a54ac35bfa44f47d4b0a641898731
+      internalID: 43589746785116251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang_suoluoyake_06
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9e8bc76d6fb7398983e55baf63035c4
+      internalID: 6261652392787571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang_suoluoyake_07
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 377c0c326caac9bf4c6d5e41e4c94275
+      internalID: 17216906803847327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang_suoluoyake_08
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa0c1b64129f2a18f3f1c55134eefe9
+      internalID: 17268216011831550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang_suoluoyake_09
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f946fb21bc5816451dd06afb552a293
+      internalID: 25069275307841631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang_suoluoyake_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead3c325cf6ef90cf4e9ff8cf0743e95
+      internalID: 21199229628004234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang_suoluoyake_11
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61995c6e15d843c5b6c13251b06e7d8
+      internalID: 49875571244698204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang_suoluoyake_12
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2fa3d91d2391e8cde0a8f917c7b9e9d
+      internalID: 41896498816232545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang_suoluoyake_13
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a960bb30a0bf8691ccec509812df53
+      internalID: 17665816802875470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang_suoluoyake_14
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e713c38d50a9c1ebb364bd261e595cf4
+      internalID: 14443213787497498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang_suoluoyake_15
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d4b686a476f022ca8203294163d36d8
+      internalID: 51567503162252373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang_suoluoyake_16
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d0e9012814b9f796dd391ae20e42e62
+      internalID: 17976338996563686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang_suoluoyake_17
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c25e3def0bc1927150aa5671bbb01751
+      internalID: 4779601992074548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang_suoluoyake_18
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1299cc0b1dde38207136ea55d5fb56
+      internalID: 60947098720179041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang_suoluoyake_19
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 681849dfd285dbc260236467ddcf7614
+      internalID: 22269835172633423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: baa3653903ccbc01d23d8822a010a1f1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dongtaitouxiang_suoluoyake_00: 41776517170402048
+      Dongtaitouxiang_suoluoyake_01: 50293351185840812
+      Dongtaitouxiang_suoluoyake_02: 55447447033660586
+      Dongtaitouxiang_suoluoyake_03: 5711224474005559
+      Dongtaitouxiang_suoluoyake_04: 49371906703941593
+      Dongtaitouxiang_suoluoyake_05: 43589746785116251
+      Dongtaitouxiang_suoluoyake_06: 6261652392787571
+      Dongtaitouxiang_suoluoyake_07: 17216906803847327
+      Dongtaitouxiang_suoluoyake_08: 17268216011831550
+      Dongtaitouxiang_suoluoyake_09: 25069275307841631
+      Dongtaitouxiang_suoluoyake_10: 21199229628004234
+      Dongtaitouxiang_suoluoyake_11: 49875571244698204
+      Dongtaitouxiang_suoluoyake_12: 41896498816232545
+      Dongtaitouxiang_suoluoyake_13: 17665816802875470
+      Dongtaitouxiang_suoluoyake_14: 14443213787497498
+      Dongtaitouxiang_suoluoyake_15: 51567503162252373
+      Dongtaitouxiang_suoluoyake_16: 17976338996563686
+      Dongtaitouxiang_suoluoyake_17: 4779601992074548
+      Dongtaitouxiang_suoluoyake_18: 60947098720179041
+      Dongtaitouxiang_suoluoyake_19: 22269835172633423
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

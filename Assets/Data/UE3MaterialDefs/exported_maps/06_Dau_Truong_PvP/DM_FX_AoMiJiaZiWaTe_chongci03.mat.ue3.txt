@@ -1,0 +1,2 @@
+Diffuse=jiesishou_mask03
+Opacity=yagushou_white01

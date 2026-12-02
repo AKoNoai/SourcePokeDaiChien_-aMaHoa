@@ -1,0 +1,700 @@
+================================================================================
+POKEDAICHIEN - TỔNG HỢP SKILL BÍ TRUYỀN, KỸ NĂNG POKÉMON, ĐẶC TÍNH & BÍ THUẬT
+Bí Truyền: 517 | Pokémon: 942 | Kỹ năng: 4550 | Đặc Tính: 830 | Bí Thuật: 7
+================================================================================
+
+[1] SKILL BÍ TRUYỀN (517 MỤC)
+  [30010] Stamina I                              | Bậc=I    Q=1 Skill=30010 | Passively increase own HP by 250 point -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30010_Stamina_I.png
+  [30011] Stamina II                             | Bậc=II   Q=2 Skill=30011 | Passively increase own HP by 500 point -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30011_Stamina_II.png
+  [30012] Stamina III                            | Bậc=III  Q=3 Skill=30012 | Passively increase own HP by 1000 point -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30012_Stamina_III.png
+  [30020] Force of life I                        | Bậc=I    Q=2 Skill=30020 | Passively increase own HP by 5% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30020_Force_of_life_I.png
+  [30021] Force of life II                       | Bậc=II   Q=3 Skill=30021 | Passively increase own HP by 10% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30021_Force_of_life_II.png
+  [30022] Force of life III                      | Bậc=III  Q=4 Skill=30022 | Passively increase own HP by 15% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30022_Force_of_life_III.png
+  [30023] Force of life IV                       | Bậc=IV   Q=5 Skill=30023 | Passively increase own HP by 30% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30023_Force_of_life_IV.png
+  [30030] Thick skin I                           | Bậc=I    Q=1 Skill=30030 | Passively increase own physical defense by 50 point -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30030_Thick_skin_I.png
+  [30031] Thick skin II                          | Bậc=II   Q=2 Skill=30031 | Passively increase own physical defense by 100 point -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30031_Thick_skin_II.png
+  [30032] Thick skin III                         | Bậc=III  Q=3 Skill=30032 | Passively increase own physical defense by 200 point -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30032_Thick_skin_III.png
+  [30040] Iron Skin I                            | Bậc=I    Q=2 Skill=30040 | Passively increase own physical defense by 5% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30040_Iron_Skin_I.png
+  [30041] Iron Skin II                           | Bậc=II   Q=3 Skill=30041 | Passively increase own physical defense by 15% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30041_Iron_Skin_II.png
+  [30042] Iron Skin III                          | Bậc=III  Q=4 Skill=30042 | Passively increase own physical defense by 23% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30042_Iron_Skin_III.png
+  [30043] Iron Skin IV                           | Bậc=IV   Q=5 Skill=30043 | Passively increase own physical defense by 30% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30043_Iron_Skin_IV.png
+  [30050] Mageweave I                            | Bậc=I    Q=1 Skill=30050 | Passively increase own special defense by 50 point -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30050_Mageweave_I.png
+  [30051] Mageweave II                           | Bậc=II   Q=2 Skill=30051 | Passively increase own special defense by 100 point -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30051_Mageweave_II.png
+  [30052] Mageweave III                          | Bậc=III  Q=3 Skill=30052 | Passively increase own special defense by 200 point -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30052_Mageweave_III.png
+  [30060] Elemental Skin I                       | Bậc=I    Q=2 Skill=30060 | Passively increase own special defense by 5% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30060_Elemental_Skin_I.png
+  [30061] E.Skin II                              | Bậc=II   Q=3 Skill=30061 | Passively increase own special defense by 10% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30061_E_Skin_II.png
+  [30062] E.Skin III                             | Bậc=III  Q=4 Skill=30062 | Passively increase own special defense by 15% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30062_E_Skin_III.png
+  [30063] E.Skin IV                              | Bậc=IV   Q=5 Skill=30063 | Passively increase own special defense by 30% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30063_E_Skin_IV.png
+  [30070] Sharp Claw I                           | Bậc=I    Q=1 Skill=30070 | Passively increase own physical attack by 50 point -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30070_Sharp_Claw_I.png
+  [30071] Sharp Claw II                          | Bậc=II   Q=2 Skill=30071 | Passively increase own physical attack by 100 point -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30071_Sharp_Claw_II.png
+  [30072] Sharp Claw III                         | Bậc=III  Q=3 Skill=30072 | Passively increase own physical attack by 200 point -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30072_Sharp_Claw_III.png
+  [30080] Power strengthen I                     | Bậc=I    Q=2 Skill=30080 | Passively increase own physical attack by 5% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30080_Power_strengthen_I.png
+  [30081] Power strengthen II                    | Bậc=II   Q=3 Skill=30081 | Passively increase own physical attack by 10% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30081_Power_strengthen_II.png
+  [30082] Power strengthen III                   | Bậc=III  Q=4 Skill=30082 | Passively increase own physical attack by 15% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30082_Power_strengthen_III.png
+  [30083] Power strengthen IV                    | Bậc=IV   Q=5 Skill=30083 | Passively increase own physical attack by 30% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30083_Power_strengthen_IV.png
+  [30090] Special ability I                      | Bậc=I    Q=1 Skill=30090 | Passively increase own special attack by 50 point -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30090_Special_ability_I.png
+  [30091] Special ability II                     | Bậc=II   Q=2 Skill=30091 | Passively increase own special attack by 100 point -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30091_Special_ability_II.png
+  [30092] Special ability III                    | Bậc=III  Q=3 Skill=30092 | Passively increase own special attack by 200 point -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30092_Special_ability_III.png
+  [30100] Elemental Power I                      | Bậc=I    Q=2 Skill=30100 | Passively increase own special attack by 5% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30100_Elemental_Power_I.png
+  [30101] E.Power II                             | Bậc=II   Q=3 Skill=30101 | Passively increase own special attack by 10% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30101_E_Power_II.png
+  [30102] E.Power III                            | Bậc=III  Q=4 Skill=30102 | Passively increase own special attack by 15% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30102_E_Power_III.png
+  [30103] E.Power IV                             | Bậc=IV   Q=5 Skill=30103 | Passively increase own special attack by 30% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30103_E_Power_IV.png
+  [30110] Fast legs I                            | Bậc=I    Q=1 Skill=30110 | Passively increase own speed by 20 point -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30110_Fast_legs_I.png
+  [30111] Fast legs II                           | Bậc=II   Q=2 Skill=30111 | Passively increase own speed by 40 point -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30111_Fast_legs_II.png
+  [30112] Fast legs III                          | Bậc=III  Q=3 Skill=30112 | Passively increase own speed by 80 point -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30112_Fast_legs_III.png
+  [30120] Swift as the wind I                    | Bậc=I    Q=2 Skill=30120 | Passively increase own speed by 5% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30120_Swift_as_the_wind_I.png
+  [30121] Swift as the wind II                   | Bậc=II   Q=3 Skill=30121 | Passively increase own speed by 10% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30121_Swift_as_the_wind_II.png
+  [30122] Swift as the wind III                  | Bậc=III  Q=4 Skill=30122 | Passively increase own speed by 15% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30122_Swift_as_the_wind_III.png
+  [30123] Swift as the wind IV                   | Bậc=IV   Q=5 Skill=30123 | Passively increase own speed by 30% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30123_Swift_as_the_wind_IV.png
+  [30130] Healing I                              | Bậc=I    Q=2 Skill=30130 | Heal by 3% HP of own max HP per action -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30130_Healing_I.png
+  [30131] Healing II                             | Bậc=II   Q=3 Skill=30131 | Heal by 5% HP of own max HP per action -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30131_Healing_II.png
+  [30132] Healing III                            | Bậc=III  Q=4 Skill=30132 | Heal by 7% HP of own max HP per action -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30132_Healing_III.png
+  [30133] Healing IV                             | Bậc=IV   Q=5 Skill=30133 | Heal by 10% HP of own max HP per action -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30133_Healing_IV.png
+  [30140] HedgehogI                              | Bậc=I    Q=2 Skill=30140 | Under melee attack, Reflect 10% of the damage to opponent -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30140_HedgehogI.png
+  [30141] Hedgehog II                            | Bậc=II   Q=3 Skill=30141 | Under melee attack, Reflect 20% of the damage to opponent -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30141_Hedgehog_II.png
+  [30142] Hedgehog III                           | Bậc=III  Q=4 Skill=30142 | Under melee attack, Reflect 30% of the damage to opponent -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30142_Hedgehog_III.png
+  [30150] Guardian                               | Bậc=Đặc biệt Q=5 Skill=30150 | When battle begins, received a one time protective shield from attack -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30150_Guardian.png
+  [30160] Crystal Body I                         | Bậc=I    Q=2 Skill=30160 | Decrease the damages done by special attack by 3% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30160_Crystal_Body_I.png
+  [30161] Crystal Body II                        | Bậc=II   Q=3 Skill=30161 | Decrease the damages done by special attack by 5% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30161_Crystal_Body_II.png
+  [30162] Crystal Body III                       | Bậc=III  Q=4 Skill=30162 | Decrease the damages done by special attack by 8% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30162_Crystal_Body_III.png
+  [30163] Crystal Body IV                        | Bậc=IV   Q=5 Skill=30163 | Decrease the damages done by special attack by 12% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30163_Crystal_Body_IV.png
+  [30190] Fury I                                 | Bậc=I    Q=2 Skill=30190 | Passively increase own crit rate by 3% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30190_Fury_I.png
+  [30191] Fury II                                | Bậc=II   Q=3 Skill=30191 | Passively increase own crit rate by 5% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30191_Fury_II.png
+  [30192] Fury III                               | Bậc=III  Q=4 Skill=30192 | Passively increase own crit rate by 8% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30192_Fury_III.png
+  [30193] Fury IV                                | Bậc=IV   Q=5 Skill=30193 | Passively increase own crit rate by 12% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30193_Fury_IV.png
+  [30240] Purify                                 | Bậc=Đặc biệt Q=5 Skill=30240 | Defy the controled state once, and recover 10% of it's max HP. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30240_Purify.png
+  [30250] Clear Body                             | Bậc=Đặc biệt Q=4 Skill=30250 | Defy the debuff on power state once. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30250_Clear_Body.png
+  [30260] AbsorbI                                | Bậc=I    Q=2 Skill=30260 | Every attack turns 8% damage into it's HP. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30260_AbsorbI.png
+  [30261] AbsorbII                               | Bậc=II   Q=3 Skill=30261 | Every attack turns 12% damage into it's HP. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30261_AbsorbII.png
+  [30262] AbsorbIII                              | Bậc=III  Q=4 Skill=30262 | Every attack turns 15% damage into it's HP. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30262_AbsorbIII.png
+  [30263] AbsorbIV                               | Bậc=IV   Q=5 Skill=30263 | Every attack turns 20% damage into it's HP. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30263_AbsorbIV.png
+  [30280] Floral HealingI                        | Bậc=I    Q=2 Skill=30280 | When it's HP is less than 50%, receive a sheild equals to 10% of max HP. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30280_Floral_HealingI.png
+  [30281] Floral HealingII                       | Bậc=II   Q=3 Skill=30281 | When it's HP is less than 50%, receive a sheild equals to 15% of max HP. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30281_Floral_HealingII.png
+  [30282] Floral HealingIII                      | Bậc=III  Q=4 Skill=30282 | When it's HP is less than 50%, receive a sheild equals to 20% of max HP. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30282_Floral_HealingIII.png
+  [30283] Floral HealingIV                       | Bậc=IV   Q=5 Skill=30283 | When it's HP is less than 50%, receive a sheild equals to 30% of max HP. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30283_Floral_HealingIV.png
+  [30290] ReflectI                               | Bậc=I    Q=2 Skill=30290 | When team mates receive long-distance attack, the attacker receive 10% P.ATK damage. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30290_ReflectI.png
+  [30291] ReflectII                              | Bậc=II   Q=3 Skill=30291 | When team mates receive long-distance attack, the attacker receive 15% P.ATK damage. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30291_ReflectII.png
+  [30292] ReflectIII                             | Bậc=III  Q=4 Skill=30292 | When team mates receive long-distance attack, the attacker receive 20% P.ATK damage. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30292_ReflectIII.png
+  [30293] ReflectIV                              | Bậc=IV   Q=5 Skill=30293 | When team mates receive long-distance attack, the attacker receive 30% P.ATK damage. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30293_ReflectIV.png
+  [30300] Focus EnergyI                          | Bậc=I    Q=2 Skill=30300 | Recover 3% range every move. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30300_Focus_EnergyI.png
+  [30301] Focus EnergyII                         | Bậc=II   Q=3 Skill=30301 | Recover 5% range every move. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30301_Focus_EnergyII.png
+  [30302] Focus EnergyIII                        | Bậc=III  Q=4 Skill=30302 | Recover 7% range every move. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30302_Focus_EnergyIII.png
+  [30303] Focus EnergyIV                         | Bậc=IV   Q=5 Skill=30303 | Recover 10% range every move. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30303_Focus_EnergyIV.png
+  [30310] High                                   | Bậc=Đặc biệt Q=5 Skill=30310 | Recive 50% range from start. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30310_High.png
+  [30320] DefendI                                | Bậc=I    Q=2 Skill=30320 | Reduce 3% of the P.ATK damage from opponents. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30320_DefendI.png
+  [30321] DefendII                               | Bậc=II   Q=3 Skill=30321 | Reduce 5% of the P.ATK damage from opponents. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30321_DefendII.png
+  [30322] DefendIII                              | Bậc=III  Q=4 Skill=30322 | Reduce 8% of the P.ATK damage from opponents. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30322_DefendIII.png
+  [30323] DefendIV                               | Bậc=IV   Q=5 Skill=30323 | Reduce 12% of the P.ATK damage from opponents. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30323_DefendIV.png
+  [30330] SynthesisI                             | Bậc=I    Q=2 Skill=30330 | When be healed, receive a 30% boost in heal effect. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30330_SynthesisI.png
+  [30331] SynthesisII                            | Bậc=II   Q=3 Skill=30331 | When be healed, receive a 50% boost in heal effect. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30331_SynthesisII.png
+  [30332] SynthesisIII                           | Bậc=III  Q=4 Skill=30332 | When be healed, receive a 70% boost in heal effect. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30332_SynthesisIII.png
+  [30333] SynthesisIV                            | Bậc=IV   Q=5 Skill=30333 | When be healed, receive a 100% boost in heal effect. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30333_SynthesisIV.png
+  [30340] Water ResI                             | Bậc=I    Q=2 Skill=30340 | If opponent attack this monster with Water-Typeskills, the damage reduce5% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30340_Water_ResI.png
+  [30341] Water ResII                            | Bậc=II   Q=3 Skill=30341 | If opponent attack this monster with Water-Typeskills, the damage reduce8% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30341_Water_ResII.png
+  [30342] Water ResIII                           | Bậc=III  Q=4 Skill=30342 | If opponent attack this monster with Water-Typeskills, the damage reduce12% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30342_Water_ResIII.png
+  [30343] Water ResIV                            | Bậc=IV   Q=5 Skill=30343 | If opponent attack this monster with Water-Typeskills, the damage reduce20% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30343_Water_ResIV.png
+  [30350] GhostResI                              | Bậc=I    Q=2 Skill=30350 | If opponent attack this monster with Ghost-Typeskills, the damage reduce5% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30350_GhostResI.png
+  [30351] GhostResII                             | Bậc=II   Q=3 Skill=30351 | If opponent attack this monster with Ghost-Typeskills, the damage reduce8% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30351_GhostResII.png
+  [30352] GhostResIII                            | Bậc=III  Q=4 Skill=30352 | If opponent attack this monster with Ghost-Typeskills, the damage reduce12% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30352_GhostResIII.png
+  [30353] GhostResIV                             | Bậc=IV   Q=5 Skill=30353 | If opponent attack this monster with Ghost-Typeskills, the damage reduce20% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30353_GhostResIV.png
+  [30360] FlyingResI                             | Bậc=I    Q=2 Skill=30360 | If opponent attack this monster with Flying-Typeskills, the damage reduce5% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30360_FlyingResI.png
+  [30361] FlyingResII                            | Bậc=II   Q=3 Skill=30361 | If opponent attack this monster with Flying-Typeskills, the damage reduce8% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30361_FlyingResII.png
+  [30362] FlyingResIII                           | Bậc=III  Q=4 Skill=30362 | If opponent attack this monster with Flying-Typeskills, the damage reduce12% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30362_FlyingResIII.png
+  [30363] FlyingResIV                            | Bậc=IV   Q=5 Skill=30363 | If opponent attack this monster with Flying-Typeskills, the damage reduce20% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30363_FlyingResIV.png
+  [30370] Dark ResI                              | Bậc=I    Q=2 Skill=30370 | If opponent attack this monster with Dark-Typeskills, the damage reduce5% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30370_Dark_ResI.png
+  [30371] Dark ResII                             | Bậc=II   Q=3 Skill=30371 | If opponent attack this monster with Dark-Typeskills, the damage reduce8% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30371_Dark_ResII.png
+  [30372] Dark ResIII                            | Bậc=III  Q=4 Skill=30372 | If opponent attack this monster with Dark-Typeskills, the damage reduce12% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30372_Dark_ResIII.png
+  [30373] Dark ResIV                             | Bậc=IV   Q=5 Skill=30373 | If opponent attack this monster with Dark-Typeskills, the damage reduce20% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30373_Dark_ResIV.png
+  [30380] Dragon ResI                            | Bậc=I    Q=2 Skill=30380 | If opponent attack this monster with Dragon-Typeskills, the damage reduce5% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30380_Dragon_ResI.png
+  [30381] Dragon ResII                           | Bậc=II   Q=3 Skill=30381 | If opponent attack this monster with Dragon-Typeskills, the damage reduce8% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30381_Dragon_ResII.png
+  [30382] Dragon ResIII                          | Bậc=III  Q=4 Skill=30382 | If opponent attack this monster with Dragon-Typeskills, the damage reduce12% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30382_Dragon_ResIII.png
+  [30383] Dragon ResIV                           | Bậc=IV   Q=5 Skill=30383 | If opponent attack this monster with Dragon-Typeskills, the damage reduce20% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30383_Dragon_ResIV.png
+  [30390] Grass ResI                             | Bậc=I    Q=2 Skill=30390 | If opponent attack this monster with Grass-Typeskills, the damage reduce5% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30390_Grass_ResI.png
+  [30391] Grass ResII                            | Bậc=II   Q=3 Skill=30391 | If opponent attack this monster with Grass-Typeskills, the damage reduce8% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30391_Grass_ResII.png
+  [30392] Grass ResIII                           | Bậc=III  Q=4 Skill=30392 | If opponent attack this monster with Grass-Typeskills, the damage reduce12% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30392_Grass_ResIII.png
+  [30393] Grass ResIV                            | Bậc=IV   Q=5 Skill=30393 | If opponent attack this monster with Grass-Typeskills, the damage reduce20% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30393_Grass_ResIV.png
+  [30400] Ice ResI                               | Bậc=I    Q=2 Skill=30400 | If opponent attack this monster with Ice-Typeskills, the damage reduce5% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30400_Ice_ResI.png
+  [30401] Ice ResII                              | Bậc=II   Q=3 Skill=30401 | If opponent attack this monster with Ice-Typeskills, the damage reduce8% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30401_Ice_ResII.png
+  [30402] Ice ResIII                             | Bậc=III  Q=4 Skill=30402 | If opponent attack this monster with Ice-Typeskills, the damage reduce12% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30402_Ice_ResIII.png
+  [30403] Ice ResIV                              | Bậc=IV   Q=5 Skill=30403 | If opponent attack this monster with Ice-Typeskills, the damage reduce20% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30403_Ice_ResIV.png
+  [30410] Poison ResI                            | Bậc=I    Q=2 Skill=30410 | If opponent attack this monster with Poison-Typeskills, the damage reduce5% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30410_Poison_ResI.png
+  [30411] Poison ResII                           | Bậc=II   Q=3 Skill=30411 | If opponent attack this monster with Poison-Typeskills, the damage reduce8% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30411_Poison_ResII.png
+  [30412] Poison ResIII                          | Bậc=III  Q=4 Skill=30412 | If opponent attack this monster with Poison-Typeskills, the damage reduce12% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30412_Poison_ResIII.png
+  [30413] Poison ResIV                           | Bậc=IV   Q=5 Skill=30413 | If opponent attack this monster with Poison-Typeskills, the damage reduce20% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30413_Poison_ResIV.png
+  [30420] Steel ResI                             | Bậc=I    Q=2 Skill=30420 | If opponent attack this monster with Steel-Typeskills, the damage reduce5% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30420_Steel_ResI.png
+  [30421] Steel ResII                            | Bậc=II   Q=3 Skill=30421 | If opponent attack this monster with Steel-Typeskills, the damage reduce8% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30421_Steel_ResII.png
+  [30422] Steel ResIII                           | Bậc=III  Q=4 Skill=30422 | If opponent attack this monster with Steel-Typeskills, the damage reduce12% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30422_Steel_ResIII.png
+  [30423] Steel ResIV                            | Bậc=IV   Q=5 Skill=30423 | If opponent attack this monster with Steel-Typeskills, the damage reduce20% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30423_Steel_ResIV.png
+  [30430] Bug ResI                               | Bậc=I    Q=2 Skill=30430 | If opponent attack this monster with Bug-Typeskills, the damage reduce5% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30430_Bug_ResI.png
+  [30431] Bug ResII                              | Bậc=II   Q=3 Skill=30431 | If opponent attack this monster with Bug-Typeskills, the damage reduce8% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30431_Bug_ResII.png
+  [30432] Bug ResIII                             | Bậc=III  Q=4 Skill=30432 | If opponent attack this monster with Bug-Typeskills, the damage reduce12% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30432_Bug_ResIII.png
+  [30433] Bug ResIV                              | Bậc=IV   Q=5 Skill=30433 | If opponent attack this monster with Bug-Typeskills, the damage reduce20% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30433_Bug_ResIV.png
+  [30440] FightingResI                           | Bậc=I    Q=2 Skill=30440 | If opponent attack this monster with Fighting-Typeskills, the damage reduce5% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30440_FightingResI.png
+  [30441] FightingResII                          | Bậc=II   Q=3 Skill=30441 | If opponent attack this monster with Fighting-Typeskills, the damage reduce8% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30441_FightingResII.png
+  [30442] FightingResIII                         | Bậc=III  Q=4 Skill=30442 | If opponent attack this monster with Fighting-Typeskills, the damage reduce12% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30442_FightingResIII.png
+  [30443] FightingResIV                          | Bậc=IV   Q=5 Skill=30443 | If opponent attack this monster with Fighting-Typeskills, the damage reduce20% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30443_FightingResIV.png
+  [30450] RockResI                               | Bậc=I    Q=2 Skill=30450 | If opponent attack this monster with Rock-Typeskills, the damage reduce5% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30450_RockResI.png
+  [30451] RockResII                              | Bậc=II   Q=3 Skill=30451 | If opponent attack this monster with Rock-Typeskills, the damage reduce8% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30451_RockResII.png
+  [30452] RockResIII                             | Bậc=III  Q=4 Skill=30452 | If opponent attack this monster with Rock-Typeskills, the damage reduce12% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30452_RockResIII.png
+  [30453] RockResIV                              | Bậc=IV   Q=5 Skill=30453 | If opponent attack this monster with Rock-Typeskills, the damage reduce20% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30453_RockResIV.png
+  [30460] NormalResI                             | Bậc=I    Q=2 Skill=30460 | If opponent attack this monster with Normal-Typeskills, the damage reduce5% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30460_NormalResI.png
+  [30461] NormalResII                            | Bậc=II   Q=3 Skill=30461 | If opponent attack this monster with Normal-Typeskills, the damage reduce8% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30461_NormalResII.png
+  [30462] NormalResIII                           | Bậc=III  Q=4 Skill=30462 | If opponent attack this monster with Normal-Typeskills, the damage reduce12% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30462_NormalResIII.png
+  [30463] NormalResIV                            | Bậc=IV   Q=5 Skill=30463 | If opponent attack this monster with Normal-Typeskills, the damage reduce20% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30463_NormalResIV.png
+  [30470] GroundResI                             | Bậc=I    Q=2 Skill=30470 | If opponent attack this monster with Ground-Typeskills, the damage reduce5% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30470_GroundResI.png
+  [30471] GroundResII                            | Bậc=II   Q=3 Skill=30471 | If opponent attack this monster with Ground-Typeskills, the damage reduce8% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30471_GroundResII.png
+  [30472] GroundResIII                           | Bậc=III  Q=4 Skill=30472 | If opponent attack this monster with Ground-Typeskills, the damage reduce12% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30472_GroundResIII.png
+  [30473] GroundResIV                            | Bậc=IV   Q=5 Skill=30473 | If opponent attack this monster with Ground-Typeskills, the damage reduce20% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30473_GroundResIV.png
+  [30480] Fire ResI                              | Bậc=I    Q=2 Skill=30480 | If opponent attack this monster with Fire-Typeskills, the damage reduce5% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30480_Fire_ResI.png
+  [30481] Fire ResII                             | Bậc=II   Q=3 Skill=30481 | If opponent attack this monster with Fire-Typeskills, the damage reduce8% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30481_Fire_ResII.png
+  [30482] Fire ResIII                            | Bậc=III  Q=4 Skill=30482 | If opponent attack this monster with Fire-Typeskills, the damage reduce12% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30482_Fire_ResIII.png
+  [30483] Fire ResIV                             | Bậc=IV   Q=5 Skill=30483 | If opponent attack this monster with Fire-Typeskills, the damage reduce20% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30483_Fire_ResIV.png
+  [30490] Psychic ResI                           | Bậc=I    Q=2 Skill=30490 | If opponent attack this monster with Psychic-Typeskills, the damage reduce5% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30490_Psychic_ResI.png
+  [30491] Psychic ResII                          | Bậc=II   Q=3 Skill=30491 | If opponent attack this monster with Psychic-Typeskills, the damage reduce8% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30491_Psychic_ResII.png
+  [30492] Psychic ResIII                         | Bậc=III  Q=4 Skill=30492 | If opponent attack this monster with Psychic-Typeskills, the damage reduce12% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30492_Psychic_ResIII.png
+  [30493] Psychic ResIV                          | Bậc=IV   Q=5 Skill=30493 | If opponent attack this monster with Psychic-Typeskills, the damage reduce20% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30493_Psychic_ResIV.png
+  [30500] Fairy ResI                             | Bậc=I    Q=2 Skill=30500 | If opponent attack this monster with Fairy-Typeskills, the damage reduce5% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30500_Fairy_ResI.png
+  [30501] Fairy ResII                            | Bậc=II   Q=3 Skill=30501 | If opponent attack this monster with Fairy-Typeskills, the damage reduce8% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30501_Fairy_ResII.png
+  [30502] Fairy ResIII                           | Bậc=III  Q=4 Skill=30502 | If opponent attack this monster with Fairy-Typeskills, the damage reduce12% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30502_Fairy_ResIII.png
+  [30503] Fairy ResIV                            | Bậc=IV   Q=5 Skill=30503 | If opponent attack this monster with Fairy-Typeskills, the damage reduce20% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30503_Fairy_ResIV.png
+  [30510] Electric ResI                          | Bậc=I    Q=2 Skill=30510 | If opponent attack this monster with Electric-Typeskills, the damage reduce5% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30510_Electric_ResI.png
+  [30511] Electric ResII                         | Bậc=II   Q=3 Skill=30511 | If opponent attack this monster with Electric-Typeskills, the damage reduce8% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30511_Electric_ResII.png
+  [30512] Electric ResIII                        | Bậc=III  Q=4 Skill=30512 | If opponent attack this monster with Electric-Typeskills, the damage reduce12% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30512_Electric_ResIII.png
+  [30513] Electric ResIV                         | Bậc=IV   Q=5 Skill=30513 | If opponent attack this monster with Electric-Typeskills, the damage reduce20% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/30513_Electric_ResIV.png
+  [300240] Ancient . Force of Life +1             | Bậc=I    Q=6 Skill=300240 | Passively increase lives 31% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300240_Ancient_Force_of_Life_1.png
+  [300241] Ancient . Force of Life +2             | Bậc=II   Q=6 Skill=300241 | Passively increase lives 32% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300241_Ancient_Force_of_Life_2.png
+  [300242] Ancient . Force of Life +3             | Bậc=III  Q=6 Skill=300242 | Passively increase lives 33% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300242_Ancient_Force_of_Life_3.png
+  [300243] Ancient . Force of Life +4             | Bậc=IV   Q=6 Skill=300243 | Passively increase lives 34% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300243_Ancient_Force_of_Life_4.png
+  [300244] Ancient . Force of Life +5             | Bậc=+5   Q=6 Skill=300244 | Passively increase lives 35% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300244_Ancient_Force_of_Life_5.png
+  [300245] Ancient . Force of Life +6             | Bậc=+6   Q=6 Skill=300245 | Passively increase lives 36% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300245_Ancient_Force_of_Life_6.png
+  [300246] Ancient . Force of Life +7             | Bậc=+7   Q=6 Skill=300246 | Passively increase lives 37% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300246_Ancient_Force_of_Life_7.png
+  [300247] Ancient . Force of Life +8             | Bậc=+8   Q=6 Skill=300247 | Passively increase lives 38% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300247_Ancient_Force_of_Life_8.png
+  [300248] Ancient . Force of Life +9             | Bậc=+9   Q=6 Skill=300248 | Passively increase lives 39% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300248_Ancient_Force_of_Life_9.png
+  [300249] Ancient . Force of Life +10            | Bậc=+10  Q=6 Skill=300249 | Passively increase lives 40% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300249_Ancient_Force_of_Life_10.png
+  [300440] Ancient · Steel Skin +1                | Bậc=I    Q=6 Skill=300440 | Passively increase P.DEF 31% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300440_Ancient_Steel_Skin_1.png
+  [300441] Ancient · Steel Skin +2                | Bậc=II   Q=6 Skill=300441 | Passively increase P.DEF 32% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300441_Ancient_Steel_Skin_2.png
+  [300442] Ancient · Steel Skin +3                | Bậc=III  Q=6 Skill=300442 | Passively increase P.DEF 33% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300442_Ancient_Steel_Skin_3.png
+  [300443] Ancient · Steel Skin +4                | Bậc=IV   Q=6 Skill=300443 | Passively increase P.DEF 34% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300443_Ancient_Steel_Skin_4.png
+  [300444] Ancient · Steel Skin +5                | Bậc=+5   Q=6 Skill=300444 | Passively increase P.DEF 35% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300444_Ancient_Steel_Skin_5.png
+  [300445] Ancient · Steel Skin +6                | Bậc=+6   Q=6 Skill=300445 | Passively increase P.DEF 36% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300445_Ancient_Steel_Skin_6.png
+  [300446] Ancient · Steel Skin +7                | Bậc=+7   Q=6 Skill=300446 | Passively increase P.DEF 37% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300446_Ancient_Steel_Skin_7.png
+  [300447] Ancient · Steel Skin +8                | Bậc=+8   Q=6 Skill=300447 | Passively increase P.DEF 38% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300447_Ancient_Steel_Skin_8.png
+  [300448] Ancient · Steel Skin +9                | Bậc=+9   Q=6 Skill=300448 | Passively increase P.DEF 39% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300448_Ancient_Steel_Skin_9.png
+  [300449] Ancient · Steel Skin +10               | Bậc=+10  Q=6 Skill=300449 | Passively increase P.DEF 40% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300449_Ancient_Steel_Skin_10.png
+  [300640] Ancient . Elemental Skin +1            | Bậc=I    Q=6 Skill=300640 | Passively increase 31% SP.DEF -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300640_Ancient_Elemental_Skin_1.png
+  [300641] Ancient . Elemental Skin +2            | Bậc=II   Q=6 Skill=300641 | Passively increase 32% SP.DEF -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300641_Ancient_Elemental_Skin_2.png
+  [300642] Ancient . Elemental Skin +3            | Bậc=III  Q=6 Skill=300642 | Passively increase 33% SP.DEF -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300642_Ancient_Elemental_Skin_3.png
+  [300643] Ancient . Elemental Skin +4            | Bậc=IV   Q=6 Skill=300643 | Passively increase 34% SP.DEF -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300643_Ancient_Elemental_Skin_4.png
+  [300644] Ancient . Elemental Skin +5            | Bậc=+5   Q=6 Skill=300644 | Passively increase 35% SP.DEF -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300644_Ancient_Elemental_Skin_5.png
+  [300645] Ancient . Elemental Skin +6            | Bậc=+6   Q=6 Skill=300645 | Passively increase 36% SP.DEF -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300645_Ancient_Elemental_Skin_6.png
+  [300646] Ancient . Elemental Skin +7            | Bậc=+7   Q=6 Skill=300646 | Passively increase 37% SP.DEF -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300646_Ancient_Elemental_Skin_7.png
+  [300647] Ancient . Elemental Skin +8            | Bậc=+8   Q=6 Skill=300647 | Passively increase 38% SP.DEF -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300647_Ancient_Elemental_Skin_8.png
+  [300648] Ancient . Elemental Skin +9            | Bậc=+9   Q=6 Skill=300648 | Passively increase 39% SP.DEF -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300648_Ancient_Elemental_Skin_9.png
+  [300649] Ancient . Elemental Skin +10           | Bậc=+10  Q=6 Skill=300649 | Passively increase 40% SP.DEF -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300649_Ancient_Elemental_Skin_10.png
+  [300840] Ancient . Power Strenghten +1          | Bậc=I    Q=6 Skill=300840 | Raise 31% P.ATK passively -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300840_Ancient_Power_Strenghten_1.png
+  [300841] Ancient . Power Strenghten +2          | Bậc=II   Q=6 Skill=300841 | Raise 32% P.ATK passively -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300841_Ancient_Power_Strenghten_2.png
+  [300842] Ancient . Power Strenghten +3          | Bậc=III  Q=6 Skill=300842 | Raise 33% P.ATK passively -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300842_Ancient_Power_Strenghten_3.png
+  [300843] Ancient . Power Strenghten +4          | Bậc=IV   Q=6 Skill=300843 | Raise 34% P.ATK passively -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300843_Ancient_Power_Strenghten_4.png
+  [300844] Ancient . Power Strenghten +5          | Bậc=+5   Q=6 Skill=300844 | Raise 35% P.ATK passively -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300844_Ancient_Power_Strenghten_5.png
+  [300845] Ancient . Power Strenghten +6          | Bậc=+6   Q=6 Skill=300845 | Raise 36% P.ATK passively -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300845_Ancient_Power_Strenghten_6.png
+  [300846] Ancient . Power Strenghten +7          | Bậc=+7   Q=6 Skill=300846 | Raise 37% P.ATK passively -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300846_Ancient_Power_Strenghten_7.png
+  [300847] Ancient . Power Strenghten +8          | Bậc=+8   Q=6 Skill=300847 | Raise 38% P.ATK passively -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300847_Ancient_Power_Strenghten_8.png
+  [300848] Ancient . Power Strenghten +9          | Bậc=+9   Q=6 Skill=300848 | Raise 39% P.ATK passively -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300848_Ancient_Power_Strenghten_9.png
+  [300849] Ancient . Power Strenghten +10         | Bậc=+10  Q=6 Skill=300849 | Raise 40% P.ATK passively -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/300849_Ancient_Power_Strenghten_10.png
+  [301040] Ancient . Elemental Energy +1          | Bậc=I    Q=6 Skill=301040 | Passively increase SP.ATK by 31% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301040_Ancient_Elemental_Energy_1.png
+  [301041] Ancient . Elemental Energy +2          | Bậc=II   Q=6 Skill=301041 | Passively increase SP.ATK by 32% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301041_Ancient_Elemental_Energy_2.png
+  [301042] Ancient . Elemental Energy +3          | Bậc=III  Q=6 Skill=301042 | Passively increase SP.ATK by 33% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301042_Ancient_Elemental_Energy_3.png
+  [301043] Ancient . Elemental Energy +4          | Bậc=IV   Q=6 Skill=301043 | Passively increase SP.ATK by 34% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301043_Ancient_Elemental_Energy_4.png
+  [301044] Ancient . Elemental Energy +5          | Bậc=+5   Q=6 Skill=301044 | Passively increase SP.ATK by 35% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301044_Ancient_Elemental_Energy_5.png
+  [301045] Ancient . Elemental Energy +6          | Bậc=+6   Q=6 Skill=301045 | Passively increase SP.ATK by 36% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301045_Ancient_Elemental_Energy_6.png
+  [301046] Ancient . Elemental Energy +7          | Bậc=+7   Q=6 Skill=301046 | Passively increase SP.ATK by 37% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301046_Ancient_Elemental_Energy_7.png
+  [301047] Ancient . Elemental Energy +8          | Bậc=+8   Q=6 Skill=301047 | Passively increase SP.ATK by 38% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301047_Ancient_Elemental_Energy_8.png
+  [301048] Ancient . Elemental Energy +9          | Bậc=+9   Q=6 Skill=301048 | Passively increase SP.ATK by 39% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301048_Ancient_Elemental_Energy_9.png
+  [301049] Ancient . Elemental Energy +10         | Bậc=+10  Q=6 Skill=301049 | Passively increase SP.ATK by 40% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301049_Ancient_Elemental_Energy_10.png
+  [301240] Ancient · Swift as the wind +1         | Bậc=I    Q=6 Skill=301240 | Passively increase Speed 31% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301240_Ancient_Swift_as_the_wind_1.png
+  [301241] Ancient · Swift as the wind +2         | Bậc=II   Q=6 Skill=301241 | Passively increase Speed 32% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301241_Ancient_Swift_as_the_wind_2.png
+  [301242] Ancient · Swift as the wind +3         | Bậc=III  Q=6 Skill=301242 | Passively increase Speed 33% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301242_Ancient_Swift_as_the_wind_3.png
+  [301243] Ancient · Swift as the wind +4         | Bậc=IV   Q=6 Skill=301243 | Passively increase Speed 34% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301243_Ancient_Swift_as_the_wind_4.png
+  [301244] Ancient · Swift as the wind +5         | Bậc=+5   Q=6 Skill=301244 | Passively increase Speed 35% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301244_Ancient_Swift_as_the_wind_5.png
+  [301245] Ancient · Swift as the wind +6         | Bậc=+6   Q=6 Skill=301245 | Passively increase Speed 36% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301245_Ancient_Swift_as_the_wind_6.png
+  [301246] Ancient · Swift as the wind +7         | Bậc=+7   Q=6 Skill=301246 | Passively increase Speed 37% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301246_Ancient_Swift_as_the_wind_7.png
+  [301247] Ancient · Swift as the wind +8         | Bậc=+8   Q=6 Skill=301247 | Passively increase Speed 38% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301247_Ancient_Swift_as_the_wind_8.png
+  [301248] Ancient · Swift as the wind +9         | Bậc=+9   Q=6 Skill=301248 | Passively increase Speed 39% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301248_Ancient_Swift_as_the_wind_9.png
+  [301249] Ancient · Swift as the wind +10        | Bậc=+10  Q=6 Skill=301249 | Passively increase Speed 40% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301249_Ancient_Swift_as_the_wind_10.png
+  [301340] Ancient . Healing +1                   | Bậc=I    Q=6 Skill=301340 | Restore 10.3% HP total at the beginning of each round -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301340_Ancient_Healing_1.png
+  [301341] Ancient . Healing +2                   | Bậc=II   Q=6 Skill=301341 | Restore 10.6% HP total at the beginning of each round -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301341_Ancient_Healing_2.png
+  [301342] Ancient . Healing +3                   | Bậc=III  Q=6 Skill=301342 | Restore 10.9% HP total at the beginning of each round -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301342_Ancient_Healing_3.png
+  [301343] Ancient . Healing +4                   | Bậc=IV   Q=6 Skill=301343 | Restore 11.2% HP total at the beginning of each round -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301343_Ancient_Healing_4.png
+  [301344] Ancient . Healing +5                   | Bậc=+5   Q=6 Skill=301344 | Restore 11.5% HP total at the beginning of each round -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301344_Ancient_Healing_5.png
+  [301345] Ancient . Healing +6                   | Bậc=+6   Q=6 Skill=301345 | Restore 11.8% HP total at the beginning of each round -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301345_Ancient_Healing_6.png
+  [301346] Ancient . Healing +7                   | Bậc=+7   Q=6 Skill=301346 | Restore 12.1% HP total at the beginning of each round -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301346_Ancient_Healing_7.png
+  [301347] Ancient . Healing +8                   | Bậc=+8   Q=6 Skill=301347 | Restore 12.4% HP total at the beginning of each round -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301347_Ancient_Healing_8.png
+  [301348] Ancient . Healing +9                   | Bậc=+9   Q=6 Skill=301348 | Restore 12.7% HP total at the beginning of each round -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301348_Ancient_Healing_9.png
+  [301349] Ancient . Healing +10                  | Bậc=+10  Q=6 Skill=301349 | Restore 13% of max HP to self at the beginning of each round -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301349_Ancient_Healing_10.png
+  [301510] Ancient . Guardian Soul +1             | Bậc=I    Q=6 Skill=301510 | When the battle begins, get a Guardian Spirit to resist one attack, while receiving 2% damage reduction for 11 round(s) -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301510_Ancient_Guardian_Soul_1.png
+  [301511] Ancient . Guardian Soul +2             | Bậc=II   Q=6 Skill=301511 | When the battle begins, get a Guardian Spirit to resist one attack, while receiving 2% damage reduction for 12 round(s) -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301511_Ancient_Guardian_Soul_2.png
+  [301512] Ancient . Guardian Soul +3             | Bậc=III  Q=6 Skill=301512 | When the battle begins, get a Guardian Spirit to resist one attack, while receiving 2% damage reduction for 13 round(s) -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301512_Ancient_Guardian_Soul_3.png
+  [301513] Ancient . Guardian Soul +4             | Bậc=IV   Q=6 Skill=301513 | When the battle begins, get a Guardian Spirit to resist one attack, while receiving 2% damage reduction for 14 round(s) -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301513_Ancient_Guardian_Soul_4.png
+  [301514] Ancient . Guardian Soul +5             | Bậc=+5   Q=6 Skill=301514 | When the battle begins, get a Guardian Spirit to resist one attack, while receiving 2% damage reduction for 15 round(s) -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301514_Ancient_Guardian_Soul_5.png
+  [301515] Ancient . Guardian Soul +6             | Bậc=+6   Q=6 Skill=301515 | When the battle begins, get a Guardian Spirit to resist one attack, while receiving 2% damage reduction for 16 round(s) -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301515_Ancient_Guardian_Soul_6.png
+  [301516] Ancient . Guardian Soul +7             | Bậc=+7   Q=6 Skill=301516 | When the battle begins, get a Guardian Spirit to resist one attack, while receiving 2% damage reduction for 17 round(s) -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301516_Ancient_Guardian_Soul_7.png
+  [301517] Ancient . Guardian Soul +8             | Bậc=+8   Q=6 Skill=301517 | When the battle begins, get a Guardian Spirit to resist one attack, while receiving 2% damage reduction for 18 round(s) -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301517_Ancient_Guardian_Soul_8.png
+  [301518] Ancient . Guardian Soul +9             | Bậc=+9   Q=6 Skill=301518 | When the battle begins, get a Guardian Spirit to resist one attack, while receiving 2% damage reduction for 19 round(s) -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301518_Ancient_Guardian_Soul_9.png
+  [301519] Ancient . Guardian Soul +10            | Bậc=+10  Q=6 Skill=301519 | When the battle begins, get a Guardian Spirit to resist one attack, while receiving 2% damage reduction for 20 round(s) -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301519_Ancient_Guardian_Soul_10.png
+  [301640] Ancient . Crystal Body +1              | Bậc=I    Q=6 Skill=301640 | Reduce all SP.ATK damage taken by 12.6% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301640_Ancient_Crystal_Body_1.png
+  [301641] Ancient . Crystal Body +2              | Bậc=II   Q=6 Skill=301641 | Reduce all SP.ATK damage taken by 13.2% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301641_Ancient_Crystal_Body_2.png
+  [301642] Ancient . Crystal Body +3              | Bậc=III  Q=6 Skill=301642 | Reduce all SP.ATK damage taken by 13.8% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301642_Ancient_Crystal_Body_3.png
+  [301643] Ancient . Crystal Body +4              | Bậc=IV   Q=6 Skill=301643 | Reduce all SP.ATK damage taken by 14.4% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301643_Ancient_Crystal_Body_4.png
+  [301644] Ancient . Crystal Body +5              | Bậc=+5   Q=6 Skill=301644 | Reduce all SP.ATK damage taken by 15% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301644_Ancient_Crystal_Body_5.png
+  [301645] Ancient . Crystal Body +6              | Bậc=+6   Q=6 Skill=301645 | Reduce all SP.ATK damage taken by 15.6% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301645_Ancient_Crystal_Body_6.png
+  [301646] Ancient . Crystal Body +7              | Bậc=+7   Q=6 Skill=301646 | Reduce all SP.ATK damage taken by 16.2% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301646_Ancient_Crystal_Body_7.png
+  [301647] Ancient . Crystal Body +8              | Bậc=+8   Q=6 Skill=301647 | Reduce all SP.ATK damage taken by 16.8% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301647_Ancient_Crystal_Body_8.png
+  [301648] Ancient . Crystal Body +9              | Bậc=+9   Q=6 Skill=301648 | Reduce all SP.ATK damage taken by 17.4% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301648_Ancient_Crystal_Body_9.png
+  [301649] Ancient . Crystal Body +10             | Bậc=+10  Q=6 Skill=301649 | Reduce all SP.ATK damage taken by 18% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301649_Ancient_Crystal_Body_10.png
+  [301940] Ancient . Fury +1                      | Bậc=I    Q=6 Skill=301940 | Passively increase 12.6% Crit chance -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301940_Ancient_Fury_1.png
+  [301941] Ancient . Fury +2                      | Bậc=II   Q=6 Skill=301941 | Passively increase 13.2% Crit chance -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301941_Ancient_Fury_2.png
+  [301942] Ancient . Fury +3                      | Bậc=III  Q=6 Skill=301942 | Passively increase 13.8% Crit chance -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301942_Ancient_Fury_3.png
+  [301943] Ancient . Fury +4                      | Bậc=IV   Q=6 Skill=301943 | Passively increase 14.4% Crit chance -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301943_Ancient_Fury_4.png
+  [301944] Ancient . Fury +5                      | Bậc=+5   Q=6 Skill=301944 | Passively increase 15% Crit chance -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301944_Ancient_Fury_5.png
+  [301945] Ancient . Fury +6                      | Bậc=+6   Q=6 Skill=301945 | Passively increase 15.6% Crit chance -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301945_Ancient_Fury_6.png
+  [301946] Ancient . Fury +7                      | Bậc=+7   Q=6 Skill=301946 | Passively increase 16.2% Crit chance -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301946_Ancient_Fury_7.png
+  [301947] Ancient . Fury +8                      | Bậc=+8   Q=6 Skill=301947 | Passively increase 16.8% Crit chance -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301947_Ancient_Fury_8.png
+  [301948] Ancient . Fury +9                      | Bậc=+9   Q=6 Skill=301948 | Passively increase 17.4% Crit chance -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301948_Ancient_Fury_9.png
+  [301949] Ancient . Fury +10                     | Bậc=+10  Q=6 Skill=301949 | Passively increase 18% Crit chance -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/301949_Ancient_Fury_10.png
+  [302410] Ancient . Purify +1                    | Bậc=I    Q=6 Skill=302410 | When under control effects, dispel the effect once, and restore 11% HP -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302410_Ancient_Purify_1.png
+  [302411] Ancient . Purify +2                    | Bậc=II   Q=6 Skill=302411 | When under control effects, dispel the effect once, and restore 12% HP -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302411_Ancient_Purify_2.png
+  [302412] Ancient . Purify +3                    | Bậc=III  Q=6 Skill=302412 | When under control effects, dispel the effect once, and restore 13% HP -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302412_Ancient_Purify_3.png
+  [302413] Ancient . Purify +4                    | Bậc=IV   Q=6 Skill=302413 | When under control effects, dispel the effect once, and restore 14% HP -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302413_Ancient_Purify_4.png
+  [302414] Ancient . Purify +5                    | Bậc=+5   Q=6 Skill=302414 | When under control effects, dispel the effect once, and restore 15% HP -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302414_Ancient_Purify_5.png
+  [302415] Ancient . Purify +6                    | Bậc=+6   Q=6 Skill=302415 | When under control effects, dispel the effect once, and restore 16% HP -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302415_Ancient_Purify_6.png
+  [302416] Ancient . Purify +7                    | Bậc=+7   Q=6 Skill=302416 | When under control effects, dispel the effect once, and restore 17% HP -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302416_Ancient_Purify_7.png
+  [302417] Ancient . Purify +8                    | Bậc=+8   Q=6 Skill=302417 | When under control effects, dispel the effect once, and restore 18% HP -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302417_Ancient_Purify_8.png
+  [302418] Ancient . Purify +9                    | Bậc=+9   Q=6 Skill=302418 | When under control effects, dispel the effect once, and restore 19% HP -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302418_Ancient_Purify_9.png
+  [302419] Ancient . Purify +10                   | Bậc=+10  Q=6 Skill=302419 | When under control effects, dispel the effect once, and restore 20% HP -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302419_Ancient_Purify_10.png
+  [302640] Ancient . Absorption +1                | Bậc=I    Q=6 Skill=302640 | Each attack absorbs 20.5% damage as HP -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302640_Ancient_Absorption_1.png
+  [302641] Ancient . Absorption +2                | Bậc=II   Q=6 Skill=302641 | Absorb 21% damage as HP per attack -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302641_Ancient_Absorption_2.png
+  [302642] Ancient . Absorption +3                | Bậc=III  Q=6 Skill=302642 | Each attack absorbs 21.5% damage as HP -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302642_Ancient_Absorption_3.png
+  [302643] Ancient . Absorption +4                | Bậc=IV   Q=6 Skill=302643 | Absorb 22% damage as HP per attack -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302643_Ancient_Absorption_4.png
+  [302644] Ancient . Absorption +5                | Bậc=+5   Q=6 Skill=302644 | Each attack absorbs 22.5% damage as HP -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302644_Ancient_Absorption_5.png
+  [302645] Ancient . Absorption +6                | Bậc=+6   Q=6 Skill=302645 | Absorb 23% damage as HP per attack -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302645_Ancient_Absorption_6.png
+  [302646] Ancient . Absorption +7                | Bậc=+7   Q=6 Skill=302646 | Each attack absorbs 23.5% damage as HP -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302646_Ancient_Absorption_7.png
+  [302647] Ancient . Absorption +8                | Bậc=+8   Q=6 Skill=302647 | Absorb 24% damage as HP per attack -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302647_Ancient_Absorption_8.png
+  [302648] Ancient . Absorption +9                | Bậc=+9   Q=6 Skill=302648 | Each attack absorbs 24.5% damage as HP -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302648_Ancient_Absorption_9.png
+  [302649] Ancient . Absorption +10               | Bậc=+10  Q=6 Skill=302649 | Absorb 25% damage as HP per attack -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302649_Ancient_Absorption_10.png
+  [302840] Ancient . Floral Healing +1            | Bậc=I    Q=6 Skill=302840 | When HP is less than 50%, create a shield based on 31% of max HP -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302840_Ancient_Floral_Healing_1.png
+  [302841] Ancient . Floral Healing +2            | Bậc=II   Q=6 Skill=302841 | When HP is less than 50%, create a shield based on 32% of max HP -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302841_Ancient_Floral_Healing_2.png
+  [302842] Ancient . Floral Healing +3            | Bậc=III  Q=6 Skill=302842 | When HP is less than 50%, create a shield based on 33% of max HP -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302842_Ancient_Floral_Healing_3.png
+  [302843] Ancient . Floral Healing +4            | Bậc=IV   Q=6 Skill=302843 | When HP is less than 50%, create a shield based on 34% of max HP -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302843_Ancient_Floral_Healing_4.png
+  [302844] Ancient . Floral Healing +5            | Bậc=+5   Q=6 Skill=302844 | When HP is less than 50%, create a shield based on 35% of max HP -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302844_Ancient_Floral_Healing_5.png
+  [302845] Ancient . Floral Healing +6            | Bậc=+6   Q=6 Skill=302845 | When HP is less than 50%, create a shield based on 36% of max HP -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302845_Ancient_Floral_Healing_6.png
+  [302846] Ancient . Floral Healing +7            | Bậc=+7   Q=6 Skill=302846 | When HP is less than 50%, create a shield based on 37% of max HP -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302846_Ancient_Floral_Healing_7.png
+  [302847] Ancient . Floral Healing +8            | Bậc=+8   Q=6 Skill=302847 | When HP is less than 50%, create a shield based on 38% of max HP -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302847_Ancient_Floral_Healing_8.png
+  [302848] Ancient . Floral Healing +9            | Bậc=+9   Q=6 Skill=302848 | When HP is less than 50%, create a shield based on 39% of max HP -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302848_Ancient_Floral_Healing_9.png
+  [302849] Ancient . Floral Healing +10           | Bậc=+10  Q=6 Skill=302849 | When HP is less than 50%, create a shield based on 40% of max HP -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302849_Ancient_Floral_Healing_10.png
+  [302940] Ancient . Reflect +1                   | Bậc=I    Q=6 Skill=302940 | When team mates receive a long-distance attack, the attacker receive 31% P.ATK damage. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302940_Ancient_Reflect_1.png
+  [302941] Ancient . Reflect +2                   | Bậc=II   Q=6 Skill=302941 | When team mates receive a long-distance attack, the attacker receive 32% P.ATK damage. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302941_Ancient_Reflect_2.png
+  [302942] Ancient . Reflect +3                   | Bậc=III  Q=6 Skill=302942 | When team mates receive a long-distance attack, the attacker receive 33% P.ATK damage. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302942_Ancient_Reflect_3.png
+  [302943] Ancient . Reflect +4                   | Bậc=IV   Q=6 Skill=302943 | When team mates receive a long-distance attack, the attacker receive 34% P.ATK damage. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302943_Ancient_Reflect_4.png
+  [302944] Ancient . Reflect +5                   | Bậc=+5   Q=6 Skill=302944 | When team mates receive a long-distance attack, the attacker receive 35% P.ATK damage. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302944_Ancient_Reflect_5.png
+  [302945] Ancient . Reflect +6                   | Bậc=+6   Q=6 Skill=302945 | When team mates receive a long-distance attack, the attacker receive 36% P.ATK damage. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302945_Ancient_Reflect_6.png
+  [302946] Ancient . Reflect +7                   | Bậc=+7   Q=6 Skill=302946 | When team mates receive a long-distance attack, the attacker receive 37% P.ATK damage. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302946_Ancient_Reflect_7.png
+  [302947] Ancient . Reflect +8                   | Bậc=+8   Q=6 Skill=302947 | When team mates receive a long-distance attack, the attacker receive 38% P.ATK damage. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302947_Ancient_Reflect_8.png
+  [302948] Ancient . Reflect +9                   | Bậc=+9   Q=6 Skill=302948 | When team mates receive a long-distance attack, the attacker receive 39% P.ATK damage. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302948_Ancient_Reflect_9.png
+  [302949] Ancient . Reflect +10                  | Bậc=+10  Q=6 Skill=302949 | When team mates receive a long-distance attack, the attacker receive 40% P.ATK damage. -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/302949_Ancient_Reflect_10.png
+  [303040] Ancient . Focus Blast +1               | Bậc=I    Q=6 Skill=303040 | Restore 10% rage at the beginning of every round, with an additional 5% to recover 10% rage -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303040_Ancient_Focus_Blast_1.png
+  [303041] Ancient . Focus Blast +2               | Bậc=II   Q=6 Skill=303041 | Restore 10% rage at the beginning of every round, with an additional 10% to recover 10% rage -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303041_Ancient_Focus_Blast_2.png
+  [303042] Ancient . Focus Blast +3               | Bậc=III  Q=6 Skill=303042 | Restore 10% rage at the beginning of every round, with an additional 15% to recover 10% rage -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303042_Ancient_Focus_Blast_3.png
+  [303043] Ancient . Focus Blast +4               | Bậc=IV   Q=6 Skill=303043 | Restore 10% rage at the beginning of every round, with an additional 20% to recover 10% rage -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303043_Ancient_Focus_Blast_4.png
+  [303044] Ancient . Focus Blast +5               | Bậc=+5   Q=6 Skill=303044 | Restore 10% rage at the beginning of every round, with an additional 25% to recover 10% rage -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303044_Ancient_Focus_Blast_5.png
+  [303045] Ancient . Focus Blast +6               | Bậc=+6   Q=6 Skill=303045 | Restore 10% rage at the beginning of every round, with an additional 30% to recover 10% rage -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303045_Ancient_Focus_Blast_6.png
+  [303046] Ancient . Focus Blast +7               | Bậc=+7   Q=6 Skill=303046 | Restore 10% rage at the beginning of every round, with an additional 35% to recover 10% rage -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303046_Ancient_Focus_Blast_7.png
+  [303047] Ancient . Focus Blast +8               | Bậc=+8   Q=6 Skill=303047 | Restore 10% rage at the beginning of every round, with an additional 40% to recover 10% rage -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303047_Ancient_Focus_Blast_8.png
+  [303048] Ancient . Focus Blast +9               | Bậc=+9   Q=6 Skill=303048 | Restore 10% rage at the beginning of every round, with an additional 45% to recover 10% rage -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303048_Ancient_Focus_Blast_9.png
+  [303049] Ancient . Focus Blast +10              | Bậc=+10  Q=6 Skill=303049 | Restore 10% rage at the beginning of every round, with an additional 50% to recover 10% rage -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303049_Ancient_Focus_Blast_10.png
+  [303110] Ancient . High +1                      | Bậc=I    Q=6 Skill=303110 | Have 51% rage when beginning to act -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303110_Ancient_High_1.png
+  [303111] Ancient . High +2                      | Bậc=II   Q=6 Skill=303111 | Have 52% rage when beginning to act -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303111_Ancient_High_2.png
+  [303112] Ancient . High +3                      | Bậc=III  Q=6 Skill=303112 | Have 53% rage when beginning to act -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303112_Ancient_High_3.png
+  [303113] Ancient . High +4                      | Bậc=IV   Q=6 Skill=303113 | Have 54% rage when beginning to act -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303113_Ancient_High_4.png
+  [303114] Ancient . High +5                      | Bậc=+5   Q=6 Skill=303114 | Have 55% rage when beginning to act -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303114_Ancient_High_5.png
+  [303115] Ancient . High +6                      | Bậc=+6   Q=6 Skill=303115 | Have 56% rage when beginning to act -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303115_Ancient_High_6.png
+  [303116] Ancient . High +7                      | Bậc=+7   Q=6 Skill=303116 | Have 57% rage when beginning to act -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303116_Ancient_High_7.png
+  [303117] Ancient . High +8                      | Bậc=+8   Q=6 Skill=303117 | Have 58% rage when beginning to act -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303117_Ancient_High_8.png
+  [303118] Ancient . High +9                      | Bậc=+9   Q=6 Skill=303118 | Have 59% rage when beginning to act -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303118_Ancient_High_9.png
+  [303119] Ancient . High +10                     | Bậc=+10  Q=6 Skill=303119 | Have 60% rage when beginning to act -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303119_Ancient_High_10.png
+  [303240] Ancient . Defend +1                    | Bậc=I    Q=6 Skill=303240 | Physical damage suffered reduced so 12.6% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303240_Ancient_Defend_1.png
+  [303241] Ancient . Defend +2                    | Bậc=II   Q=6 Skill=303241 | Physical damage suffered reduced so 13.2% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303241_Ancient_Defend_2.png
+  [303242] Ancient . Defend +3                    | Bậc=III  Q=6 Skill=303242 | Physical damage suffered reduced so 13.8% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303242_Ancient_Defend_3.png
+  [303243] Ancient . Defend +4                    | Bậc=IV   Q=6 Skill=303243 | Physical damage suffered reduced so 14.4% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303243_Ancient_Defend_4.png
+  [303244] Ancient . Defend +5                    | Bậc=+5   Q=6 Skill=303244 | Reduce all physical damage by 15% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303244_Ancient_Defend_5.png
+  [303245] Ancient . Defend +6                    | Bậc=+6   Q=6 Skill=303245 | Physical damage suffered reduced so 15.6% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303245_Ancient_Defend_6.png
+  [303246] Ancient . Defend +7                    | Bậc=+7   Q=6 Skill=303246 | Physical damage suffered reduced so 16.2% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303246_Ancient_Defend_7.png
+  [303247] Ancient . Defend +8                    | Bậc=+8   Q=6 Skill=303247 | Physical damage suffered reduced so 16.8% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303247_Ancient_Defend_8.png
+  [303248] Ancient . Defend +9                    | Bậc=+9   Q=6 Skill=303248 | Physical damage suffered reduced so 17.4% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303248_Ancient_Defend_9.png
+  [303249] Ancient . Defend +10                   | Bậc=+10  Q=6 Skill=303249 | Reduce all physical damage by 18% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303249_Ancient_Defend_10.png
+  [303340] Ancient . Synthesis +1                 | Bậc=I    Q=6 Skill=303340 | When healing self, the effect is enhanced by 103% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303340_Ancient_Synthesis_1.png
+  [303341] Ancient . Synthesis +2                 | Bậc=II   Q=6 Skill=303341 | When healing self, the effect is enhanced by 106% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303341_Ancient_Synthesis_2.png
+  [303342] Ancient . Synthesis +3                 | Bậc=III  Q=6 Skill=303342 | When healing self, the effect is enhanced by 109% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303342_Ancient_Synthesis_3.png
+  [303343] Ancient . Synthesis +4                 | Bậc=IV   Q=6 Skill=303343 | When healing self, the effect is enhanced by 112% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303343_Ancient_Synthesis_4.png
+  [303344] Ancient . Synthesis +5                 | Bậc=+5   Q=6 Skill=303344 | When healing self, the effect is enhanced by 115% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303344_Ancient_Synthesis_5.png
+  [303345] Ancient . Synthesis +6                 | Bậc=+6   Q=6 Skill=303345 | When healing self, the effect is enhanced by 118% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303345_Ancient_Synthesis_6.png
+  [303346] Ancient . Synthesis +7                 | Bậc=+7   Q=6 Skill=303346 | When healing self, the effect is enhanced by 121% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303346_Ancient_Synthesis_7.png
+  [303347] Ancient . Synthesis +8                 | Bậc=+8   Q=6 Skill=303347 | When healing self, the effect is enhanced by 124% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303347_Ancient_Synthesis_8.png
+  [303348] Ancient . Synthesis +9                 | Bậc=+9   Q=6 Skill=303348 | When healing self, the effect is enhanced by 127% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303348_Ancient_Synthesis_9.png
+  [303349] Ancient . Synthesis +10                | Bậc=+10  Q=6 Skill=303349 | When healing self, the effect is enhanced by 130% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303349_Ancient_Synthesis_10.png
+  [303440] Ancient . Water Res +1                 | Bậc=I    Q=6 Skill=303440 | When receiving Water Type SK.ATK, reduce damage taken by 21% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303440_Ancient_Water_Res_1.png
+  [303441] Ancient . Water Res +2                 | Bậc=II   Q=6 Skill=303441 | When receiving Water Type SK.ATK, reduce damage taken by 22% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303441_Ancient_Water_Res_2.png
+  [303442] Ancient . Water Res +3                 | Bậc=III  Q=6 Skill=303442 | When receiving Water Type SK.ATK, reduce damage taken by 23% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303442_Ancient_Water_Res_3.png
+  [303443] Ancient . Water Res +4                 | Bậc=IV   Q=6 Skill=303443 | When receiving Water Type SK.ATK, reduce damage taken by 24% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303443_Ancient_Water_Res_4.png
+  [303444] Ancient . Water Res +5                 | Bậc=+5   Q=6 Skill=303444 | When receiving Water Type SK.ATK, reduce damage taken by 25% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303444_Ancient_Water_Res_5.png
+  [303445] Ancient . Water Res +6                 | Bậc=+6   Q=6 Skill=303445 | When receiving Water Type SK.ATK, reduce damage taken by 26% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303445_Ancient_Water_Res_6.png
+  [303446] Ancient . Water Res +7                 | Bậc=+7   Q=6 Skill=303446 | When receiving Water Type SK.ATK, reduce damage taken by 27% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303446_Ancient_Water_Res_7.png
+  [303447] Ancient . Water Res +8                 | Bậc=+8   Q=6 Skill=303447 | When receiving Water Type SK.ATK, reduce damage taken by 28% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303447_Ancient_Water_Res_8.png
+  [303448] Ancient . Water Res +9                 | Bậc=+9   Q=6 Skill=303448 | When receiving Water Type SK.ATK, reduce damage taken by 29% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303448_Ancient_Water_Res_9.png
+  [303449] Ancient . Water Res +10                | Bậc=+10  Q=6 Skill=303449 | When receiving Water Type SK.ATK, reduce damage taken by 30% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303449_Ancient_Water_Res_10.png
+  [303540] Ancient . Ghost Res +1                 | Bậc=I    Q=6 Skill=303540 | When receiving Ghost Type SK.ATK, reduce damage taken by 21% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303540_Ancient_Ghost_Res_1.png
+  [303541] Ancient . Ghost Res +2                 | Bậc=II   Q=6 Skill=303541 | When receiving Ghost Type SK.ATK, reduce damage taken by 22% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303541_Ancient_Ghost_Res_2.png
+  [303542] Ancient . Ghost Res +3                 | Bậc=III  Q=6 Skill=303542 | When receiving Ghost Type SK.ATK, reduce damage taken by 23% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303542_Ancient_Ghost_Res_3.png
+  [303543] Ancient . Ghost Res +4                 | Bậc=IV   Q=6 Skill=303543 | When receiving Ghost Type SK.ATK, reduce damage taken by 24% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303543_Ancient_Ghost_Res_4.png
+  [303544] Ancient . Ghost Res +5                 | Bậc=+5   Q=6 Skill=303544 | When receiving Ghost Type SK.ATK, reduce damage taken by 25% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303544_Ancient_Ghost_Res_5.png
+  [303545] Ancient . Ghost Res +6                 | Bậc=+6   Q=6 Skill=303545 | When receiving Ghost Type SK.ATK, reduce damage taken by 26% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303545_Ancient_Ghost_Res_6.png
+  [303546] Ancient . Ghost Res +7                 | Bậc=+7   Q=6 Skill=303546 | When receiving Ghost Type SK.ATK, reduce damage taken by 27% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303546_Ancient_Ghost_Res_7.png
+  [303547] Ancient . Ghost Res +8                 | Bậc=+8   Q=6 Skill=303547 | When receiving Ghost Type SK.ATK, reduce damage taken by 28% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303547_Ancient_Ghost_Res_8.png
+  [303548] Ancient . Ghost Res +9                 | Bậc=+9   Q=6 Skill=303548 | When receiving Ghost Type SK.ATK, reduce damage taken by 29% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303548_Ancient_Ghost_Res_9.png
+  [303549] Ancient . Ghost Res +10                | Bậc=+10  Q=6 Skill=303549 | When receiving Ghost Type SK.ATK, reduce damage taken by 30% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303549_Ancient_Ghost_Res_10.png
+  [303640] · Res ancient flight +1                | Bậc=I    Q=6 Skill=303640 | When receiving Flying Type SK.ATK, reduce damage taken by 21% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303640_Res_ancient_flight_1.png
+  [303641] · Res ancient flight +2                | Bậc=II   Q=6 Skill=303641 | When receiving Flying Type SK.ATK, reduce damage taken by 22% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303641_Res_ancient_flight_2.png
+  [303642] · Res ancient flight +3                | Bậc=III  Q=6 Skill=303642 | When receiving Flying Type SK.ATK, reduce damage taken by 23% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303642_Res_ancient_flight_3.png
+  [303643] · Res ancient flight +4                | Bậc=IV   Q=6 Skill=303643 | When receiving Flying Type SK.ATK, reduce damage taken by 24% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303643_Res_ancient_flight_4.png
+  [303644] · Res ancient flight +5                | Bậc=+5   Q=6 Skill=303644 | When receiving Flying Type SK.ATK, reduce damage taken by 25% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303644_Res_ancient_flight_5.png
+  [303645] · Res ancient flight +6                | Bậc=+6   Q=6 Skill=303645 | When receiving Flying Type SK.ATK, reduce damage taken by 26% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303645_Res_ancient_flight_6.png
+  [303646] · Res ancient flight +7                | Bậc=+7   Q=6 Skill=303646 | When receiving Flying Type SK.ATK, reduce damage taken by 27% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303646_Res_ancient_flight_7.png
+  [303647] · Res ancient flight +8                | Bậc=+8   Q=6 Skill=303647 | When receiving Flying Type SK.ATK, reduce damage taken by 28% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303647_Res_ancient_flight_8.png
+  [303648] · Res ancient flight +9                | Bậc=+9   Q=6 Skill=303648 | When receiving Flying Type SK.ATK, reduce damage taken by 29% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303648_Res_ancient_flight_9.png
+  [303649] · Res ancient flight +10               | Bậc=+10  Q=6 Skill=303649 | When receiving Flying Type SK.ATK, reduce damage taken by 30% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303649_Res_ancient_flight_10.png
+  [303740] Ancient . Evil Res +1                  | Bậc=I    Q=6 Skill=303740 | When receiving Evil Type SK.ATK, reduce damage taken by 21% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303740_Ancient_Evil_Res_1.png
+  [303741] Ancient . Evil Res +2                  | Bậc=II   Q=6 Skill=303741 | When receiving Evil Type SK.ATK, reduce damage taken by 22% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303741_Ancient_Evil_Res_2.png
+  [303742] Ancient . Evil Res +3                  | Bậc=III  Q=6 Skill=303742 | When receiving Evil Type SK.ATK, reduce damage taken by 23% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303742_Ancient_Evil_Res_3.png
+  [303743] Ancient . Evil Res +4                  | Bậc=IV   Q=6 Skill=303743 | When receiving Evil Type SK.ATK, reduce damage taken by 24% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303743_Ancient_Evil_Res_4.png
+  [303744] Ancient . Evil Res +5                  | Bậc=+5   Q=6 Skill=303744 | When receiving Evil Type SK.ATK, reduce damage taken by 25% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303744_Ancient_Evil_Res_5.png
+  [303745] Ancient . Evil Res +6                  | Bậc=+6   Q=6 Skill=303745 | When receiving Evil Type SK.ATK, reduce damage taken by 26% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303745_Ancient_Evil_Res_6.png
+  [303746] Ancient . Evil Res +7                  | Bậc=+7   Q=6 Skill=303746 | When receiving Evil Type SK.ATK, reduce damage taken by 27% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303746_Ancient_Evil_Res_7.png
+  [303747] Ancient . Evil Res +8                  | Bậc=+8   Q=6 Skill=303747 | When receiving Evil Type SK.ATK, reduce damage taken by 28% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303747_Ancient_Evil_Res_8.png
+  [303748] Ancient . Evil Res +9                  | Bậc=+9   Q=6 Skill=303748 | When receiving Evil Type SK.ATK, reduce damage taken by 29% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303748_Ancient_Evil_Res_9.png
+  [303749] Ancient . Evil Res +10                 | Bậc=+10  Q=6 Skill=303749 | When receiving Evil Type SK.ATK, reduce damage taken by 30% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303749_Ancient_Evil_Res_10.png
+  [303840] Ancient . Dragon Res +1                | Bậc=I    Q=6 Skill=303840 | When receiving Dragon Type SK.ATK, reduce damage taken by 21% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303840_Ancient_Dragon_Res_1.png
+  [303841] Ancient . Dragon Res +2                | Bậc=II   Q=6 Skill=303841 | When receiving Dragon Type SK.ATK, reduce damage taken by 22% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303841_Ancient_Dragon_Res_2.png
+  [303842] Ancient . Dragon Res +3                | Bậc=III  Q=6 Skill=303842 | When receiving Dragon Type SK.ATK, reduce damage taken by 23% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303842_Ancient_Dragon_Res_3.png
+  [303843] Ancient . Dragon Res +4                | Bậc=IV   Q=6 Skill=303843 | When receiving Dragon Type SK.ATK, reduce damage taken by 24% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303843_Ancient_Dragon_Res_4.png
+  [303844] Ancient . Dragon Res +5                | Bậc=+5   Q=6 Skill=303844 | When receiving Dragon Type SK.ATK, reduce damage taken by 25% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303844_Ancient_Dragon_Res_5.png
+  [303845] Ancient . Dragon Res +6                | Bậc=+6   Q=6 Skill=303845 | When receiving Dragon Type SK.ATK, reduce damage taken by 26% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303845_Ancient_Dragon_Res_6.png
+  [303846] Ancient . Dragon Res +7                | Bậc=+7   Q=6 Skill=303846 | When receiving Dragon Type SK.ATK, reduce damage taken by 27% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303846_Ancient_Dragon_Res_7.png
+  [303847] Ancient . Dragon Res +8                | Bậc=+8   Q=6 Skill=303847 | When receiving Dragon Type SK.ATK, reduce damage taken by 28% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303847_Ancient_Dragon_Res_8.png
+  [303848] Ancient . Dragon Res +9                | Bậc=+9   Q=6 Skill=303848 | When receiving Dragon Type SK.ATK, reduce damage taken by 29% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303848_Ancient_Dragon_Res_9.png
+  [303849] Ancient . Dragon Res +10               | Bậc=+10  Q=6 Skill=303849 | When receiving Dragon Type SK.ATK, reduce damage taken by 30% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303849_Ancient_Dragon_Res_10.png
+  [303940] Ancient . Grass Res +1                 | Bậc=I    Q=6 Skill=303940 | When receiving Grass Type SK.ATK, reduce damage taken by 21% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303940_Ancient_Grass_Res_1.png
+  [303941] Ancient . Grass Res +2                 | Bậc=II   Q=6 Skill=303941 | When receiving Grass Type SK.ATK, reduce damage taken by 22% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303941_Ancient_Grass_Res_2.png
+  [303942] Ancient . Grass Res +3                 | Bậc=III  Q=6 Skill=303942 | When receiving Grass Type SK.ATK, reduce damage taken by 23% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303942_Ancient_Grass_Res_3.png
+  [303943] Ancient . Grass Res +4                 | Bậc=IV   Q=6 Skill=303943 | When receiving Grass Type SK.ATK, reduce damage taken by 24% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303943_Ancient_Grass_Res_4.png
+  [303944] Ancient . Grass Res +5                 | Bậc=+5   Q=6 Skill=303944 | When receiving Grass Type SK.ATK, reduce damage taken by 25% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303944_Ancient_Grass_Res_5.png
+  [303945] Ancient . Grass Res +6                 | Bậc=+6   Q=6 Skill=303945 | When receiving Grass Type SK.ATK, reduce damage taken by 26% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303945_Ancient_Grass_Res_6.png
+  [303946] Ancient . Grass Res +7                 | Bậc=+7   Q=6 Skill=303946 | When receiving Grass Type SK.ATK, reduce damage taken by 27% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303946_Ancient_Grass_Res_7.png
+  [303947] Ancient . Grass Res +8                 | Bậc=+8   Q=6 Skill=303947 | When receiving Grass Type SK.ATK, reduce damage taken by 28% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303947_Ancient_Grass_Res_8.png
+  [303948] Ancient . Grass Res +9                 | Bậc=+9   Q=6 Skill=303948 | When receiving Grass Type SK.ATK, reduce damage taken by 29% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303948_Ancient_Grass_Res_9.png
+  [303949] Ancient . Grass Res +10                | Bậc=+10  Q=6 Skill=303949 | When receiving Grass Type SK.ATK, reduce damage taken by 30% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/303949_Ancient_Grass_Res_10.png
+  [304040] Ancient . Ice Res +1                   | Bậc=I    Q=6 Skill=304040 | When receiving Ice Type SK.ATK, reduce damage taken by 21% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304040_Ancient_Ice_Res_1.png
+  [304041] Ancient . Ice Res +2                   | Bậc=II   Q=6 Skill=304041 | When receiving Ice Type SK.ATK, reduce damage taken by 22% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304041_Ancient_Ice_Res_2.png
+  [304042] Ancient . Ice Res +3                   | Bậc=III  Q=6 Skill=304042 | When receiving Ice Type SK.ATK, reduce damage taken by 23% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304042_Ancient_Ice_Res_3.png
+  [304043] Ancient . Ice Res +4                   | Bậc=IV   Q=6 Skill=304043 | When receiving Ice Type SK.ATK, reduce damage taken by 24% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304043_Ancient_Ice_Res_4.png
+  [304044] Ancient . Ice Res +5                   | Bậc=+5   Q=6 Skill=304044 | When receiving Ice Type SK.ATK, reduce damage taken by 25% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304044_Ancient_Ice_Res_5.png
+  [304045] Ancient . Ice Res +6                   | Bậc=+6   Q=6 Skill=304045 | When receiving Ice Type SK.ATK, reduce damage taken by 26% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304045_Ancient_Ice_Res_6.png
+  [304046] Ancient . Ice Res +7                   | Bậc=+7   Q=6 Skill=304046 | When receiving Ice Type SK.ATK, reduce damage taken by 27% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304046_Ancient_Ice_Res_7.png
+  [304047] Ancient . Ice Res +8                   | Bậc=+8   Q=6 Skill=304047 | When receiving Ice Type SK.ATK, reduce damage taken by 28% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304047_Ancient_Ice_Res_8.png
+  [304048] Ancient . Ice Res +9                   | Bậc=+9   Q=6 Skill=304048 | When receiving Ice Type SK.ATK, reduce damage taken by 29% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304048_Ancient_Ice_Res_9.png
+  [304049] Ancient . Ice Res +10                  | Bậc=+10  Q=6 Skill=304049 | When receiving Ice Type SK.ATK, reduce damage taken by 30% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304049_Ancient_Ice_Res_10.png
+  [304140] Ancient . Poison Res +1                | Bậc=I    Q=6 Skill=304140 | When receiving Posion Type  SK.ATK, reduce damage taken by 21% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304140_Ancient_Poison_Res_1.png
+  [304141] Ancient . Poison Res +2                | Bậc=II   Q=6 Skill=304141 | When receiving Posion Type  SK.ATK, reduce damage taken by 22% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304141_Ancient_Poison_Res_2.png
+  [304142] Ancient . Poison Res +3                | Bậc=III  Q=6 Skill=304142 | When receiving Posion Type  SK.ATK, reduce damage taken by 23% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304142_Ancient_Poison_Res_3.png
+  [304143] Ancient . Poison Res +4                | Bậc=IV   Q=6 Skill=304143 | When receiving Posion Type  SK.ATK, reduce damage taken by 24% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304143_Ancient_Poison_Res_4.png
+  [304144] Ancient . Poison Res +5                | Bậc=+5   Q=6 Skill=304144 | When receiving Posion Type  SK.ATK, reduce damage taken by 25% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304144_Ancient_Poison_Res_5.png
+  [304145] Ancient . Poison Res +6                | Bậc=+6   Q=6 Skill=304145 | When receiving Posion Type  SK.ATK, reduce damage taken by 26% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304145_Ancient_Poison_Res_6.png
+  [304146] Ancient . Poison Res +7                | Bậc=+7   Q=6 Skill=304146 | When receiving Posion Type  SK.ATK, reduce damage taken by 27% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304146_Ancient_Poison_Res_7.png
+  [304147] Ancient . Poison Res +8                | Bậc=+8   Q=6 Skill=304147 | When receiving Posion Type  SK.ATK, reduce damage taken by 28% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304147_Ancient_Poison_Res_8.png
+  [304148] Ancient . Poison Res +9                | Bậc=+9   Q=6 Skill=304148 | When receiving Posion Type  SK.ATK, reduce damage taken by 29% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304148_Ancient_Poison_Res_9.png
+  [304149] Ancient . Poison Res +10               | Bậc=+10  Q=6 Skill=304149 | When receiving Posion Type  SK.ATK, reduce damage taken by 30% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304149_Ancient_Poison_Res_10.png
+  [304240] Ancient . Steel Res +1                 | Bậc=I    Q=6 Skill=304240 | When receiving Steel Type SK.ATK, reduce damage taken by 21% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304240_Ancient_Steel_Res_1.png
+  [304241] Ancient . Steel Res +2                 | Bậc=II   Q=6 Skill=304241 | When receiving Steel Type SK.ATK, reduce damage taken by 22% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304241_Ancient_Steel_Res_2.png
+  [304242] Ancient . Steel Res +3                 | Bậc=III  Q=6 Skill=304242 | When receiving Steel Type SK.ATK, reduce damage taken by 23% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304242_Ancient_Steel_Res_3.png
+  [304243] Ancient . Steel Res +4                 | Bậc=IV   Q=6 Skill=304243 | When receiving Steel Type SK.ATK, reduce damage taken by 24% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304243_Ancient_Steel_Res_4.png
+  [304244] Ancient . Steel Res +5                 | Bậc=+5   Q=6 Skill=304244 | When receiving Steel Type SK.ATK, reduce damage taken by 25% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304244_Ancient_Steel_Res_5.png
+  [304245] Ancient . Steel Res +6                 | Bậc=+6   Q=6 Skill=304245 | When receiving Steel Type SK.ATK, reduce damage taken by 26% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304245_Ancient_Steel_Res_6.png
+  [304246] Ancient . Steel Res +7                 | Bậc=+7   Q=6 Skill=304246 | When receiving Steel Type SK.ATK, reduce damage taken by 27% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304246_Ancient_Steel_Res_7.png
+  [304247] Ancient . Steel Res +8                 | Bậc=+8   Q=6 Skill=304247 | When receiving Steel Type SK.ATK, reduce damage taken by 28% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304247_Ancient_Steel_Res_8.png
+  [304248] Ancient . Steel Res +9                 | Bậc=+9   Q=6 Skill=304248 | When receiving Steel Type SK.ATK, reduce damage taken by 29% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304248_Ancient_Steel_Res_9.png
+  [304249] Ancient . Steel Res +10                | Bậc=+10  Q=6 Skill=304249 | When receiving Steel Type SK.ATK, reduce damage taken by 30% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304249_Ancient_Steel_Res_10.png
+  [304340] Ancient . Bug Res +1                   | Bậc=I    Q=6 Skill=304340 | When receiving Bug Type SK.ATK, reduce damage taken by 21% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304340_Ancient_Bug_Res_1.png
+  [304341] Ancient . Bug Res +2                   | Bậc=II   Q=6 Skill=304341 | When receiving Bug Type SK.ATK, reduce damage taken by 22% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304341_Ancient_Bug_Res_2.png
+  [304342] Ancient . Bug Res +3                   | Bậc=III  Q=6 Skill=304342 | When receiving Bug Type SK.ATK, reduce damage taken by 23% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304342_Ancient_Bug_Res_3.png
+  [304343] Ancient . Bug Res +4                   | Bậc=IV   Q=6 Skill=304343 | When receiving Bug Type SK.ATK, reduce damage taken by 24% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304343_Ancient_Bug_Res_4.png
+  [304344] Ancient . Bug Res +5                   | Bậc=+5   Q=6 Skill=304344 | When receiving Bug Type SK.ATK, reduce damage taken by 25% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304344_Ancient_Bug_Res_5.png
+  [304345] Ancient . Bug Res +6                   | Bậc=+6   Q=6 Skill=304345 | When receiving Bug Type SK.ATK, reduce damage taken by 26% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304345_Ancient_Bug_Res_6.png
+  [304346] Ancient . Bug Res +7                   | Bậc=+7   Q=6 Skill=304346 | When receiving Bug Type SK.ATK, reduce damage taken by 27% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304346_Ancient_Bug_Res_7.png
+  [304347] Ancient . Bug Res +8                   | Bậc=+8   Q=6 Skill=304347 | When receiving Bug Type SK.ATK, reduce damage taken by 28% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304347_Ancient_Bug_Res_8.png
+  [304348] Ancient . Bug Res +9                   | Bậc=+9   Q=6 Skill=304348 | When receiving Bug Type SK.ATK, reduce damage taken by 29% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304348_Ancient_Bug_Res_9.png
+  [304349] Ancient . Bug Res +10                  | Bậc=+10  Q=6 Skill=304349 | When receiving Bug Type SK.ATK, reduce damage taken by 30% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304349_Ancient_Bug_Res_10.png
+  [304440] Ancient · Fighting Res +1              | Bậc=I    Q=6 Skill=304440 | When receiving Fighting Type SK.ATK, reduce damage taken by 21% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304440_Ancient_Fighting_Res_1.png
+  [304441] Ancient · Fighting Res +2              | Bậc=II   Q=6 Skill=304441 | When receiving Fighting Type SK.ATK, reduce damage taken by 22% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304441_Ancient_Fighting_Res_2.png
+  [304442] Ancient · Fighting Res +3              | Bậc=III  Q=6 Skill=304442 | When receiving Fighting Type SK.ATK, reduce damage taken by 23% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304442_Ancient_Fighting_Res_3.png
+  [304443] Ancient · Fighting Res +4              | Bậc=IV   Q=6 Skill=304443 | When receiving Fighting Type SK.ATK, reduce damage taken by 24% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304443_Ancient_Fighting_Res_4.png
+  [304444] Ancient · Fighting Res +5              | Bậc=+5   Q=6 Skill=304444 | When receiving Fighting Type SK.ATK, reduce damage taken by 25% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304444_Ancient_Fighting_Res_5.png
+  [304445] Ancient · Fighting Res +6              | Bậc=+6   Q=6 Skill=304445 | When receiving Fighting Type SK.ATK, reduce damage taken by 26% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304445_Ancient_Fighting_Res_6.png
+  [304446] Ancient · Fighting Res +7              | Bậc=+7   Q=6 Skill=304446 | When receiving Fighting Type SK.ATK, reduce damage taken by 27% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304446_Ancient_Fighting_Res_7.png
+  [304447] Ancient · Fighting Res +8              | Bậc=+8   Q=6 Skill=304447 | When receiving Fighting Type SK.ATK, reduce damage taken by 28% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304447_Ancient_Fighting_Res_8.png
+  [304448] Ancient · Fighting Res +9              | Bậc=+9   Q=6 Skill=304448 | When receiving Fighting Type SK.ATK, reduce damage taken by 29% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304448_Ancient_Fighting_Res_9.png
+  [304449] Ancient · Fighting Res +10             | Bậc=+10  Q=6 Skill=304449 | When receiving Fighting Type SK.ATK, reduce damage taken by 30% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304449_Ancient_Fighting_Res_10.png
+  [304540] Ancient . Rock Res +1                  | Bậc=I    Q=6 Skill=304540 | When receiving Rock Type SK.ATK, reduce damage taken by 21% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304540_Ancient_Rock_Res_1.png
+  [304541] Ancient . Rock Res +2                  | Bậc=II   Q=6 Skill=304541 | When receiving Rock Type SK.ATK, reduce damage taken by 22% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304541_Ancient_Rock_Res_2.png
+  [304542] Ancient . Rock Res +3                  | Bậc=III  Q=6 Skill=304542 | When receiving Rock Type SK.ATK, reduce damage taken by 23% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304542_Ancient_Rock_Res_3.png
+  [304543] Ancient . Rock Res +4                  | Bậc=IV   Q=6 Skill=304543 | When receiving Rock Type SK.ATK, reduce damage taken by 24% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304543_Ancient_Rock_Res_4.png
+  [304544] Ancient . Rock Res +5                  | Bậc=+5   Q=6 Skill=304544 | When receiving Rock Type SK.ATK, reduce damage taken by 25% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304544_Ancient_Rock_Res_5.png
+  [304545] Ancient . Rock Res +6                  | Bậc=+6   Q=6 Skill=304545 | When receiving Rock Type SK.ATK, reduce damage taken by 26% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304545_Ancient_Rock_Res_6.png
+  [304546] Ancient . Rock Res +7                  | Bậc=+7   Q=6 Skill=304546 | When receiving Rock Type SK.ATK, reduce damage taken by 27% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304546_Ancient_Rock_Res_7.png
+  [304547] Ancient . Rock Res +8                  | Bậc=+8   Q=6 Skill=304547 | When receiving Rock Type SK.ATK, reduce damage taken by 28% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304547_Ancient_Rock_Res_8.png
+  [304548] Ancient . Rock Res +9                  | Bậc=+9   Q=6 Skill=304548 | When receiving Rock Type SK.ATK, reduce damage taken by 29% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304548_Ancient_Rock_Res_9.png
+  [304549] Ancient . Rock Res +10                 | Bậc=+10  Q=6 Skill=304549 | When receiving Rock Type SK.ATK, reduce damage taken by 30% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304549_Ancient_Rock_Res_10.png
+  [304640] Ancient • Normal Res +1                | Bậc=I    Q=6 Skill=304640 | When receiving Normal Type SK.ATK, reduce damage taken by 21% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304640_Ancient_Normal_Res_1.png
+  [304641] Ancient • Normal Res +2                | Bậc=II   Q=6 Skill=304641 | When receiving Normal Type SK.ATK, reduce damage taken by 22% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304641_Ancient_Normal_Res_2.png
+  [304642] Ancient • Normal Res +3                | Bậc=III  Q=6 Skill=304642 | When receiving Normal Type SK.ATK, reduce damage taken by 23% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304642_Ancient_Normal_Res_3.png
+  [304643] Ancient • Normal Res +4                | Bậc=IV   Q=6 Skill=304643 | When receiving Normal Type SK.ATK, reduce damage taken by 24% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304643_Ancient_Normal_Res_4.png
+  [304644] Ancient • Normal Res +5                | Bậc=+5   Q=6 Skill=304644 | When receiving Normal Type SK.ATK, reduce damage taken by 25% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304644_Ancient_Normal_Res_5.png
+  [304645] Ancient • Normal Res +6                | Bậc=+6   Q=6 Skill=304645 | When receiving Normal Type SK.ATK, reduce damage taken by 26% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304645_Ancient_Normal_Res_6.png
+  [304646] Ancient • Normal Res +7                | Bậc=+7   Q=6 Skill=304646 | When receiving Normal Type SK.ATK, reduce damage taken by 27% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304646_Ancient_Normal_Res_7.png
+  [304647] Ancient • Normal Res +8                | Bậc=+8   Q=6 Skill=304647 | When receiving Normal Type SK.ATK, reduce damage taken by 28% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304647_Ancient_Normal_Res_8.png
+  [304648] Ancient • Normal Res +9                | Bậc=+9   Q=6 Skill=304648 | When receiving Normal Type SK.ATK, reduce damage taken by 29% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304648_Ancient_Normal_Res_9.png
+  [304649] Ancient • Normal Res +10               | Bậc=+10  Q=6 Skill=304649 | When receiving Normal Type SK.ATK, reduce damage taken by 30% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304649_Ancient_Normal_Res_10.png
+  [304740] Ancient . Ground Res +1                | Bậc=I    Q=6 Skill=304740 | by when the Ground Type SK.ATK, reduce damage taken by 21% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304740_Ancient_Ground_Res_1.png
+  [304741] Ancient . Ground Res +2                | Bậc=II   Q=6 Skill=304741 | by when the Ground Type SK.ATK, reduce damage taken by 22% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304741_Ancient_Ground_Res_2.png
+  [304742] Ancient . Ground Res +3                | Bậc=III  Q=6 Skill=304742 | by when the Ground Type SK.ATK, reduce damage taken by 23% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304742_Ancient_Ground_Res_3.png
+  [304743] Ancient . Ground Res +4                | Bậc=IV   Q=6 Skill=304743 | by when the Ground Type SK.ATK, reduce damage taken by 24% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304743_Ancient_Ground_Res_4.png
+  [304744] Ancient . Ground Res +5                | Bậc=+5   Q=6 Skill=304744 | by when the Ground Type SK.ATK, reduce damage taken by 25% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304744_Ancient_Ground_Res_5.png
+  [304745] Ancient . Ground Res +6                | Bậc=+6   Q=6 Skill=304745 | by when the Ground Type SK.ATK, reduce damage taken by 26% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304745_Ancient_Ground_Res_6.png
+  [304746] Ancient . Ground Res +7                | Bậc=+7   Q=6 Skill=304746 | by when the Ground Type SK.ATK, reduce damage taken by 27% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304746_Ancient_Ground_Res_7.png
+  [304747] Ancient . Ground Res +8                | Bậc=+8   Q=6 Skill=304747 | by when the Ground Type SK.ATK, reduce damage taken by 28% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304747_Ancient_Ground_Res_8.png
+  [304748] Ancient . Ground Res +9                | Bậc=+9   Q=6 Skill=304748 | by when the Ground Type SK.ATK, reduce damage taken by 29% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304748_Ancient_Ground_Res_9.png
+  [304749] Ancient . Ground Res +10               | Bậc=+10  Q=6 Skill=304749 | by when the Ground Type SK.ATK, reduce damage taken by 30% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304749_Ancient_Ground_Res_10.png
+  [304840] Ancient . Fire Res +1                  | Bậc=I    Q=6 Skill=304840 | When attacked by Fire Type skills, reduce damage taken by 21% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304840_Ancient_Fire_Res_1.png
+  [304841] Ancient . Fire Res +2                  | Bậc=II   Q=6 Skill=304841 | When attacked by Fire Type skills, reduce damage taken by 22% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304841_Ancient_Fire_Res_2.png
+  [304842] Ancient . Fire Res +3                  | Bậc=III  Q=6 Skill=304842 | When attacked by Fire Type skills, reduce damage taken by 23% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304842_Ancient_Fire_Res_3.png
+  [304843] Ancient . Fire Res +4                  | Bậc=IV   Q=6 Skill=304843 | When attacked by Fire Type skills, reduce damage taken by 24% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304843_Ancient_Fire_Res_4.png
+  [304844] Ancient . Fire Res +5                  | Bậc=+5   Q=6 Skill=304844 | When attacked by Fire Type skills, reduce damage taken by 25% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304844_Ancient_Fire_Res_5.png
+  [304845] Ancient . Fire Res +6                  | Bậc=+6   Q=6 Skill=304845 | When attacked by Fire Type skills, reduce damage taken by 26% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304845_Ancient_Fire_Res_6.png
+  [304846] Ancient . Fire Res +7                  | Bậc=+7   Q=6 Skill=304846 | When attacked by Fire Type skills, reduce damage taken by 27% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304846_Ancient_Fire_Res_7.png
+  [304847] Ancient . Fire Res +8                  | Bậc=+8   Q=6 Skill=304847 | When attacked by Fire Type skills, reduce damage taken by 28% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304847_Ancient_Fire_Res_8.png
+  [304848] Ancient . Fire Res +9                  | Bậc=+9   Q=6 Skill=304848 | When attacked by Fire Type skills, reduce damage taken by 29% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304848_Ancient_Fire_Res_9.png
+  [304849] Ancient . Fire Res +10                 | Bậc=+10  Q=6 Skill=304849 | When attacked by Fire Type skills, reduce damage taken by 30% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304849_Ancient_Fire_Res_10.png
+  [304940] Ancient . Psychic Res +1               | Bậc=I    Q=6 Skill=304940 | When receiving Psychic Type SK.ATK, reduce damage taken by 21% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304940_Ancient_Psychic_Res_1.png
+  [304941] Ancient . Psychic Res +2               | Bậc=II   Q=6 Skill=304941 | When receiving Psychic Type SK.ATK, reduce damage taken by 22% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304941_Ancient_Psychic_Res_2.png
+  [304942] Ancient . Psychic Res +3               | Bậc=III  Q=6 Skill=304942 | When receiving Psychic Type SK.ATK, reduce damage taken by 23% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304942_Ancient_Psychic_Res_3.png
+  [304943] Ancient . Psychic Res +4               | Bậc=IV   Q=6 Skill=304943 | When receiving Psychic Type SK.ATK, reduce damage taken by 24% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304943_Ancient_Psychic_Res_4.png
+  [304944] Ancient . Psychic Res +5               | Bậc=+5   Q=6 Skill=304944 | When receiving Psychic Type SK.ATK, reduce damage taken by 25% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304944_Ancient_Psychic_Res_5.png
+  [304945] Ancient . Psychic Res +6               | Bậc=+6   Q=6 Skill=304945 | When receiving Psychic Type SK.ATK, reduce damage taken by 26% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304945_Ancient_Psychic_Res_6.png
+  [304946] Ancient . Psychic Res +7               | Bậc=+7   Q=6 Skill=304946 | When receiving Psychic Type SK.ATK, reduce damage taken by 27% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304946_Ancient_Psychic_Res_7.png
+  [304947] Ancient . Psychic Res +8               | Bậc=+8   Q=6 Skill=304947 | When receiving Psychic Type SK.ATK, reduce damage taken by 28% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304947_Ancient_Psychic_Res_8.png
+  [304948] Ancient . Psychic Res +9               | Bậc=+9   Q=6 Skill=304948 | When receiving Psychic Type SK.ATK, reduce damage taken by 29% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304948_Ancient_Psychic_Res_9.png
+  [304949] Ancient . Psychic Res +10              | Bậc=+10  Q=6 Skill=304949 | When receiving Psychic Type SK.ATK, reduce damage taken by 30% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/304949_Ancient_Psychic_Res_10.png
+  [305040] Ancient . Fairy Res +1                 | Bậc=I    Q=6 Skill=305040 | When receiving Fairy Type SK.ATK, reduce damage taken by 21% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/305040_Ancient_Fairy_Res_1.png
+  [305041] Ancient . Fairy Res +2                 | Bậc=II   Q=6 Skill=305041 | When receiving Fairy Type SK.ATK, reduce damage taken by 22% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/305041_Ancient_Fairy_Res_2.png
+  [305042] Ancient . Fairy Res +3                 | Bậc=III  Q=6 Skill=305042 | When receiving Fairy Type SK.ATK, reduce damage taken by 23% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/305042_Ancient_Fairy_Res_3.png
+  [305043] Ancient . Fairy Res +4                 | Bậc=IV   Q=6 Skill=305043 | When receiving Fairy Type SK.ATK, reduce damage taken by 24% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/305043_Ancient_Fairy_Res_4.png
+  [305044] Ancient . Fairy Res +5                 | Bậc=+5   Q=6 Skill=305044 | When receiving Fairy Type SK.ATK, reduce damage taken by 25% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/305044_Ancient_Fairy_Res_5.png
+  [305045] Ancient . Fairy Res +6                 | Bậc=+6   Q=6 Skill=305045 | When receiving Fairy Type SK.ATK, reduce damage taken by 26% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/305045_Ancient_Fairy_Res_6.png
+  [305046] Ancient . Fairy Res +7                 | Bậc=+7   Q=6 Skill=305046 | When receiving Fairy Type SK.ATK, reduce damage taken by 27% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/305046_Ancient_Fairy_Res_7.png
+  [305047] Ancient . Fairy Res +8                 | Bậc=+8   Q=6 Skill=305047 | When receiving Fairy Type SK.ATK, reduce damage taken by 28% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/305047_Ancient_Fairy_Res_8.png
+  [305048] Ancient . Fairy Res +9                 | Bậc=+9   Q=6 Skill=305048 | When receiving Fairy Type SK.ATK, reduce damage taken by 29% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/305048_Ancient_Fairy_Res_9.png
+  [305049] Ancient . Fairy Res +10                | Bậc=+10  Q=6 Skill=305049 | When receiving Fairy Type SK.ATK, reduce damage taken by 30% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/305049_Ancient_Fairy_Res_10.png
+  [305140] Ancient . Electrical Typeal Res +1     | Bậc=I    Q=6 Skill=305140 | When receiving Electrical Type SK.ATK, reduce damage taken by 21% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/305140_Ancient_Electrical_Typeal_Res_1.png
+  [305141] Ancient . Electrical Typeal Res +2     | Bậc=II   Q=6 Skill=305141 | When receiving Electrical Type SK.ATK, reduce damage taken by 22% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/305141_Ancient_Electrical_Typeal_Res_2.png
+  [305142] Ancient . Electrical Typeal Res +3     | Bậc=III  Q=6 Skill=305142 | When receiving Electrical Type SK.ATK, reduce damage taken by 23% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/305142_Ancient_Electrical_Typeal_Res_3.png
+  [305143] Ancient . Electrical Typeal Res +4     | Bậc=IV   Q=6 Skill=305143 | When receiving Electrical Type SK.ATK, reduce damage taken by 24% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/305143_Ancient_Electrical_Typeal_Res_4.png
+  [305144] Ancient . Electrical Typeal Res +5     | Bậc=+5   Q=6 Skill=305144 | When receiving Electrical Type SK.ATK, reduce damage taken by 25% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/305144_Ancient_Electrical_Typeal_Res_5.png
+  [305145] Ancient . Electrical Typeal Res +6     | Bậc=+6   Q=6 Skill=305145 | When receiving Electrical Type SK.ATK, reduce damage taken by 26% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/305145_Ancient_Electrical_Typeal_Res_6.png
+  [305146] Ancient . Electrical Typeal Res +7     | Bậc=+7   Q=6 Skill=305146 | When receiving Electrical Type SK.ATK, reduce damage taken by 27% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/305146_Ancient_Electrical_Typeal_Res_7.png
+  [305147] Ancient . Electrical Typeal Res +8     | Bậc=+8   Q=6 Skill=305147 | When receiving Electrical Type SK.ATK, reduce damage taken by 28% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/305147_Ancient_Electrical_Typeal_Res_8.png
+  [305148] Ancient . Electrical Typeal Res +9     | Bậc=+9   Q=6 Skill=305148 | When receiving Electrical Type SK.ATK, reduce damage taken by 29% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/305148_Ancient_Electrical_Typeal_Res_9.png
+  [305149] Ancient . Electrical Typeal Res +10    | Bậc=+10  Q=6 Skill=305149 | When receiving Electrical Type SK.ATK, reduce damage taken by 30% -> Giai_Ma_Ky_Nang/Skill_Bi_Truyen/305149_Ancient_Electrical_Typeal_Res_10.png
+
+[2] MẪU BỘ KỸ NĂNG POKÉMON (15 MẪU ĐẦU + TAPU LELE)
+  - [20011] Charmander (B, Lửa, Bay)
+      Slot 1 (Thân mật 5): Fire Bullet | Hệ Lửa | Uy lực 45 | Open mouth and charge, attack all enemies with fire ball, causing damage to all foesFire typeSP.ATKdamages
+Range:Group Skill Power:45
+      Slot 2 (Thân mật 0): Fire Charge | Hệ Lửa | Uy lực 45 | User cloaks itself in fire and charges at the foe, causeFire typePhysical Attackdamages
+Range:single Skill Power:45
+      Slot 3 (Thân mật 10): Rock Tomb | Hệ Đá | Uy lực 25 | Slam on the ground, causing damage to all foesrock typeSP.ATKdamages
+Range:Group Skill Power:25
+      Slot 4 (Thân mật 20): Bite | Hệ Thường | Uy lực 60 | Approach enemy, aiming a single enemynormal-typePhysical Attackdamages
+Range:single Skill Power:60
+      Slot 5 (Thân mật 30): Dragon Heart Awakens I (Ability) | Hệ Thường | Uy lực 0 | Raise its own physical and SP.ATK 
+Range:own Skill Power:0
+  - [20012] Charmeleon (A, Lửa, Bay)
+      Slot 1 (Thân mật 5): Flamethrower | Hệ Lửa | Uy lực 50 | Open mouth and charge, attack all enemies with fire ball, causing damage to all foesFire typeSP.ATKdamages
+Range:Group Skill Power:50
+      Slot 2 (Thân mật 0): Fire Tail | Hệ Lửa | Uy lực 50 | Cloak the tail in scorching flame, then turn around and sweep single enemy, causing Fire typePhysical Attackdamages
+Range:single Skill Power:50
+      Slot 3 (Thân mật 10): Rock Tomb | Hệ Đá | Uy lực 25 | Slam on the ground, causing damage to all foesrock typeSP.ATKdamages
+Range:Group Skill Power:25
+      Slot 4 (Thân mật 20): Bite | Hệ Thường | Uy lực 60 | Approach enemy, aiming a single enemynormal-typePhysical Attackdamages
+Range:single Skill Power:60
+      Slot 5 (Thân mật 30): Dragon Heart Awakens II (Ability) | Hệ Thường | Uy lực 0 | Raise its own physical and SP.ATK 
+Range:own Skill Power:0
+  - [20013] Charizard (S, Lửa, Bay)
+      Slot 1 (Thân mật 5): Fire Blast | Hệ Lửa | Uy lực 50 | Open mouth and charge, than launch a fire ball, Launch an intense blast of all-consuming fire at the center of enemies, causingFire typeSP.ATKdamage and ignite
+Range:Group Skill Power:50
+      Slot 2 (Thân mật 0): Flame Wing | Hệ Lửa | Uy lực 55 | Fire up on wings, then flap hard forward, release flame towards one enemy, causing Fire typeSP.ATKdamages
+Range:single Skill Power:55
+      Slot 3 (Thân mật 10): Rock Slide | Hệ Đá | Uy lực 30 | Powerful roar inducing earthquake, hit all foes above and under the ground, causingrock typeSP.ATKdamages
+Range:Group Skill Power:30
+      Slot 4 (Thân mật 20): Thunder Fang | Hệ Điện | Uy lực 65 | Approach enemy, after electricity is formed in the mouth, user will bite one enemy, causing Electric typePhysical Attackdamages
+Range:single Skill Power:65
+      Slot 5 (Thân mật 30): Dragon Heart Awakens II (Ability) | Hệ Thường | Uy lực 0 | Raise its own physical and SP.ATK 
+Range:own Skill Power:0
+  - [20021] Slugma (B, Lửa, Đá)
+      Slot 1 (Thân mật 5): Lava Pond | Hệ Lửa | Uy lực 100 | Summon a Lava Pond under enemy, continuously causingFire typeSP.ATKdamage and ignite enemy (s) , lasting 3 rounds
+Range:Group Skill Power:100
+      Slot 2 (Thân mật 0): Ember | Hệ Lửa | Uy lực 50 | Inflict ignite on one enemy, causeFire typeSP.ATKdamages
+      Slot 3 (Thân mật 10): Magma Charge | Hệ Thường | Uy lực 40 | Consume its own HP, increase its own attack in 3 rounds
+      Slot 4 (Thân mật 20): Explosion | Hệ Lửa | Uy lực 100 | Explode and faint, all enemies will be inflicted with massivenormal-typePhysical Attackdamage and be stunned
+      Slot 5 (Thân mật 30): Super Strength (Ability) | Hệ Thường | Uy lực 0 | Raise its own physical and SP.ATK 
+Range:own Skill Power:0
+  - [20022] Magcargo (A, Lửa, Đá)
+      Slot 1 (Thân mật 5): Hell | Hệ Lửa | Uy lực 120 | Summon a sea of fire under enemy, continuously causingFire typeSP.ATKdamage and ignite enemy (s) , lasting 3 rounds
+      Slot 2 (Thân mật 0): Fire Pillar | Hệ Lửa | Uy lực 50 | Spin once, Fire pillar bursts out under one enemy, causeFire typeSP.ATKdamages
+      Slot 3 (Thân mật 10): Magma Charge | Hệ Thường | Uy lực 40 | Consume its own HP, increase its own attack in 3 rounds
+      Slot 4 (Thân mật 20): Explosion | Hệ Lửa | Uy lực 100 | Explode and faint, all enemies will be inflicted with massivenormal-typePhysical Attackdamage and be stunned
+      Slot 5 (Thân mật 30): Super Strength (Ability) | Hệ Thường | Uy lực 0 | Raise its own physical and SP.ATK 
+Range:own Skill Power:0
+  - [20023] Camerupt (S, Lửa, Đá)
+      Slot 1 (Thân mật 5): Purgatory | Hệ Lửa | Uy lực 100 | Toss down massive flame, causing Fire typeSP.ATKdamages and form a sea of fire at target position, continuously causing enemyFire typeSP.ATKdamage and ignite enemy (s) , lasting 3 rounds
+Range:Group Skill Power:100
+      Slot 2 (Thân mật 0): Fire Blade | Hệ Lửa | Uy lực 50 | After approaching enemy, strike with fire blade in right hand, to all enemiesFire typeSP.ATKdamages
+      Slot 3 (Thân mật 10): Magma Charge | Hệ Thường | Uy lực 40 | Consume its own HP, increase its own attack in 3 rounds
+      Slot 4 (Thân mật 20): Explosion | Hệ Lửa | Uy lực 100 | Explode and faint, all enemies will be inflicted with massivenormal-typePhysical Attackdamage and be stunned
+      Slot 5 (Thân mật 30): Super Strength (Ability) | Hệ Thường | Uy lực 0 | Raise its own physical and SP.ATK 
+Range:own Skill Power:0
+  - [20031] Ichibi (B, Lửa)
+      Slot 1 (Thân mật 5): Fairy Fire | Hệ Lửa | Uy lực 45 | Withdraw the body, launch fire ball to all enemies, to enemyFire typeSP.ATK Damage
+Range:Group Skill Power:45
+      Slot 2 (Thân mật 0): Ember | Hệ Lửa | Uy lực 45 | One howl, create a fire ball, aiming a single enemyFire typeSP.ATK Damagedamages
+Range:single Skill Power:45
+      Slot 3 (Thân mật 10): Growl | Hệ Thường | Uy lực 0 | Make lovely sound, Lower all enemies' physical attack by 20%, lasting 3 rounds
+Range:Group Skill Power:0
+      Slot 4 (Thân mật 20): Fox Leaf | Hệ Cỏ | Uy lực 55 | Trigger a small leaf gust, aiming a single enemyGrass typeSP.ATKdamages
+Range:single Skill Power:55
+      Slot 5 (Thân mật 30): Mystical Clan I (Ability) | Hệ Thường | Uy lực 0 | Raise its own physical and special defense 
+Range:own Skill Power:0
+  - [20032] Sanbi (A, Lửa)
+      Slot 1 (Thân mật 5): Mystical Fire | Hệ Lửa | Uy lực 45 | Create a blue flame in the middle of the enemies, to all enemiesFire typeSP.ATK
+Range:Group Skill Power:45
+      Slot 2 (Thân mật 0): Eruption | Hệ Lửa | Uy lực 45 | Launch a string of fire, aiming a single enemyFire typeSP.ATKdamages
+Range:single Skill Power:45
+      Slot 3 (Thân mật 10): Curse | Hệ Thường | Uy lực 0 | Curse enemy with supernatural power, Lower all enemies' physical attack by 25%, lasting 3 rounds
+Range:Group Skill Power:0
+      Slot 4 (Thân mật 20): Fox Leaf | Hệ Cỏ | Uy lực 55 | Trigger a small leaf gust, aiming a single enemyGrass typeSP.ATKdamages
+Range:single Skill Power:55
+      Slot 5 (Thân mật 30): Mystical Clan II (Ability) | Hệ Thường | Uy lực 0 | Raise its own physical and special defense 
+Range:own Skill Power:0
+  - [20033] Ninetales (S, Lửa)
+      Slot 1 (Thân mật 5): Mystical Blast | Hệ Lửa | Uy lực 50 | After concentrating energy, continuously launch blue fire ball, randomly distribute it to enemy, cause oneFire typeSP.ATKdamages
+Range:Group Skill Power:50
+      Slot 2 (Thân mật 0): Mystical Flamethrower | Hệ Lửa | Uy lực 25 | Three blue flames appear nearby, and launch towards enemy, randomly causeFire typeSP.ATKdamages
+Range:Group Skill Power:25
+      Slot 3 (Thân mật 10): Fox Spirit Curse | Hệ Thường | Uy lực 0 | Curse enemy with supernatural power, Lower all enemies' physical attack by 25%, lasting 3 rounds
+Range:Group Skill Power:0
+      Slot 4 (Thân mật 20): Fox Leaf Arrowheads | Hệ Cỏ | Uy lực 45 | Shoot razor-shap leaves, attack one enemy.causeGrass typeSP.ATKdamages and lower its special defense by 30%
+Range:single Skill Power:45
+      Slot 5 (Thân mật 30): Mystical Clan II (Ability) | Hệ Thường | Uy lực 0 | Raise its own physical and special defense 
+Range:own Skill Power:0
+  - [20041] Magby (B, Lửa)
+      Slot 1 (Thân mật 5): Fire Spin | Hệ Lửa | Uy lực 120 | CausingFire typeP.ATKdamage
+Range:Single Skill Power100
+      Slot 2 (Thân mật 0): Spark | Hệ Lửa | Uy lực 50 | CausingFire typeP.ATKdamage
+Range:Single Skill Power45
+      Slot 3 (Thân mật 10): Smog | Hệ Độc | Uy lực 40 | CausingPoison typeP.ATKdamage, poison
+Range:Single Skill Power35
+      Slot 4 (Thân mật 20): Fire Punch | Hệ Lửa | Uy lực 100 | CausingFire typeP.ATKdamage, if enemy in debuff or controlled, increase 100% damage.
+Range:Single Skill Power35
+      Slot 5 (Thân mật 30): Rebirth (Ability) | Hệ Thường | Uy lực 0 | Increase its own physical attack 
+Range:own Skill Power:0
+  - [20042] Magmar (A, Lửa)
+      Slot 1 (Thân mật 5): Mega Blast | Hệ Lửa | Uy lực 105 | DealFire-typeP.ATKdamage.This skill has ability to attack enemy in the air, under water or ground .
+Range：single skill power：105
+      Slot 2 (Thân mật 0): Fire Spin | Hệ Lửa | Uy lực 50 | CausingFire typeP.ATKdamage
+Range:Single Skill Power50
+      Slot 3 (Thân mật 10): toxic smog | Hệ Độc | Uy lực 40 | CausingPoison typeP.ATKdamage, poison
+Range:Single Skill Power35
+      Slot 4 (Thân mật 20): Fire Punch | Hệ Lửa | Uy lực 100 | CausingFire typeP.ATKdamage, if enemy in debuff or controlled, increase 100% damage.
+Range:Single Skill Power35
+      Slot 5 (Thân mật 30): Rebirth (Ability) | Hệ Thường | Uy lực 0 | Increase its own physical attack 
+Range:own Skill Power:0
+  - [20043] Magmortar (S, Lửa)
+      Slot 1 (Thân mật 5): Mega Blast | Hệ Lửa | Uy lực 110 | DealFire-typeP.ATKdamage.This skill has ability to attack enemy in the air, under water or ground .
+Range：single skill power：110
+      Slot 2 (Thân mật 0): Fire Punch | Hệ Lửa | Uy lực 50 | CausingFire typeP.ATKdamage, if enemy in debuff or controlled, increase 100% damage.
+Range:Single Skill Power35
+      Slot 3 (Thân mật 10): toxic smog | Hệ Độc | Uy lực 40 | CausingPoison typeP.ATKdamage, poison
+Range:Group Skill Power15
+      Slot 4 (Thân mật 20): Thunder Punch | Hệ Điện | Uy lực 100 | An electric punch, cause Electric typeP.ATKdamage to enemy
+Range:Single Skill Power60
+      Slot 5 (Thân mật 30): Rebirth (Ability) | Hệ Thường | Uy lực 0 | Increase its own physical attack 
+Range:own Skill Power:0
+  - [20051] Ho-Oh (SS, Lửa, Bay)
+      Slot 1 (Thân mật 5): Sacred Fire | Hệ Lửa | Uy lực 345 | CausingFire typeP.ATKdamage to enemy, low hp more damage.
+Range:Single Skill Power110
+      Slot 2 (Thân mật 0): Flame Charge | Hệ Lửa | Uy lực 115 | CauseFire typeP.ATKdamage
+Range:Single Skill Power70
+      Slot 3 (Thân mật 10): Safeguard | Hệ Thường | Uy lực 0 | increase 35% P.ATK and SP. ATK, for 2 rounds.And Use Sacred Ash to make sure teamates is undead, lasting for 1 round, CD 3 rounds.
+Range：Group skill power：0
+      Slot 4 (Thân mật 20): Brave Bird | Hệ Bay | Uy lực 125 | Single attack, CausingFlying typeP.ATKdamage, but 33% of that back to ownself .This skill has ability to attack enemy in the air, under water or ground , with high HIT.
+Range：single skill power：125
+      Slot 5 (Thân mật 30): Regenerator (Ability) | Hệ Thường | Uy lực 0 | In the beginning of battle, Recover 10% of HP
+Range:Self Skill Power0
+  - [20052] Moltres (SS, Lửa, Bay)
+      Slot 1 (Thân mật 5): Mega Blast | Hệ Lửa | Uy lực 55 | Pass through among enemies, to all enemiesFire typeSP.ATKdamages
+Range:Group Skill Power:55
+      Slot 2 (Thân mật 0): Spark | Hệ Lửa | Uy lực 55 | Flap wings, launch fire ball to attack one enemy, causeFire typeSP.ATKdamages
+Range:single Skill Power:55
+      Slot 3 (Thân mật 10): Hurricane | Hệ Bay | Uy lực 30 | Cloak in flame, exhale heat wave to attack all enemies, causeFire typeSP.ATKdamages
+Range:Group Skill Power:30
+      Slot 4 (Thân mật 20): Roost | Hệ Bay | Uy lực 100 | Lands and rests its body, recover HP by up to SP.ATK of its hp, and improve self 25% SP.ATK, lasting 3 rounds
+Range:Self Skill Power0
+      Slot 5 (Thân mật 30): Rebirth (Ability) | Hệ Thường | Uy lực 0 | Increase its own SP.ATK 
+Range:own Skill Power:0
+  - [20053] Overlord Ho-Oh (OverLoad, Lửa, Bay)
+      Slot 1 (Thân mật 5): Sacred Fire | Hệ Lửa | Uy lực 120 | Deal Fire-typeP.ATKdamage. It can deal higher skill damage when user has lower HP. After attack, get Ash Body effect, and damage taken reduced by half, for 2 rounds. 
+Range: single  Skill power:120
+      Slot 2 (Thân mật 0): Searing Shot | Hệ Lửa | Uy lực 115 | When releasing Z skill, increase own damage by 12%, up to 3 times
+      Slot 3 (Thân mật 10): Safeguard | Hệ Thường | Uy lực 0 | Increase all our Pokemon's 35% SP.ATK and P.ATK, and all our Pokemon receive Ash Bodyeffect, and damage taken reduced by half, for 2 rounds. Use Sacred Ash to make teammates immortal (this effect cannot be dispelled), for 1 round. CD: 3 rounds. Skill CD: 3 rounds. 
+Range: group  Skill power:0
+      Slot 4 (Thân mật 20): Cyclone Attack | Hệ Bay | Uy lực 130 | DealFlying-typeP.ATK damage to a single enemy and receive 33% reflected damage. This skill won't miss. If it has Ash Body effect, deal another 100% damage. The skill can hit diving, flying, diving and burrowing Pokémon. 
+Range: single  Skill power:130
+      Slot 5 (Thân mật 30): Afterglow (P) | Hệ Vô Hệ | Uy lực 0 | during the battleHo-oh could recover 10% of its max HP. Could continue the action for once when the battle begins
+  - [22081] Tapu Lele (SS, Siêu, Yêu)
+      Slot 1 (Thân mật 5): Moon Keeper | Hệ Yêu | Uy lực 135 | CauseFairy TypeSP.ATKdamage. Reduce target 30% P.ATK&SP.ATK for 3 rounds. 
+Range：SingleSkill Power：135
+      Slot 2 (Thân mật 0): Extrasensory | Hệ Siêu | Uy lực 80 | CausePsychic-TypeSP.ATKdamage. 
+Range: SingleSkill Power：80
+      Slot 3 (Thân mật 10): Psychic Terrain | Hệ Siêu | Uy lực 0 | All the teammates have 20% chance to move again after each move. Increase Psychic-Type members' Skill Power 100%, SP.DEF&P.DEF 50%. The state lasts for 3 rounds, CD 3 rounds. 
+Range: Group Skill Power：0
+      Slot 4 (Thân mật 20): Nature's Madness | Hệ Yêu | Uy lực 40 | Based 20% of its HP, ignore the defence, causeFairy-typeSP.ATKdamage. This skill has ability to attack enemy in the air, under water or ground .
+Range：singleskill power：40
+      Slot 5 (Thân mật 30): Telepathy (Ability) | Hệ Thường | Uy lực 0 | Increases self's SP. ATK by 5%.
+  - [22082] Overlord Tapu Lele (OverLoad, Siêu, Yêu)
+      Slot 1 (Thân mật 5): Moon Keeper | Hệ Yêu | Uy lực 150 | Deal Fairy-typeSP.ATKdamage. Reduce target 30% P.ATK&SP.ATK for 3 rounds. Permanently reduce target's 30 skill power, up to 3 times, can not be removed. 
+Range: single Skill power:150
+      Slot 2 (Thân mật 0): Extrasensory | Hệ Siêu | Uy lực 90 | Deal Psychic-typeSP.ATKdamage with 20% to increase action points of  a random allied Pokémon 
+Range:single Skill power:90
+      Slot 3 (Thân mật 10): Psychic Terrain | Hệ Siêu | Uy lực 0 | All our Pokémon have 25% chance to move again after moving within 3 rounds, and increase the action points of a random allied Pokémon except itself. All our Psychic-type Pokémon's skill power +100%, P.DEF and SP.DEF +50%. For 3 rounds. CD: 3 rounds. (The improvement of skill power and defense can't stacked with other environmental skills). 
+Range: group Skill power:0
+      Slot 4 (Thân mật 20): Giant Guardian | Hệ Yêu | Uy lực 50 | Basing on own 20% max HP and SP.ATK, deal Fairy-typeSP.ATKdamage. Damage based on HP ignores DEF. Reaper damage of target's 10% max HP. The skill can hit flying, diving and burrowing Pokémon and deal extra Reaper damage equals 10% of the target’s max HP. Skill CD: 2 rounds. 
+Range: single Skill power:50
+      Slot 5 (Thân mật 0): God of the Earth - Ultra (Passive) | Hệ Thường | Uy lực 0 | In battle, increase own 8% SP.ATK. When other Psychic-type Pokémon moves for the first time, greatly increase action points of Overlord Tapu Lele. 
+Tapu Lele's environment will not disappear when being dispelled, but the CD will be refreshed. Every 5 moves of all our Psychic-type Pokémon will lead to a continuous move. 
+Range: self Skill power:0

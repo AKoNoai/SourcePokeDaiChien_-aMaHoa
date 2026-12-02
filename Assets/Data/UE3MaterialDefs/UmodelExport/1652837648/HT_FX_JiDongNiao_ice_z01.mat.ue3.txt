@@ -1,0 +1,2 @@
+Diffuse=ice_0101
+Opacity=T_FX_zhucheng_shuimian

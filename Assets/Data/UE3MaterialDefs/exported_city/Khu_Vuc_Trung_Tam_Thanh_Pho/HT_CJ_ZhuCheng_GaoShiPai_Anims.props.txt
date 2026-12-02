@@ -1,0 +1,38 @@
+bAnimRotationOnly = false
+TrackBoneNames[16] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_gaoshipai_001
+    TrackBoneNames[2] = b_gaoshipai_007
+    TrackBoneNames[3] = b_gaoshipai_008
+    TrackBoneNames[4] = b_gaoshipai_009
+    TrackBoneNames[5] = b_gaoshipai_010
+    TrackBoneNames[6] = b_gaoshipai_011
+    TrackBoneNames[7] = b_gaoshipai_012
+    TrackBoneNames[8] = b_gaoshipai_013
+    TrackBoneNames[9] = b_gaoshipai_014
+    TrackBoneNames[10] = b_gaoshipai_002
+    TrackBoneNames[11] = b_gaoshipai_003
+    TrackBoneNames[12] = b_gaoshipai_004
+    TrackBoneNames[13] = b_gaoshipai_005
+    TrackBoneNames[14] = b_gaoshipai_006
+    TrackBoneNames[15] = b_gaoshipai_00
+}
+Sequences[7] =
+{
+    Sequences[0] = AnimSequence'HT_CJ_ZhuCheng.Mesh.HT_CJ_ZhuCheng_GaoShiPai_Anims.AnimSequence_1'
+    Sequences[1] = AnimSequence'HT_CJ_ZhuCheng.Mesh.HT_CJ_ZhuCheng_GaoShiPai_Anims.AnimSequence_0'
+    Sequences[2] = AnimSequence'HT_CJ_ZhuCheng.Mesh.HT_CJ_ZhuCheng_GaoShiPai_Anims.AnimSequence_2'
+    Sequences[3] = AnimSequence'HT_CJ_ZhuCheng.Mesh.HT_CJ_ZhuCheng_GaoShiPai_Anims.AnimSequence_3'
+    Sequences[4] = AnimSequence'HT_CJ_ZhuCheng.Mesh.HT_CJ_ZhuCheng_GaoShiPai_Anims.AnimSequence_4'
+    Sequences[5] = AnimSequence'HT_CJ_ZhuCheng.Mesh.HT_CJ_ZhuCheng_GaoShiPai_Anims.AnimSequence_5'
+    Sequences[6] = AnimSequence'HT_CJ_ZhuCheng.Mesh.HT_CJ_ZhuCheng_GaoShiPai_Anims.AnimSequence_6'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_CJ_ZhuCheng.Mesh.HT_CJ_ZhuCheng_GaoShiPai
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

@@ -1,0 +1,72 @@
+LODInfo[1] =
+{
+    LODInfo[0] =
+    {
+        DisplayFactor = 0
+        LODHysteresis = 0.02
+        LODMaterialMap[0] = {}
+        bEnableShadowCasting[1] = { true }
+        BonesToRemove[0] = {}
+        BonesToPrioritize[0] = {}
+        SourceImportFilename = ""
+    }
+}
+Sockets[6] =
+{
+    Sockets[0] =
+    {
+        SocketName = foot
+        BoneName = b_Root
+        RelativeLocation = { X=0, Y=0, Z=0 }
+        RelativeRotation = { Yaw=16384, Pitch=0, Roll=0 }
+        RelativeScale = { X=1, Y=1, Z=1 }
+    }
+    Sockets[1] =
+    {
+        SocketName = HP
+        BoneName = b_Root
+        RelativeLocation = { X=0, Y=0, Z=220 }
+        RelativeRotation = { Yaw=16384, Pitch=0, Roll=0 }
+        RelativeScale = { X=1, Y=1, Z=1 }
+    }
+    Sockets[2] =
+    {
+        SocketName = Zhongxin
+        BoneName = b_Root
+        RelativeLocation = { X=0, Y=0, Z=100 }
+        RelativeRotation = { Yaw=16384, Pitch=0, Roll=0 }
+        RelativeScale = { X=1, Y=1, Z=1 }
+    }
+    Sockets[3] =
+    {
+        SocketName = sign
+        BoneName = b_Root
+        RelativeLocation = { X=0, Y=-10, Z=220 }
+        RelativeRotation = { Yaw=16384, Pitch=0, Roll=0 }
+        RelativeScale = { X=1, Y=1, Z=1 }
+    }
+    Sockets[4] =
+    {
+        SocketName = PetStart
+        BoneName = b_Root
+        RelativeLocation = { X=-1.949, Y=191.331, Z=137.75 }
+        RelativeRotation = { Yaw=16384, Pitch=0, Roll=0 }
+        RelativeScale = { X=1, Y=1, Z=1 }
+    }
+    Sockets[5] =
+    {
+        SocketName = chuxian
+        BoneName = b_Root
+        RelativeLocation = { X=-2.3708, Y=176.972, Z=139.25 }
+        RelativeRotation = { Yaw=-32768, Pitch=0, Roll=16384 }
+        RelativeScale = { X=1, Y=1, Z=1 }
+    }
+}
+bHasVertexColors = false
+EnableTwistBoneFixers = true
+EnableClavicleFixer = true
+Skeleton = None
+Materials[1] =
+{
+    Materials[0] = MaterialInstanceConstant'HT_NPC_GangXiGuanZhang_Mat.Textures.T_HT_NPC_GangXiGuanZhang_Mat'
+}

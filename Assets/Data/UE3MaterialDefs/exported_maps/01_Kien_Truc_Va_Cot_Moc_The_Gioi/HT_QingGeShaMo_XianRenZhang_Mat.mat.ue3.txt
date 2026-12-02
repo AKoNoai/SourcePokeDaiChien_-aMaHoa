@@ -1,0 +1,2 @@
+Diffuse=TE_QingGeShaMo_XianRenZhang
+Opacity=TE_QingGeShaMo_XianRenZhang_Alpha

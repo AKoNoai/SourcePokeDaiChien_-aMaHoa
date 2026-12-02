@@ -1,0 +1,2 @@
+Diffuse=xianrenzhang_smoke_z01
+Opacity=xianrenzhang_smoke_z01

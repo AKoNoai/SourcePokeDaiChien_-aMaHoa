@@ -1,0 +1,2 @@
+Diffuse=T_FX_shaluomanda_fireball
+Opacity=T_FX_shaluomanda_ska

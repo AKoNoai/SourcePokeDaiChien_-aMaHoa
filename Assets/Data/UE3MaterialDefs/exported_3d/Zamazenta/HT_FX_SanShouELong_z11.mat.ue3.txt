@@ -1,0 +1,2 @@
+Diffuse=HT_FX_SanShouELong_z08
+Opacity=HT_FX_SanShouELong_z08

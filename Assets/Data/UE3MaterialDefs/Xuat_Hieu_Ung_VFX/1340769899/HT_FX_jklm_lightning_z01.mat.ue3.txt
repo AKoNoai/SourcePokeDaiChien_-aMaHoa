@@ -1,0 +1,2 @@
+Diffuse=jklm_lightning_z01
+Opacity=jklm_lightning_z01

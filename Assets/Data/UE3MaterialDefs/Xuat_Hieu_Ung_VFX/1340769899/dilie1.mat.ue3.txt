@@ -1,0 +1,2 @@
+Diffuse=shanyuegui_shitou_z01
+Opacity=01010101010111

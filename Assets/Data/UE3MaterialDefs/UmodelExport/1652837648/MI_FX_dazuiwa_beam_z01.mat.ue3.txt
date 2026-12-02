@@ -1,0 +1,2 @@
+Diffuse=dazuiwa_beam_z01
+Opacity=dazuiwa_beam_z01

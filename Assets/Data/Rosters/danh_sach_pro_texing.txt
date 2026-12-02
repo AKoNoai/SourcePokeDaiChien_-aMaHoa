@@ -1,0 +1,590 @@
+==================================================================================
+POKEDAICHIEN - GIAI MA HE THONG PRO (DAC TINH / TEXING)
+Tong PRO: 830 (350 Thuong / 166 dong + 480 Dream / 48 dong)
+Pokemon: 942 (PRO1/2: 942 | PRO3/4: 93) | The Reset: 10
+==================================================================================
+
+[1] 10 THE RESET PRO (HT_PET_TeXing_Reset_CONFIG_List)
+  Slot PRO1 | Thẻ PRO–Thấp   (Normal Attribute Card ) | Dai C–A  | Gia 50 KC | ID=70002
+  Slot PRO1 | Thẻ PRO–Cao    (Advanced Attribute Card) | Dai B–S  | Gia 120 KC | ID=70003
+  Slot PRO1 | Thẻ PRO–Đặc    (Super Attribute Card  ) | Dai A–SS | Gia 300 KC | ID=70004
+  Slot PRO2 | Thẻ PRO2–Thấp  (Novice Ability Card   ) | Dai C–A  | Gia 80 KC | ID=80180
+  Slot PRO2 | Thẻ PRO2–Cao   (Elite Ability Card    ) | Dai B–S  | Gia 160 KC | ID=80181
+  Slot PRO2 | Thẻ PRO2–Đặc   (Master Ability Card   ) | Dai A–SS | Gia 350 KC | ID=80182
+  Slot PRO3 | Thẻ PRO3–Thấp  (Rare Ability Card     ) | Dai C–A  | Gia 100 KC | ID=80602
+  Slot PRO3 | Thẻ PRO3–Cao   (Legendary Ability Card) | Dai B–S  | Gia 200 KC | ID=80603
+  Slot PRO3 | Thẻ PRO3–Đặc   (Epic Ability Card     ) | Dai A–SS | Gia 400 KC | ID=80604
+  Slot PRO4 | Thẻ Dream PRO  (Dream Ability Card    ) | Dai SS   | Gia 600 KC | ID=80606
+
+[2] 3 MOC MO KHOA PRO2 / PRO3 / PRO4 (HT_PET_TeXing_Unlock_CONFIG_List)
+  Mở Khóa Ô PRO 2: Cấp Pokémon >= 70, Thân mật >= 70, Cường hóa / Huấn luyện >= +20, Tổng Điểm Cá Thể / Tư Chất >= 600 | Vat pham: Stardust x60, Star Piece x30, Ability Capsule x15
+  Mở Khóa Ô PRO 3: Đã mở Bí Thuật cấp >= 1 | Vat pham: Obsidian x60, Moonflower x30, Ability Vitamin x15
+  Mở Khóa Ô PRO 4 (Dream PRO): Ô PRO1 đạt phẩm chất >= S, Ô PRO2 đạt phẩm chất >= S, Ô PRO3 đạt phẩm chất >= S
+
+[3] 166 DONG PRO THUONG & BA CHU
+  [2215] Diancie                      | Dai SS   | Co 2 Pet
+      - (SS) Diancie                    | +20.0% LC | Reduces half of the received Steel-type skill damage.
+  [2216] Inflation                    | Dai SS   | Co 1 Pet
+      - (SS) Inflation                  | +20.0% LC | Reduces half of received Flying-type skill damage.
+  [2217] King of Eaters               | Dai SS   | Co 1 Pet
+      - (SS) King of Eaters             | +20.0% LC | Reduces received Fairy-type skill damage by half.
+  [2218] Invite Moon                  | Dai SS   | Co 1 Pet
+      - (SS) Invite Moon                | +20.0% LC | Reduces the Ghost-type skill damage by half.
+  [2220] Slash                        | Dai SS   | Co 1 Pet
+      - (SS) Slash                      | +20.0% LC | When attacked by Fire-type  skills, reduces the damage by 50%.
+  [2999] Stun Immunity                | Dai SS   | Co 0 Pet
+      - (SS) Physical Attack Immunity   | +20.0% LC | Immune from physical damage
+      - (SS) Special Attack Immunity    | +20.0% LC | Immune from special damage
+      - (SS) Stun Immunity              | +20.0% LC | Immune from being stunned
+  [20010] Blaze                        | Dai B–S  | Co 81 Pet
+      - (B) Blaze I                    | +7.5% LC | Boosts Fire‑type move damage by 50% when HP is below 1/5
+      - (A) Blaze II                   | +10.0% LC | Boosts Fire‑type move damage by 50% when HP is below 1/3
+      - (S) Blaze III                  | +15.0% LC | Boosts Fire‑type move damage by 50% when HP is below 1/2
+  [20020] Flame Body                   | Dai C–A  | Co 84 Pet
+      - (C) Flame Body I               | +5.0% LC | Reduces Fire‑type damage taken by 10% and prevents being frozen
+      - (B) Flame Body II              | +7.5% LC | Reduces Fire‑type damage taken by 30% and prevents being frozen
+      - (A) Flame Body III             | +10.0% LC | Reduces Fire‑type damage taken by 50% and prevents being frozen
+  [20030] Ice Body                     | Dai B–S  | Co 67 Pet
+      - (B) Ice Body I                 | +7.5% LC | When contacting the monster, there is a very slim chance to freeze the attacker, lasting 2 round
+      - (A) Ice Body II                | +10.0% LC | When contacting the monster, there is a slim chance to freeze the attacker, lasting 2 round
+      - (S) Ice Body III               | +15.0% LC | When contacting the monster, there is a chance to freeze the attacker, lasting 2 round
+  [20040] Sheer Cold                   | Dai SS   | Co 0 Pet
+      - (SS) Sheer Cold                 | +20.0% LC | Contacting with the monster may freeze the attacker, lasting 2 round
+  [20050] Ice Heart                    | Dai C–A  | Co 64 Pet
+      - (C) Ice Heart I                | +5.0% LC | Increase ice-type damage by 10%, prevent from being disabled
+      - (B) Ice Heart II               | +7.5% LC | Increase ice-type damage by 30%, prevent from being disabled
+      - (A) Ice Heart III              | +10.0% LC | Increase ice-type damage by 50%, prevent from being disabled
+  [20060] Rock Armor                   | Dai B–S  | Co 250 Pet
+      - (B) Rock Armor I               | +7.5% LC | Attach a damage-absorbing shield when entering the battle, shield's defense equals 10% of bearer's HP
+      - (A) Rock Armor II              | +10.0% LC | Attach a damage-absorbing shield when entering the battle, shield's defense equals 12% of bearer's HP
+      - (S) Rock Armor III             | +15.0% LC | Attach a damage-absorbing shield when entering the battle, shield's defense equals 15% of bearer's HP
+  [20070] Super Frequency              | Dai B–S  | Co 0 Pet
+      - (B) Super Frequency I          | +7.5% LC | Power of steel-type skill increase to 110% when HP＞2//3
+      - (A) Super Frequency II         | +10.0% LC | Power of steel-type skill increase to 112% when HP＞2//3
+      - (S) Super Frequency III        | +15.0% LC | Power of steel-type skill increase to 116% when HP＞2//3
+  [20080] Steel Helmet                 | Dai SS   | Co 0 Pet
+      - (SS) Steel Helmet               | +20.0% LC | There is a chance to divert the damage to one of the enemies in battle;
+  [20090] Bind                         | Dai B–S  | Co 0 Pet
+      - (B) Bind I                     | +7.5% LC | There is a very slim chance to disable the target with grass-type moves,lasting 2 round
+      - (A) Bind II                    | +10.0% LC | There is a slim chance to disable the target with grass-type moves,lasting 2 round
+      - (S) Bind III                   | +15.0% LC | There is a chance to disable the target with grass-type moves,lasting 2 round
+  [20100] Volt AbsorbII                | Dai S–SS | Co 0 Pet
+      - (S) Volt AbsorbI               | +15.0% LC | Recover VIT amount to 7% of max HP when attacked by electric damage
+      - (SS) Volt AbsorbII              | +20.0% LC | Recover VIT amount to 10% of max HP when attacked by electric damage
+  [20110] Speed Boost                  | Dai B–S  | Co 638 Pet
+      - (B) Speed Boost I              | +7.5% LC | SPD increases 6% at the beginning of each round, lasts 3 rounds.
+      - (A) Speed Boost II             | +10.0% LC | SPD increases 9% at the beginning of each round, lasts 3 rounds.
+      - (S) Speed Boost III            | +15.0% LC | SPD increases 12% at the beginning of each round, lasts 3 rounds.
+  [20120] Electrify                    | Dai B–S  | Co 0 Pet
+      - (B) Electrify I                | +7.5% LC | Having a slight chance to paralyze the target who attacked you with electric damage, last for 3 3rounds
+      - (A) Electrify II               | +10.0% LC | Having a slight chance to paralyze the target who attacked you with electric damage, last for 3 3rounds
+      - (S) Electrify III              | +15.0% LC | Having a slight chance to paralyze the target who attacked you with electric damage, last for 3 3rounds
+  [20130] Water Absorb                 | Dai S–SS | Co 0 Pet
+      - (S) Water Absorb I             | +15.0% LC | Recover VIT amount to 7% of max HP when attacked by water damage
+      - (SS) Water Absorb II            | +20.0% LC | Recover VIT amount to 10% of max HP when attacked by water damage
+  [20140] Torrent                      | Dai B–S  | Co 103 Pet
+      - (B) Torrent I                  | +7.5% LC | Damage of water type skill increase 10% when HP＜1//2
+      - (A) Torrent II                 | +10.0% LC | Damage of water type skill increase 12% when HP＜1//2
+      - (S) Torrent III                | +15.0% LC | Damage of water type skill increase 18% when HP＜1//2
+  [20150] Water Veil                   | Dai C–A  | Co 59 Pet
+      - (C) Water Veil I               | +5.0% LC | Reduce 10% DMG taken from Water type skills and defy P.ATK debuff.
+      - (B) Water Veil II              | +7.5% LC | Reduce 30% DMG taken from Water type skills and defy P.ATK debuff.
+      - (A) Water Veil III             | +10.0% LC | Reduce 50% DMG taken from Water type skills and defy P.ATK debuff.
+  [20160] Water Cover                  | Dai SS   | Co 0 Pet
+      - (SS) Water Cover                | +20.0% LC | When hit enemy with Water type skills, recover members 3% HP.
+  [20170] Dragon Scale                 | Dai C–A  | Co 114 Pet
+      - (C) Dragon Scale I             | +5.0% LC | P.DEF increase 12% in abnormal state
+      - (B) Dragon Scale II            | +7.5% LC | P.DEF increase 16% in abnormal state
+      - (A) Dragon Scale III           | +10.0% LC | P.DEF increase 23% in abnormal state
+  [20180] Dragon Whisper               | Dai B–S  | Co 352 Pet
+      - (B) Dragon Whisper I           | +7.5% LC | SP. ATK increases 4% at the beginning of each round.
+      - (A) Dragon Whisper II          | +10.0% LC | SP. ATK increases 6% at the beginning of each round.
+      - (S) Dragon Whisper III         | +15.0% LC | SP. ATK increases 8% at the beginning of each round.
+  [20190] Strength                     | Dai B–S  | Co 382 Pet
+      - (B) Strength I                 | +7.5% LC | P.ATK+6%, and immune to physical attack drop
+      - (A) Strength II                | +10.0% LC | P.ATK+8%, and immune to physical attack drop
+      - (S) Strength III               | +15.0% LC | P.ATK+12%, and immune to physical attack drop
+  [20200] Magma Body                   | Dai C–A  | Co 6 Pet
+      - (C) Magma Body I               | +5.0% LC | There is a very slim chance to burn the attacker when contacting the monster, Entering burn condition, lasting 3 round
+      - (B) Magma Body II              | +7.5% LC | There is a slim chance to burn the attacker when contacting the monster, Entering burn condition, lasting 3 round
+      - (A) Magma Body III             | +10.0% LC | There is a chance to burn the attacker when contacting the monster, Entering burn condition, lasting 3 round
+  [20210] Intelligence                 | Dai B–S  | Co 448 Pet
+      - (B) Intelligence I             | +7.5% LC | Increase S.ATK by 6%, Won't be affected by special attack drop
+      - (A) Intelligence II            | +10.0% LC | Increase S.ATK by 9%, Won't be affected by special attack drop
+      - (S) Intelligence III           | +15.0% LC | Increase S.ATK by 12%, Won't be affected by special attack drop
+  [20220] Struggle                     | Dai B–S  | Co 191 Pet
+      - (B) Struggle I                 | +7.5% LC | Increase physical and special attack by 10%, Decrease physical and special defense by 20%
+      - (A) Struggle II                | +10.0% LC | Increase physical and special attack by 15%, Decrease physical and special defense by 30%
+      - (S) Struggle III               | +15.0% LC | Increase physical and special attack by 20%, Decrease physical and special defense by 40%
+  [20230] Holy Body                    | Dai S    | Co 426 Pet
+      - (S) Holy Body                  | +15.0% LC | Immune to power debuff
+  [20240] Flying                       | Dai S    | Co 0 Pet
+      - (S) Flying                     | +15.0% LC | Become levitated when entering a battle, Lasting 1 round
+  [20250] Fly                          | Dai SS   | Co 0 Pet
+      - (SS) Fly                        | +20.0% LC | Become levitated when entering a battle, Until the end of the battle or being captured back to the ground
+  [20260] Dig                          | Dai S    | Co 0 Pet
+      - (S) Dig                        | +15.0% LC | Become tunneling when entering a battle, Lasting 1 round
+  [20270] Tunnel                       | Dai SS   | Co 0 Pet
+      - (SS) Tunnel                     | +20.0% LC | Become tunneling when entering a battle, Until the end of the battle or being captured back to the ground
+  [20280] Curse                        | Dai B–S  | Co 87 Pet
+      - (B) Curse I                    | +7.5% LC | There is a very slim chance for the opponent to be cursed after the attack, Lower physical attack by 20%
+      - (A) Curse II                   | +10.0% LC | There is a very slim chance for the opponent to be cursed after the attack, Lower physical attack by 25%
+      - (S) Curse III                  | +15.0% LC | There is a very slim chance for the opponent to be cursed after the attack, Lower physical attack by 30%
+  [20290] Daunt                        | Dai B–S  | Co 248 Pet
+      - (B) Daunt I                    | +7.5% LC | Lower opponent's P.ATK by 10% when entering a battle, for 3 rounds
+      - (A) Daunt II                   | +10.0% LC | Lower opponent's P.ATK by 15% when entering a battle, for 3 rounds
+      - (S) Daunt III                  | +15.0% LC | Lower opponent's P.ATK by 20% when entering a battle, for 3 rounds
+  [20300] Leadership                   | Dai B–S  | Co 255 Pet
+      - (B) Leadership I               | +7.5% LC | Aura：all member S.ATK+3%
+      - (A) Leadership II              | +10.0% LC | Aura：all member S.ATK+4%
+      - (S) Leadership III             | +15.0% LC | Aura：all member S.ATK+6%
+  [20310] Fat                          | Dai S    | Co 6 Pet
+      - (S) Fat                        | +15.0% LC | Increase fire-type damageReduce ice-type damage by 50%
+  [20320] Sharp                        | Dai C–A  | Co 0 Pet
+      - (C) Sharp I                    | +5.0% LC | There is a very slim chance to cause the target to bleed after successful hit in close combat, lasting 3 round
+      - (B) Sharp II                   | +7.5% LC | There is a slim chance to cause the target to bleed after successful hit in close combat, lasting 3 round
+      - (A) Sharp III                  | +10.0% LC | There is a chance to cause the target to bleed after successful hit in close combat, lasting 3 round
+  [20330] Poison                       | Dai C–A  | Co 0 Pet
+      - (C) Poison I                   | +5.0% LC | There is a very slim chance to poison the target after successful hit, lasting 3 round
+      - (B) Poison II                  | +7.5% LC | There is a slim chance to poison the target after successful hit, lasting 3 round
+      - (A) Poison III                 | +10.0% LC | There is a chance to poison the target after successful hit, lasting 3 round
+  [20340] Heavy Armor                  | Dai S    | Co 244 Pet
+      - (S) Heavy Armor                | +15.0% LC | P.DEF and SP.DEF +30% and the chance of receiving Crit -50%
+  [20350] Soft Body                    | Dai B–S  | Co 75 Pet
+      - (B) Soft Body I                | +7.5% LC | P.DMG Taken-12%, S.DMG Taken+10%
+      - (A) Soft Body II               | +10.0% LC | P.DMG Taken-16%, S.DMG Taken+15%
+      - (S) Soft Body III              | +15.0% LC | P.DMG Taken-20%, S.DMG Taken+15%
+  [20360] Fog                          | Dai B–S  | Co 104 Pet
+      - (B) Fog I                      | +7.5% LC | Raise user's evasiveness by 10%
+      - (A) Fog II                     | +10.0% LC | Raise user's evasiveness by 15%
+      - (S) Fog III                    | +15.0% LC | Aura：all member Dodge increase 8%
+  [20370] Snatch                       | Dai B–S  | Co 0 Pet
+      - (B) Snatch I                   | +7.5% LC | There is a very slim chance to stun the target after successful hit in close combat, lasting 2 round
+      - (A) Snatch II                  | +10.0% LC | There is a slim chance to stun the target after successful hit in close combat, lasting 2 round
+      - (S) Snatch III                 | +15.0% LC | There is a chance to stun the target after successful hit in close combat, lasting 2 round
+  [20380] Alarm                        | Dai B–S  | Co 235 Pet
+      - (B) Alarm I                    | +7.5% LC | Lower opponent's SP.ATK by 10% when entering a battle, for 3 rounds
+      - (A) Alarm II                   | +10.0% LC | Lower opponent's SP.ATK by 15% when entering a battle, for 3 rounds
+      - (S) Alarm III                  | +15.0% LC | Lower opponent's SP.ATK by 20% when entering a battle, for 3 rounds
+  [20390] Life Absorb                  | Dai B–S  | Co 0 Pet
+      - (B) Life Absorb I              | +7.5% LC | Life Steal: chances to absorb 12% damage into HP when attack hits
+      - (A) Life Absorb II             | +10.0% LC | Life Steal: chances to absorb 16% damage into HP when attack hits
+      - (S) Life Absorb III            | +15.0% LC | Life Steal: chances to absorb 23% damage into HP when attack hits
+  [20400] Toxic Body                   | Dai B–S  | Co 0 Pet
+      - (B) Toxic Body I               | +7.5% LC | After being hit, there is a very slim chance to release deadly poison to affect all opponents,lasting 3 round
+      - (A) Toxic Body II              | +10.0% LC | After being hit, there is a slim chance to release deadly poison to affect all opponents,lasting 3 round
+      - (S) Toxic Body III             | +15.0% LC | After being hit, there is a chance to release deadly poison to affect all opponents,lasting 3 round
+  [20410] Pain Treatment               | Dai B–S  | Co 249 Pet
+      - (B) Pain Treatment I           | +7.5% LC | Having a slim chance to heal members' 7% HP after being hit
+      - (A) Pain Treatment II          | +10.0% LC | Having a small chance to heal members' 7% HP after being hit
+      - (S) Pain Treatment III         | +15.0% LC | Having a chance to heal members' 10% HP after being hit
+  [20420] Tear                         | Dai C–A  | Co 0 Pet
+      - (C) Tear I                     | +5.0% LC | Chances to decrease target's P.DEF by 10% when melee attack hits, last for 3 rounds
+      - (B) Tear II                    | +7.5% LC | Chances to decrease target's P.DEF by 14% when melee attack hits, last for 3 rounds
+      - (A) Tear III                   | +10.0% LC | Chances to decrease target's P.DEF by 19% when melee attack hits, last for 3 rounds
+  [20430] Shed SkinIII                 | Dai C–A  | Co 0 Pet
+      - (C) Shed SkinI                 | +5.0% LC | In each round, there is 20% chance to cure its own status problems
+      - (B) Shed SkinII                | +7.5% LC | In each round, there is 30% chance to cure its own status problems
+      - (A) Shed SkinIII               | +10.0% LC | In each round, there is 40% chance to cure its own status problems
+  [20440] Share                        | Dai B    | Co 0 Pet
+      - (B) Share                      | +7.5% LC | The user will be affected even when burned or poisoned
+  [20450] Transform                    | Dai C–A  | Co 0 Pet
+      - (C) Transform I                | +5.0% LC | P.ATK becomes 107% in abnormal state
+      - (B) Transform II               | +7.5% LC | P.ATK becomes 110% in abnormal state
+      - (A) Transform III              | +10.0% LC | P.ATK becomes 113% in abnormal state
+  [20460] Change                       | Dai A    | Co 0 Pet
+      - (A) Change                     | +10.0% LC | Randomly dincreaselicate opponent's ability when entering the battle
+  [20470] Nervous                      | Dai C–A  | Co 102 Pet
+      - (C) Nervous I                  | +5.0% LC | Own P.ATK becomes 107% but Hit rate drops by 20%
+      - (B) Nervous II                 | +7.5% LC | Own P.ATK becomes 110% but Hit rate drops by 25%
+      - (A) Nervous III                | +10.0% LC | Own P.ATK becomes 113% but Hit rate drops by 30%
+  [20480] Element Heart                | Dai SS   | Co 0 Pet
+      - (SS) Element Heart              | +20.0% LC | Prevent damage from direct attacks unless they are sincreaseer-effective
+  [20490] Control Immunity             | Dai SS   | Co 0 Pet
+      - (SS) Control Immunity           | +20.0% LC | Immune from being control
+  [20500] Crystal Controlling Immune   | Dai SS   | Co 0 Pet
+      - (SS) Crystal Controlling Immune | +20.0% LC | Immune from being control
+  [20510] Accuracy                     | Dai B–S  | Co 304 Pet
+      - (B) Accuracy I                 | +7.5% LC | Skill Hit rate increase by 6%
+      - (A) Accuracy II                | +10.0% LC | Skill Hit rate increase by 9%
+      - (S) Accuracy III               | +15.0% LC | Skill Hit rate increase by 13%
+  [20520] Safeguard                    | Dai S    | Co 78 Pet
+      - (S) Safeguard                  | +20.0% LC | Safeguard prevents a Pokemon from being stun, sleep and many other non-volatile status
+  [20530] Aura Break                   | Dai SS   | Co 3 Pet
+      - (SS) Aura Break                 | +20.0% LC | Dispel Ground type weeakness (Dispel Ground type weeakness:half the damage fromIce Type, Grass Type, Water Type)
+  [20540] Line StrikeIII               | Dai B–S  | Co 398 Pet
+      - (B) Line StrikeI               | +7.5% LC | P. ATK increases 4% at the beginning of each round, lasts 5 rounds.
+      - (A) Line StrikeII              | +10.0% LC | P. ATK increases 6% at the beginning of each round, lasts 5 rounds.
+      - (S) Line StrikeIII             | +15.0% LC | P. ATK increases 8% at the beginning of each round, lasts 5 rounds.
+  [20550] StaticIII                    | Dai B–S  | Co 66 Pet
+      - (B) StaticI                    | +7.5% LC | If an opponent directly attacks this monster, there is a small chance that the opponent will become paralyzed for 3 rounds.
+      - (A) StaticII                   | +10.0% LC | If an opponent directly attacks this monster, there is chance that the opponent will become paralyzed for 3 rounds.
+      - (S) StaticIII                  | +15.0% LC | If an opponent directly attacks this monster, there is a big chance that the opponent will become paralyzed for 3 rounds.
+  [20560] Volt AbsorbIII               | Dai A–SS | Co 52 Pet
+      - (A) Volt AbsorbI               | +10.0% LC | When an Electric-type attack hits this monster, it recovers 5% of its max HP
+      - (S) Volt AbsorbII              | +15.0% LC | When an Electric-type attack hits this monster, it recovers 10% of its max HP
+      - (SS) Volt AbsorbIII             | +20.0% LC | When an Electric-type attack hits this monster, it recovers 20% of its max HP
+  [20570] Water AbsorbIII              | Dai A–SS | Co 74 Pet
+      - (A) Water AbsorbI              | +10.0% LC | When an Water-type attack hits this monster, it recovers 5% of its max HP
+      - (S) Water AbsorbII             | +15.0% LC | When an Water-type attack hits this monster, it recovers 10% of its max HP
+      - (SS) Water AbsorbIII            | +20.0% LC | When an Water-type attack hits this monster, it recovers 20% of its max HP
+  [20590] Flash FireIII                | Dai B–S  | Co 66 Pet
+      - (B) Flash FireI                | +7.5% LC | Its own attacks receive a 10% boost for 3 rounds if a Fire-type move hits this monster.
+      - (A) Flash FireII               | +10.0% LC | Its own attacks receive a 20% boost for 3 rounds if a Fire-type move hits this monster.
+      - (S) Flash FireIII              | +15.0% LC | Its own attacks receive a 30% boost for 3 rounds if a Fire-type move hits this monster.
+  [20610] Levitate                     | Dai SS   | Co 69 Pet
+      - (SS) Levitate                   | +20.0% LC | Immune to all Ground-Type damage.
+  [20620] Effect SporeIII              | Dai B–S  | Co 26 Pet
+      - (B) Effect SporeI              | +7.5% LC | If an opponent directly attacks this monster, there is a small chance that the opponent will become paralyzed , hypnotized or toxic for 3 rounds.
+      - (A) Effect SporeII             | +10.0% LC | If an opponent directly attacks this monster, there is chance that the opponent will become paralyzed , hypnotized or toxic for 3 rounds.
+      - (S) Effect SporeIII            | +15.0% LC | If an opponent directly attacks this monster, there is a big chance that the opponent will become paralyzed , hypnotized or toxic for 3 rounds.
+  [20640] Lightning RodIII             | Dai B–S  | Co 0 Pet
+      - (B) Lightning RodI             | +7.5% LC | Its own attacks receive a 10% boost for 3 rounds if a Electric-type move hits this monster.
+      - (A) Lightning RodII            | +10.0% LC | Its own attacks receive a 20% boost for 3 rounds if a Electric-type move hits this monster.
+      - (S) Lightning RodIII           | +15.0% LC | Its own attacks receive a 30% boost for 3 rounds if a Electric-type move hits this monster.
+  [20650] Poison PointIII              | Dai B–S  | Co 102 Pet
+      - (B) Poison PointI              | +7.5% LC | If an opponent directly attacks this monster, there is a small chance that the opponent will become toxic for 3 rounds.
+      - (A) Poison PointII             | +10.0% LC | If an opponent directly attacks this monster, there is chance that the opponent will become toxic for 3 rounds.
+      - (S) Poison PointIII            | +15.0% LC | If an opponent directly attacks this monster, there is a big chance that the opponent will become toxic for 3 rounds.
+  [20660] Flame BodyIII                | Dai B–S  | Co 79 Pet
+      - (B) Flame BodyI                | +7.5% LC | If an opponent directly attacks this monster, there is a small chance that the opponent will become burned for 3 rounds.
+      - (A) Flame BodyII               | +10.0% LC | If an opponent directly attacks this monster, there is chance that the opponent will become burned for 3 rounds.
+      - (S) Flame BodyIII              | +15.0% LC | If an opponent directly attacks this monster, there is a big chance that the opponent will become burned for 3 rounds.
+  [20663] Lava Resonance               | Dai SS   | Co 1 Pet
+      - (SS) Lava Resonance             | +20.0% LC | Every time when receiving damages, increase own rage by 10%, SP.DEF and P.DEF by 10%, up to 5 times, can't be removed
+  [20670] Shed SkinIII                 | Dai B–S  | Co 185 Pet
+      - (B) Shed SkinI                 | +7.5% LC | After each turn, this Pokemon has a 20% chance to heal itself from debuffs.
+      - (A) Shed SkinII                | +10.0% LC | After each turn, this Pokemon has a 35% chance to heal itself from debuffs.
+      - (S) Shed SkinIII               | +15.0% LC | After each turn, this Pokemon has a 50% chance to heal itself from debuffs.
+  [20680] SwarmIII                     | Dai B–S  | Co 20 Pet
+      - (B) SwarmI                     | +7.5% LC | When its health reaches one-fifth or less of its max HP, this Pokemon's Bug-type attacks receive a 50% boost in power.
+      - (A) SwarmII                    | +10.0% LC | When its health reaches one-third or less of its max HP, this Pokemon's Bug-type attacks receive a 50% boost in power.
+      - (S) SwarmIII                   | +15.0% LC | When its health reaches half or less of its max HP, this Pokemon's Bug-type attacks receive a 50% boost in power.
+  [20690] Tangled FeetIII              | Dai B–S  | Co 227 Pet
+      - (B) Tangled FeetI              | +7.5% LC | When this monster is controled, it will receive a 10% boost in dodge for 3 rounds random.
+      - (A) Tangled FeetII             | +10.0% LC | When this monster is controled, it will receive a 15% boost in dodge for 3 rounds random.
+      - (S) Tangled FeetIII            | +15.0% LC | When this monster is controled, it will receive a 25% boost in dodge for 3 rounds random.
+  [20700] Motor DriveIII               | Dai B–S  | Co 52 Pet
+      - (B) Motor DriveI               | +7.5% LC | If an Electric-type attack hits this monster, it receives a 10% Speed boost for 3 rounds.
+      - (A) Motor DriveII              | +10.0% LC | If an Electric-type attack hits this monster, it receives a 15% Speed boost for 3 rounds.
+      - (S) Motor DriveIII             | +15.0% LC | If an Electric-type attack hits this monster, it receives a 25% Speed boost for 3 rounds.
+  [20710] Steadfast                    | Dai B–S  | Co 453 Pet
+      - (B) Steadfast I                | +7.5% LC | When this monster is controled, it will receive a 10% boost in speed for 2 rounds random.
+      - (A) Steadfast II               | +10.0% LC | When this monster is controled, it will receive a 20% boost in speed for 2 rounds random.
+      - (S) Steadfast III              | +15.0% LC | When this monster is controled, it will receive a 30% boost in speed for 2 rounds random.
+  [20720] HeatproofIII                 | Dai B–S  | Co 91 Pet
+      - (B) HeatproofI                 | +7.5% LC | This monster receives 90% damage from both Fire-type attacks.
+      - (A) HeatproofII                | +10.0% LC | This monster receives 80% damage from both Fire-type attacks.
+      - (S) HeatproofIII               | +15.0% LC | This monster receives 70% damage from both Fire-type attacks.
+  [20730] SimpleIII                    | Dai B–S  | Co 15 Pet
+      - (B) SimpleI                    | +7.5% LC | This monster boost 10%  all of its positive and negative stat modifiers.
+      - (A) SimpleII                   | +10.0% LC | This monster boost 15%  all of its positive and negative stat modifiers.
+      - (S) SimpleIII                  | +15.0% LC | This monster boost 20%  all of its positive and negative stat modifiers.
+  [20740] AdaptabilityIII              | Dai B–S  | Co 278 Pet
+      - (B) AdaptabilityI              | +7.5% LC | This monster's attacks that receive STAB (Same Type Attack Bonus) are increased 10%.
+      - (A) AdaptabilityII             | +10.0% LC | This monster's attacks that receive STAB (Same Type Attack Bonus) are increased 15%.
+      - (S) AdaptabilityIII            | +15.0% LC | This monster's attacks that receive STAB (Same Type Attack Bonus) are increased 20%.
+  [20750] Quick FeetIII                | Dai B–S  | Co 165 Pet
+      - (B) Quick FeetI                | +7.5% LC | If this monster suffers from debuffs,  its Speed stat receives a 10% boost for 3 rounds.
+      - (A) Quick FeetII               | +10.0% LC | If this monster suffers from debuffs,  its Speed stat receives a 15% boost for 3 rounds.
+      - (S) Quick FeetIII              | +15.0% LC | If this monster suffers from debuffs,  its Speed stat receives a 20% boost for 3 rounds.
+  [20770] AftermathIII                 | Dai A–SS | Co 24 Pet
+      - (A) AftermathI                 | +10.0% LC | If an attack knocks out this monster, all the opponent (s) receives damage equal to half of its P.ATK&SP.ATK
+      - (S) AftermathII                | +15.0% LC | If an attack knocks out this monster, all the opponent (s) receives damage equal to 100% of its P.ATK&SP.ATK
+      - (SS) AftermathIII               | +20.0% LC | If an attack knocks out this monster, all the opponent (s) receives damage equal to 150% of its P.ATK&SP.ATK
+  [20780] Storm DrainIII               | Dai B–S  | Co 81 Pet
+      - (B) Storm DrainI               | +7.5% LC | Its own attacks receive a 10% boost for 3 rounds if a Water-type move hits this monster.
+      - (A) Storm DrainII              | +10.0% LC | Its own attacks receive a 20% boost for 3 rounds if a Water-type move hits this monster.
+      - (S) Storm DrainIII             | +15.0% LC | Its own attacks receive a 35% boost for 3 rounds if a Water-type move hits this monster.
+  [20790] Bad DreamsIII                | Dai A–SS | Co 13 Pet
+      - (A) Bad DreamsI                | +10.0% LC | If asleep, each of this monster's opponents receives damage equal to 5% of its max HP and won't recover HP in sleep.
+      - (S) Bad DreamsII               | +15.0% LC | If asleep, each of this monster's opponents receives damage equal to 10% of its max HP and won't recover HP in sleep.
+      - (SS) Bad DreamsIII              | +20.0% LC | If asleep, each of this monster's opponents receives damage equal to 20% of its max HP and won't recover HP in sleep.
+  [20800] DefiantIII                   | Dai B–S  | Co 0 Pet
+      - (B) DefiantI                   | +7.5% LC | If this monster suffers from debuffs,  its Attack stat receives a 5% boost for 3 rounds.
+      - (A) DefiantII                  | +10.0% LC | If this monster suffers from debuffs,  its Attack stat receives a 10% boost for 3 rounds.
+      - (S) DefiantIII                 | +15.0% LC | If this monster suffers from debuffs,  its Attack stat receives a 15% boost for 3 rounds.
+  [20810] Cursed BodyIII               | Dai B–S  | Co 106 Pet
+      - (B) Cursed BodyI               | +7.5% LC | When under attack, it has small chance to add 2-round CD for attacker.
+      - (A) Cursed BodyII              | +10.0% LC | If an opponent directly attacks this monster, there is chance add that skill which caused dagame 2 more CD rounds.
+      - (S) Cursed BodyIII             | +15.0% LC | When under attack, it has great chance to add 2-round CD for attacker.
+  [20820] HealerIII                    | Dai B–S  | Co 91 Pet
+      - (B) HealerI                    | +7.5% LC | Each action has small chance to remove one random ally's debuff.
+      - (A) HealerII                   | +10.0% LC | Each action has chance to remove one random ally's debuff.
+      - (S) HealerIII                  | +15.0% LC | Each action has great chance to remove one random ally's debuff.
+  [20830] Friend GuardIII              | Dai A–SS | Co 234 Pet
+      - (A) Friend GuardI              | +10.0% LC | Reduce 8% of the damage from enemy for teammates
+      - (S) Friend GuardII             | +15.0% LC | Reduce 12% of the damage from enemy for teammates
+      - (SS) Friend GuardIII            | +20.0% LC | Reduce 15% of the damage from enemy for teammates
+  [20860] MoxieIII                     | Dai B–S  | Co 455 Pet
+      - (B) MoxieI                     | +7.5% LC | In battle, every time when defeating enemy Pokémon, P.ATK and SP.ATK +5%. This effect takes effect once a round and can be stacked
+      - (A) MoxieII                    | +10.0% LC | In battle, every time when defeating enemy Pokémon, P.ATK and SP.ATK +10%. The effect take effect once a round and can be stacked
+      - (S) MoxieIII                   | +15.0% LC | In battle, every time when defeating enemy Pokémon, P.ATK and SP.ATK +15%. The effect take effect once a round and can be stacked
+  [20870] JustifiedIII                 | Dai B–S  | Co 191 Pet
+      - (B) JustifiedI                 | +7.5% LC | If a Dark-type attack hits this monster, it receives a 7% boost in SP.ATK&P.ATK
+      - (A) JustifiedII                | +10.0% LC | If a Dark-type attack hits this monster, it receives a 12% boost in SP.ATK&P.ATK
+      - (S) JustifiedIII               | +15.0% LC | If a Dark-type attack hits this monster, it receives a 18% boost in SP.ATK&P.ATK
+  [20880] Sap SipperIII                | Dai B–S  | Co 48 Pet
+      - (B) Sap SipperI                | +7.5% LC | If a Grass-type attack hits this monster, it receives a 7% boost in SP.ATK&P.ATK
+      - (A) Sap SipperII               | +10.0% LC | If a Grass-type attack hits this monster, it receives a 12% boost in SP.ATK&P.ATK
+      - (S) Sap SipperIII              | +15.0% LC | If a Grass-type attack hits this monster, it receives a 18% boost in SP.ATK&P.ATK
+  [20890] Fur CoatIII                  | Dai A–SS | Co 44 Pet
+      - (A) Fur CoatI                  | +10.0% LC | This monster only receive 90% of the P.DMG
+      - (S) Fur CoatII                 | +15.0% LC | This monster only receive 85% of the P.DMG
+      - (SS) Fur CoatIII                | +20.0% LC | This monster only receive 70% of the P.DMG
+  [20900] CompetitiveIII               | Dai B–S  | Co 452 Pet
+      - (B) CompetitiveI               | +7.5% LC | If this monster suffers from debuffs,  its Attack stat receives a 5% boost for 3 rounds.
+      - (A) CompetitiveII              | +10.0% LC | If this monster suffers from debuffs,  its Attack stat receives a 10% boost for 3 rounds.
+      - (S) CompetitiveIII             | +15.0% LC | If this monster suffers from debuffs,  its Attack stat receives a 15% boost for 3 rounds.
+  [20910] Sweet Veil                   | Dai S    | Co 0 Pet
+      - (S) Sweet Veil                 | +15.0% LC | Make teammates immune to hypnosis.
+  [20920] GooeyIII                     | Dai B–S  | Co 137 Pet
+      - (B) GooeyI                     | +7.5% LC | If an opponent directly attacks this monster, reduce the opponent's 5% speed for 3 rounds.
+      - (A) GooeyII                    | +10.0% LC | If an opponent directly attacks this monster, reduce the opponent's 10% speed for 3 rounds.
+      - (S) GooeyIII                   | +15.0% LC | If an opponent directly attacks this monster, reduce the opponent's 15% speed for 3 rounds.
+  [20930] StaminaIII                   | Dai B–S  | Co 181 Pet
+      - (B) StaminaI                   | +7.5% LC | When receiving damages, P.DEF and SP.DEF +2%, can be stacked
+      - (A) StaminaII                  | +10.0% LC | When receiving damages, P.DEF and SP.DEF +4%, can be stacked
+      - (S) StaminaIII                 | +15.0% LC | When receiving damages, P.DEF and SP.DEF +6%, can be stacked
+  [20940] Water CompactionIII          | Dai B–S  | Co 16 Pet
+      - (B) Water CompactionI          | +7.5% LC | When a Water-type attack hits this Pokemon, it's SP.DEF&P.DEF receive 15% boost for 3 rounds.
+      - (A) Water CompactionII         | +10.0% LC | When a Water-type attack hits this Pokemon, it's SP.DEF&P.DEF receive 25% boost for 3 rounds.
+      - (S) Water CompactionIII        | +15.0% LC | When a Water-type attack hits this Pokemon, it's SP.DEF&P.DEF receive 35% boost for 3 rounds.
+  [20950] BerserkIII                   | Dai B–S  | Co 266 Pet
+      - (B) BerserkI                   | +7.5% LC | When its health reaches one-fifth or less of its max HP, this Pokemon's attacks receive a 40% boost in power.
+      - (A) BerserkII                  | +10.0% LC | When its health reaches one-third or less of its max HP, this Pokemon's attacks receive a 40% boost in power.
+      - (S) BerserkIII                 | +15.0% LC | When its health reaches half or less of its max HP, this Pokemon's attacks receive a 40% boost in power.
+  [20960] Corrosion                    | Dai SS   | Co 32 Pet
+      - (SS) Corrosion                  | +20.0% LC | All the monster get toxic when the battle begains
+  [20970] FluffyIII                    | Dai A–SS | Co 131 Pet
+      - (A) FluffyI                    | +10.0% LC | Reduce 20% of the P.DMG from enemy and it's Fire-type attack receive a  20% boost in powe.
+      - (S) FluffyII                   | +15.0% LC | Reduce 30% of the P.DMG from enemy and it's Fire-type attack receive a  30% boost in powe.
+      - (SS) FluffyIII                  | +20.0% LC | Reduce 40% of the P.DMG from enemy and it's Fire-type attack receive a  40% boost in powe.
+  [20980] Spotlight                    | Dai A–SS | Co 25 Pet
+      - (A) Spotlight I                | +10.0% LC | Attract ememy's single ATK for 1 round.
+      - (S) Spotlight II               | +15.0% LC | Attract ememy's single ATK for 2 rounds.
+      - (SS) Spotlight III              | +20.0% LC | Attract ememy's single ATK for 3 rounds.
+  [20990] Nimbus                       | Dai A–SS | Co 3 Pet
+      - (A) Nimbus                     | +10.0% LC | Immunes to debuffs against ATK/DEF/Speed and other attributes. Increases Crit by 10% for self and skill damage by 20% in critical attacks.
+      - (S) Nimbus                     | +15.0% LC | Immunes to debuffs against ATK/DEF/Speed and other attributes. Increases Crit by 20% for self and skill damage by 30% in critical attacks.
+      - (SS) Nimbus                     | +20.0% LC | Immunes to debuffs against ATK/DEF/Speed and other attributes. Increases Crit by 30% for self and skill damage by 50% in critical attacks.
+  [21000] Ages Clash                   | Dai A–SS | Co 2 Pet
+      - (A) Ages Clash                 | +10.0% LC | When suffering Bug-type and Fairy-type skill attacks, the damage will be reduced by a half. When HP falls below 50%, it will suffer less critical attacks and get Cursed Body effect.
+      - (S) Ages Clash                 | +15.0% LC | When suffering Bug-type and Fairy-type skill attacks, the damage will be reduced by a half. When HP falls below 50%, it will suffer less critical attacks and get Cursed Body effect.
+      - (SS) Ages Clash                 | +20.0% LC | When suffering Bug-type and Fairy-type skill attacks, the damage will be reduced by a half. When HP falls below 50%, it will suffer less critical attacks and get Cursed Body effect.
+  [21010] Dominate                     | Dai A–SS | Co 0 Pet
+      - (A) Dominate                   | +10.0% LC | Increases skill hit rate and control rate by 6%. Enemy confused Pokémon will surely attack themselves, but confusion effect will only last for 1 round.
+      - (S) Dominate                   | +15.0% LC | Increases skill hit rate and control rate by 9%. Enemy confused Pokémon will surely attack themselves, but confusion effect will only last for 1 round.
+      - (SS) Dominate                   | +20.0% LC | Increases skill hit rate and control rate by 13%. Enemy confused Pokémon will surely attack themselves, but confusion effect will only last for 1 round.
+  [21020] Sacrifice                    | Dai A–SS | Co 7 Pet
+      - (A) Sacrifice I                | +10.0% LC | When defeated, it will increase all remaining Pokémon's P. ATK and SP. ATK by 20% and P. DEF, SP. DEF and Speed by 30%.
+      - (S) Sacrifice II               | +15.0% LC | When defeated, it will increase all remaining Pokémon's P. ATK and SP. ATK by 35% and P. DEF, SP. DEF and Speed by 30%.
+      - (SS) Sacrifice III              | +20.0% LC | When defeated, it will increase all remaining Pokémon's P. ATK and SP. ATK by 50% and P. DEF, SP. DEF and Speed by 30%.
+  [21030] Iron Hoof                    | Dai A–SS | Co 3 Pet
+      - (A) Iron Hoof I                | +10.0% LC | When entering the battleground, it will reduce all enemy Pokémon's initial HP by 5%.
+      - (S) Iron Hoof II               | +15.0% LC | When entering the battleground, it will reduce all enemy Pokémon's initial HP by 8%.
+      - (SS) Iron Hoof III              | +20.0% LC | When entering the battleground, it will reduce all enemy Pokémon's initial HP by 12%.
+  [21045] Time God                     | Dai SS   | Co 2 Pet
+      - (SS) Time God                   | +20.0% LC | Fairy-type damage taken -40%, 50% chance to increase own Hit by 40% at the beginning of each round, for 1 round
+  [21050] Ice Ball                     | Dai SS   | Co 0 Pet
+      - (SS) Ice Ball                   | +20.0% LC | When the battle starts, inflicts Frozen effect on one random allied Pokémon
+  [21060] Powder Snow                  | Dai SS   | Co 0 Pet
+      - (SS) Powder Snow                | +20.0% LC | Increases damage by 20% every 2 rounds. This effect can stack.
+  [21070] Guardian                     | Dai SS   | Co 0 Pet
+      - (SS) Guardian                   | +20.0% LC | When battle begins, received a one time protective shield from attack
+  [21080] Hard Head                    | Dai SS   | Co 0 Pet
+      - (SS) Hard Head                  | +20.0% LC | Receive a shield to defense an attack when round starts, and defense a killing attack (keep 1 HP)
+  [21090] Haze                         | Dai SS   | Co 0 Pet
+      - (SS) Haze                       | +20.0% LC | Dispel all opponent Shields and Guards at the beginning of each round.
+  [21100] Z                            | Dai SS   | Co 3 Pet
+      - (SS) Z                          | +20.0% LC | When attacked by Ice-type, Dragon-type and Fairy-type skills, reduces the damage by 50%.
+  [21110] Dusk Mane                    | Dai SS   | Co 1 Pet
+      - (SS) Dusk Mane                  | +20.0% LC | When the HP of all ally Ultra Sun Necrozma and Ultra Moon Necrozma is lower than 50%, increases action points for self (faster in next round after the action points increased), and takes an additional round action. CD: 2 rounds
+  [21120] Lighting                     | Dai SS   | Co 1 Pet
+      - (SS) Lighting                   | +20.0% LC | Increases tenacity for all ally Ultra Sun Necrozma and Ultra Moon Necrozma by 50% and reflects the debuffs
+  [21130] Dawn Wings                   | Dai SS   | Co 1 Pet
+      - (SS) Dawn Wings                 | +20.0% LC | When the HP of all ally Ultra Sun Necrozma and Ultra Moon Necrozma is lower than 50%, it can get 50% damage reduction for 1 round. The attack will absorb 50% damage and transfer it into own HP for 1 round. CD: 2 rounds.
+  [21140] Athos                        | Dai SS   | Co 1 Pet
+      - (SS) Athos                      | +20.0% LC | At the beginning of the round, all ally Ultra Sun Necrozma and Ultra Moon Necrozma release a Shadow effect. Within its effective period, all enemy Pokémon's P.ATK, SP.ATK, P.DEF, SP.DEF and speed won't be increased, lasting 1 round.
+  [21150] Sun Power                    | Dai B–S  | Co 16 Pet
+      - (B) Sun Power I                | +7.5% LC | When the battle starts, increase own P.ATK by 5%, lose 10% HP at the end of each round
+      - (A) Sun Power II               | +10.0% LC | When the battle starts, increase own P.ATK by 10%, lose 8% HP at the end of each round
+      - (S) Sun Power III              | +15.0% LC | When the battle starts, increase own P.ATK by 15%, lose 6% HP at the end of each round
+  [21160] Moonblast                    | Dai B–S  | Co 46 Pet
+      - (B) Moonblast I                | +7.5% LC | When the battle starts, increase own SP.ATK by 5%, lose 10% HP at the end of each round
+      - (A) Moonblast II               | +10.0% LC | When the battle starts, increase own SP.ATK by 10%, lose 8% HP at the end of each round
+      - (S) Moonblast III              | +15.0% LC | When the battle starts, increase own SP.ATK by 15%, lose 6% HP at the end of each round
+  [21170] Sniper                       | Dai B–S  | Co 63 Pet
+      - (B) Sniper I                   | +7.5% LC | When dealing a Crit attack, Crit damage +8%
+      - (A) Sniper II                  | +10.0% LC | When dealing a Crit attack, Crit damage +12%
+      - (S) Sniper III                 | +15.0% LC | When dealing a Crit attack, Crit damage +18%
+  [21180] Solid Chest Muscle           | Dai B–S  | Co 69 Pet
+      - (B) Solid Chest Muscle I       | +7.5% LC | Increase P.DEF & SP.DEF by 5%, immune to DEF decrease
+      - (A) Solid Chest Muscle II      | +10.0% LC | Increase P.DEF & SP.DEF by 8%, immune to DEF decrease
+      - (S) Solid Chest Muscle III     | +15.0% LC | Increase P.DEF & SP.DEF by 12%, immune to DEF decrease
+  [21190] Infiltrator                  | Dai B–S  | Co 0 Pet
+      - (B) Infiltrator I              | +7.5% LC | At the beginning of battle, reduce all enemy Pokémon’s P.DEF by 6%
+      - (A) Infiltrator II             | +10.0% LC | At the beginning of battle, reduce all enemy Pokémon’s P.DEF by 8%
+      - (S) Infiltrator III            | +15.0% LC | At the beginning of battle, reduce all enemy Pokémon’s P.DEF by 10%
+  [21200] Mold Breaker                 | Dai B–S  | Co 21 Pet
+      - (B) Mold Breaker I             | +7.5% LC | At the beginning of battle, reduce all enemy Pokémon’s SP.DEF by 6%
+      - (A) Mold Breaker II            | +10.0% LC | At the beginning of battle, reduce all enemy Pokémon’s SP.DEF by 8%
+      - (S) Mold Breaker III           | +15.0% LC | At the beginning of battle, reduce all enemy Pokémon’s SP.DEF by 10%
+  [21210] Broken Armor                 | Dai B–S  | Co 52 Pet
+      - (B) Broken Armor I             | +7.5% LC | When receiving attacks, reduce own P.DEF & SD.DEF by 10%, increase SPD by 10% for 2 rounds
+      - (A) Broken Armor II            | +10.0% LC | When receiving attacks, reduce own P.DEF & SD.DEF by 10%, increase SPD by 15% for 2 rounds
+      - (S) Broken Armor III           | +15.0% LC | When receiving attacks, reduce own P.DEF & SD.DEF by 10%, increase SPD by 20% for 2 rounds
+  [21220] Battle Armor                 | Dai B–S  | Co 48 Pet
+      - (B) Battle Armor I             | +7.5% LC | In battle, increase own 6% max HP
+      - (A) Battle Armor II            | +10.0% LC | In battle, increase own 10% max HP
+      - (S) Battle Armor III           | +15.0% LC | In battle, increase own 16% max HP
+  [21230] Multiple Scales              | Dai B–S  | Co 6 Pet
+      - (B) Multiple Scales I          | +7.5% LC | In battle, reduce damage taken by 10% for 1 rounds
+      - (A) Multiple Scales II         | +10.0% LC | In battle, reduce damage taken by 15% for 2 rounds
+      - (S) Multiple Scales III        | +15.0% LC | In battle, reduce damage taken by 20% for 2 rounds
+  [21240] Lucky Star                   | Dai B–S  | Co 41 Pet
+      - (B) Lucky Star I               | +7.5% LC | Own Dodge and Hit +5%
+      - (A) Lucky Star II              | +10.0% LC | Own Dodge and Hit +8%
+      - (S) Lucky Star III             | +15.0% LC | Own Dodge and Hit +12%
+  [21250] Insight                      | Dai B–S  | Co 44 Pet
+      - (B) Insight I                  | +7.5% LC | When dealing a damage, 30% chance to steel buffs from enemies
+      - (A) Insight II                 | +10.0% LC | When dealing a damage, 40% chance to steel buffs from enemies
+      - (S) Insight III                | +15.0% LC | When dealing a damage, 50% chance to steel buffs from enemies
+  [21260] Allure                       | Dai B–S  | Co 34 Pet
+      - (B) Allure I                   | +7.5% LC | Confuse the target and reduce own restriction damage taken by 10%
+      - (A) Allure II                  | +10.0% LC | Confuse the target and reduce own restriction damage taken by 15%
+      - (S) Allure III                 | +15.0% LC | Confuse the target and reduce own restriction damage taken by 20%
+  [21270] Explosive Force              | Dai B–S  | Co 84 Pet
+      - (B) Explosive Force I          | +7.5% LC | Own restriction damage caused +5%
+      - (A) Explosive Force II         | +10.0% LC | Own restriction damage caused +8%
+      - (S) Explosive Force III        | +15.0% LC | Own restriction damage caused +12%
+  [21280] Vital Skin                   | Dai B–S  | Co 19 Pet
+      - (B) Vital Skin I               | +7.5% LC | Own healing effect +30%
+      - (A) Vital Skin II              | +10.0% LC | Own healing effect +40%
+      - (S) Vital Skin III             | +15.0% LC | Own healing effect +50%
+  [21290] Armored                      | Dai B–S  | Co 60 Pet
+      - (B) Armored I                  | +7.5% LC | At the beginning of battle, add shields of own 8% max HP to all allied Pokémon
+      - (A) Armored II                 | +10.0% LC | At the beginning of battle, add shields of own 12% max HP to all allied Pokémon
+      - (S) Armored III                | +15.0% LC | At the beginning of battle, add shields of own 16% max HP to all allied Pokémon
+  [22191] Ultra Burst                  | Dai SS   | Co 2 Pet
+      - (SS) Ultra Burst                | +20.0% LC | Skill Power will be increased by 150% for every 2 rounds, lasting for 1 round.
+  [22192] Prism Armor                  | Dai SS   | Co 2 Pet
+      - (SS) Prism Armor                | +20.0% LC | In battles, all passive skills and abilities of Dusk Mane Necrozma and Dawn Wings Necrozma can be enjoyed.
+  [22193] BiuBiuBiu                    | Dai SS   | Co 2 Pet
+      - (SS) BiuBiuBiu                  | +20.0% LC | Increases self's action ability (to take another action quicker in the next round) when HP is less than 50% in battles. The attack can absorb 50% damage dealt and turn them into self HP for 1 round. Skill CD: 2 rounds. Becomes immune to all debuffs in battles, increases 20% P.ATK and SP.ATK. Releases shadow effect once at the start of each round, within the duration, all enemies' P.DEF and SP.DEF won't be increased, lasting for 1 round.
+  [22211] Overdrive                    | Dai SS   | Co 2 Pet
+      - (SS) Overdrive                  | +20.0% LC | After the battle starts, increases Speed, P.ATK, SP.ATK, Crit., Crit. damage and damage reduction by 20% for 2 rounds, cannot be removed. Each ally Pokémon with Overdrive will increase the skill effect by 100%.
+  [22212] Dark Resonance               | Dai SS   | Co 1 Pet
+      - (SS) Dark Resonance             | +20.0% LC | In battles, after taking actions for 3 rounds, if the friendly White Kyurem hasn't been defeated, then Resonance Dark Kyurem will become immune to all debuffs permanently; if White Kyurem has been defeated within 3 rounds, then Resonance Dark Kyurem will get 100% Speed increase permanently.
+  [22213] Light Resonance              | Dai SS   | Co 1 Pet
+      - (SS) Light Resonance            | +20.0% LC | In battle, after it takes action for 3 rounds, Resonance White Kyurem will permanently immune to all debuffs if ally Black Kyurem still survives; Resonance White Kyurem will permanently increase its Speed by 100% if Black Kyurem is defeated after 3 rounds.
+  [22221] Resonance                    | Dai SS   | Co 1 Pet
+      - (SS) Resonance                  | +20.0% LC | Increases its P.ATK,skill power, P.DEF and SP.DEF by 10% every time it receives the damage.Could be stacked up to the limit of 100%
+  [22231] Storm Resonance              | Dai SS   | Co 1 Pet
+      - (SS) Storm Resonance            | +20.0% LC | Increase damage of the same attribute as itself by 35%.
+  [22241] Shadow Resonance             | Dai SS   | Co 1 Pet
+      - (SS) Shadow Resonance           | +20.0% LC | In battle, before High Voltage is released for the first time, Echo Zeraora has additional 30% P.DEF, SP. DEF and Dodge; After High Voltage is released, Echo Zeraora has 40% chance to deal 40 Electric-typeP.ATKdamage when the attack has hit the target.
+  [23501] Sword of Fairy King          | Dai SS   | Co 2 Pet
+      - (SS) Sword of Fairy King        | +20.0% LC | All our Zacian and Zamazenta's P.ATK and Crit increased by 30% and SPD increased. After the attack, our Zamazenta's action points greatly increased. This effect can be triggered once every 4 rounds.
+  [23503] Energy Cut                   | Dai SS   | Co 1 Pet
+      - (SS) Energy Cut                 | +20.0% LC | In battle, our Sword King and Shield King dispel all Spotlight effects from all enemies at the beginning of each round
+  [23601] Shield of Fighting King      | Dai SS   | Co 2 Pet
+      - (SS) Shield of Fighting King    | +20.0% LC | All our Zacian and Zamazenta's damage reduction, restriction damage reduction, Res increased by 20% and will be immune to all debuffs. After the attack, our Zacian's action points greatly increased. This effect can be triggered once every 4 rounds.
+  [23603] Energy Assault               | Dai SS   | Co 1 Pet
+      - (SS) Energy Assault             | +20.0% LC | In battle, when our Sword King and Shield King receives half of Fire-, Ground-, Fighting- and ∞-type damage
+  [23701] Dragon Royale                | Dai SS   | Co 3 Pet
+      - (SS) Dragon Royale              | +20.0% LC | All our Koraidon and Miraidon's damage reduction, restriction damage reduction, Res increased by 20% and will be immune to all debuffs. After the attack, our Miraidon's action points greatly increased. This effect can be triggered once every 4 rounds.
+  [23801] Dragon Royale                | Dai SS   | Co 3 Pet
+      - (SS) Dragon Royale              | +20.0% LC | All our Koraidon and Miraidon's SP.ATK and Crit increased by 30% and SPD increased. After the attack, our Koraidon's action points greatly increased. This effect can be triggered once every 4 rounds.
+  [23950] Mirror Still Waters          | Dai SS   | Co 5 Pet
+      - (SS) Mirror Still Waters        | +20.0% LC | Our Pokémon are immune to debuff and control effects, and increase 20% SPD, P.ATK, SP.ATK, Hit, Hit damage and 20% damage reduction for 3 rounds. This effect can't be dispelled.
+  [23980] Keen Eye                     | Dai SS   | Co 4 Pet
+      - (SS) Keen Eye                   | +20.0% LC | Every time after being attacked, all allied Pokémon's damage caused increased by 10%, P.DEF and SP.DEF increased by 10%. This effect can be stacked, up to 100%.
+  [23981] Dynamax Origin               | Dai SS   | Co 2 Pet
+      - (SS) Dynamax Origin             | +20.0% LC | In battles, all passive skills and abilities of Sword King and Shield King can be enjoyed. The type conversion effect and the extra skills of held items will not take effect.
+  [23982] Dynamax Mystery              | Dai SS   | Co 1 Pet
+      - (SS) Dynamax Mystery            | +20.0% LC | When its own HP is less than 50% in battle, increase own action points (to take another action quicker in the next round). The attack absorbs 50% damage caused and turn it into its own HP for 1 round. Skill CD: 2 rounds. In battle, be immune to all debuffs and increase 20% P.ATK and SP.ATK. At the beginning of each round, all our allied Pokemon's P.ATK, SP.ATK, P.DEF and SP.DEF will not be increased during the duration, for 1 round.
+  [23985] Energy Impact                | Dai SS   | Co 2 Pet
+      - (SS) Energy Impact              | +20.0% LC | In battle, our Eternatus dispels all Spotlight effects from all enemies at the beginning of each round
+  [26350] Edelman Alloy                | Dai SS   | Co 4 Pet
+      - (SS) Edelman Alloy              | +20.0% LC | Make our Pokémon immune to paralysis and the chance of being Hit reduced by 40%
+  [26370] Phantom Walk                 | Dai SS   | Co 3 Pet
+      - (SS) Phantom Walk               | +20.0% LC | All allied Pokémons are immune to debuff and control effects, and gain 20% increase in SPD, P.ATK, SP.ATK, Crit and Crit Damage respectively, and 20% damage reduction for 3 rounds. This effect can't be dispelled.
+  [26390] Solar Beam                   | Dai SS   | Co 3 Pet
+      - (SS) Solar Beam                 | +20.0% LC | Increase all allied units' SP.DEF, P.ATK and P.DEF, and own skill damage by 30% respectively, and reduce own Water-type damage taken by 35%.
+  [26410] Superficial                  | Dai SS   | Co 2 Pet
+      - (SS) Superficial                | +20.0% LC | In battle, when our Koraidon and Miraidon receives half of Dragon-, Ice-, Fairy- and ∞-type damage
+  [26430] Locked On You                | Dai SS   | Co 2 Pet
+      - (SS) Locked On You              | +20.0% LC | In battle, our Koraidon and Miraidon dispel all Spotlight effects from all enemies at the beginning of each round
+  [26470] Static Collection            | Dai SS   | Co 4 Pet
+      - (SS) Static Collection          | +20.0% LC | The user is immune to Electric-type damage. Allied pets are immune to Paralysis. After the user attacks or is attacked, permanently increase all allies' toughness by 10%. This effect can stack up to 6 layers.
+  [26490] Green Grassland              | Dai SS   | Co 2 Pet
+      - (SS) Green Grassland            | +20.0% LC | In battle, all Grass‑type Pokémon restore 6% of their Max HP at the start of each turn. Power: 0
+  [26610] Volcanic Eruption            | Dai SS   | Co 2 Pet
+      - (SS) Volcanic Eruption          | +20.0% LC | While in battle, the user’s Fire‑type moves deal double super‑effective damage against Bug‑type, Steel‑type, Grass‑type and Ice‑type targets.
+  [26620] Crystal Tower Flame          | Dai SS   | Co 0 Pet
+      - (SS) Crystal Tower Flame        | +20.0% LC | While in battle, damage taken by the user from Ground‑type, Rock‑type, Water‑type and ∞‑type sources is halved.
+  [26700] Punishment Force             | Dai SS   | Co 4 Pet
+      - (SS) Punishment Force           | +20.0% LC | Increase own skill damage by 30%. Pets of the same type as Arceus are immune to negative effects and control effects, increase Max HP by 15%, and reduce chance of being critically hit by 40%.
+  [26720] Corrosive Body               | Dai SS   | Co 2 Pet
+      - (SS) Corrosive Body             | +20.0% LC | Raises the user’s Poison‑type move damage by 30%.
+  [26820] Creator                      | Dai SS   | Co 3 Pet
+      - (SS) Creator                    | +20.0% LC | All allied Pokémon gain 10% damage reduction.
+  [26830] World Annihilation           | Dai SS   | Co 2 Pet
+      - (SS) World Annihilation         | +20.0% LC | At the start of each turn, dispel all immortality effects from all enemy Pokémon. If any Arceus is on the field, grant one immortality stack to the user (cannot be dispelled).
+  [26920] Swarm Resonance              | Dai SS   | Co 2 Pet
+      - (SS) Swarm Resonance            | +20.0% LC | If self is the target of Entanglement, the Entanglement effect lasts permanently.
+  [27020] Water Ring                   | Dai SS   | Co 2 Pet
+      - (SS) Water Ring                 | +20.0% LC | While in battle, halve damage dealt to the user from Grass‑type, Electric‑type and ∞‑type sources.
+  [27120] Mystic Power                 | Dai SS   | Co 2 Pet
+      - (SS) Mystic Power               | +20.0% LC | Revives once after dying and retains 50% of its max HP (this effect cannot be dispelled)
+
+[4] 48 DONG DREAM PRO (PRO4)
+  [23000] Extreme Speed                  | Co 85 Pet | 10 bac (I -> X)
+  [23010] Miracle Skin                   | Co 45 Pet | 10 bac (I -> X)
+  [23020] Victory Star                   | Co 76 Pet | 10 bac (I -> X)
+  [23030] Super Regenerative Power       | Co 29 Pet | 10 bac (I -> X)
+  [23040] Support Force                  | Co 48 Pet | 10 bac (I -> X)
+  [23050] Fearless Heart                 | Co 72 Pet | 10 bac (I -> X)
+  [23070] Absolute Defense               | Co 17 Pet | 10 bac (I -> X)
+  [23940] Seamless                       | Co 2 Pet | 10 bac (I -> X)
+  [23970] Mirror Armor                   | Co 1 Pet | 10 bac (I -> X)
+  [23990] Twist Void                     | Co 1 Pet | 10 bac (I -> X)
+  [24000] Dragon Meteor                  | Co 3 Pet | 10 bac (I -> X)
+  [24010] Healing Ringtone               | Co 2 Pet | 10 bac (I -> X)
+  [24020] Imitation Play                 | Co 2 Pet | 10 bac (I -> X)
+  [24030] Volt Replacement               | Co 0 Pet | 10 bac (I -> X)
+  [24040] Miracle Eye                    | Co 0 Pet | 10 bac (I -> X)
+  [24050] Fairy Lightsaber               | Co 4 Pet | 10 bac (I -> X)
+  [24060] Land's Wrath                   | Co 0 Pet | 10 bac (I -> X)
+  [24070] Wonder Room                    | Co 12 Pet | 10 bac (I -> X)
+  [24080] Steamroller                    | Co 0 Pet | 10 bac (I -> X)
+  [24090] Blazing Sun                    | Co 2 Pet | 10 bac (I -> X)
+  [24100] Close Moonlight                | Co 2 Pet | 10 bac (I -> X)
+  [24110] Magma Burst                    | Co 3 Pet | 10 bac (I -> X)
+  [24120] Wonder Dreamland               | Co 2 Pet | 10 bac (I -> X)
+  [24130] Absorb Shock                   | Co 3 Pet | 10 bac (I -> X)
+  [24140] Time Master                    | Co 3 Pet | 10 bac (I -> X)
+  [24150] Golden Flash                   | Co 2 Pet | 10 bac (I -> X)
+  [24160] Flash Shock                    | Co 3 Pet | 10 bac (I -> X)
+  [24170] Space Master                   | Co 3 Pet | 10 bac (I -> X)
+  [24180] Phoenix Dance                  | Co 3 Pet | 10 bac (I -> X)
+  [24190] Attractive Dance               | Co 2 Pet | 10 bac (I -> X)
+  [24200] Dark Shadow                    | Co 3 Pet | 10 bac (I -> X)
+  [24210] White Light                    | Co 3 Pet | 10 bac (I -> X)
+  [24220] Crushing Blade                 | Co 1 Pet | 10 bac (I -> X)
+  [24230] Guarding Press                 | Co 1 Pet | 10 bac (I -> X)
+  [26340] Perfect Conductor              | Co 2 Pet | 10 bac (I -> X)
+  [26360] Shadow Assault                 | Co 2 Pet | 10 bac (I -> X)
+  [26380] Flame Pulse                    | Co 2 Pet | 10 bac (I -> X)
+  [26400] Heavy Guard                    | Co 2 Pet | 10 bac (I -> X)
+  [26420] Power Charging                 | Co 2 Pet | 10 bac (I -> X)
+  [26450] Dural‑Alloy                    | Co 2 Pet | 10 bac (I -> X)
+  [26480] Nature‑Light                   | Co 2 Pet | 10 bac (I -> X)
+  [26500] Zeus‑Might                     | Co 4 Pet | 10 bac (I -> X)
+  [26600] Blazing Lava                   | Co 2 Pet | 10 bac (I -> X)
+  [26710] Corrosive Will                 | Co 2 Pet | 10 bac (I -> X)
+  [26800] Primal Light Source            | Co 2 Pet | 10 bac (I -> X)
+  [26900] Core Guard                     | Co 2 Pet | 10 bac (I -> X)
+  [27000] Water Pulse                    | Co 2 Pet | 10 bac (I -> X)
+  [27100] Mystic Guard                   | Co 2 Pet | 10 bac (I -> X)

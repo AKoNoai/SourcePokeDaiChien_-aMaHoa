@@ -1,0 +1,2 @@
+Diffuse=REX_xianxue02
+Opacity=REX_xianxue02

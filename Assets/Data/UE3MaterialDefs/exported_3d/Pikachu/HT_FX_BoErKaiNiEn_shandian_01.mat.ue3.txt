@@ -1,0 +1,2 @@
+Diffuse=shandian_02
+Opacity=shandian_02

@@ -1,0 +1,2 @@
+Diffuse=stone_01
+Opacity=stone_01_mask

@@ -1,0 +1,2 @@
+Diffuse=fangsheguang_00019
+Opacity=fangsheguang_00019

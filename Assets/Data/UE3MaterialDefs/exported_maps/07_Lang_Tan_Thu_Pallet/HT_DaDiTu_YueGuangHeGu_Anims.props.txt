@@ -1,0 +1,14 @@
+bAnimRotationOnly = false
+TrackBoneNames[2] = { b_Root, b_yueguanghegu }
+Sequences[1] =
+{
+    Sequences[0] = AnimSequence'HT_DaDiTu.AnimSet.HT_DaDiTu_YueGuangHeGu_Anims.AnimSequence_1'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_DaDiTu.AnimSet.HT_DaDiTu_YueGuangHeGu
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

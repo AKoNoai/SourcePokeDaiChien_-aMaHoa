@@ -1,0 +1,1009 @@
+===============================================================================================
+  POKEDAICHIEN - DANH SÁCH TOÀN BỘ 164 THỜI TRANG & NHÂN VẬT 3D (FASHION SYSTEM)
+  Bao gồm 3 phân cấp: Thời trang Sự kiện, Thời trang Master, Thời trang Thường & Crossover
+===============================================================================================
+
+
+===============================================================================================
+  --- [PHÂN CẤP 1: THỜI TRANG SỰ KIỆN - EVENT FASHION] ---
+===============================================================================================
+
+[017] Quán quân Đại Ngô Cốt Truyện (Steven Stone (Story))
+      Mã 3D Mesh : HT_NPC_DaWu
+      Gói UPK    : 2569514929.upk (357.4 KB)
+      Hoạt ảnh   : HT_NPC_DaWu_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2569514929.upk"
+-----------------------------------------------------------------------------------------------
+[027] Hỏa Tinh Team Galactic (Mars (Commander NPC))
+      Mã 3D Mesh : HT_NPC_HuoXing
+      Gói UPK    : 3053376899.upk (417.6 KB)
+      Hoạt ảnh   : HT_NPC_ChiRi_AnimSet, HT_NPC_HuoXing_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3053376899.upk"
+-----------------------------------------------------------------------------------------------
+[044] Musashi Đội Hỏa Tiễn (Jessie (Musashi NPC))
+      Mã 3D Mesh : HT_NPC_WuZang
+      Gói UPK    : 1757085000.upk (204.0 KB)
+      Hoạt ảnh   : HT_NPC_WuZang_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1757085000.upk"
+-----------------------------------------------------------------------------------------------
+[047] Kojiro Đội Hỏa Tiễn (James (Kojiro NPC))
+      Mã 3D Mesh : HT_NPC_XiaoCiLang
+      Gói UPK    : 1993311498.upk (324.2 KB)
+      Hoạt ảnh   : HT_NPC_XiaoCiLang_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1993311498.upk"
+-----------------------------------------------------------------------------------------------
+[050] Misty Đồ Bơi Mùa Hè (Misty (Bikini))
+      Mã 3D Mesh : HT_NPC_XiaoXia_YZ
+      Gói UPK    : 3769493421.upk (356.1 KB)
+      Hoạt ảnh   : HT_NPC_XiaoXia_YZ_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3769493421.upk"
+-----------------------------------------------------------------------------------------------
+[062] Iris Đồ Bơi Mùa Hè (Iris (Bikini))
+      Mã 3D Mesh : HT_ZJ_AiLiSi_YongZhuang
+      Gói UPK    : 1672297470.upk (1742.4 KB)
+      Hoạt ảnh   : HT_ZJ_AiLiSi_YongZhuang_AnimSet, HT_ZJ_DaWu_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1672297470.upk"
+-----------------------------------------------------------------------------------------------
+[063] Trùm Đội Hỏa Tiễn Giovanni (Giovanni (Sakaki Boss))
+      Mã 3D Mesh : HT_ZJ_BanMuLaoDa
+      Gói UPK    : 1240846142.upk (599.5 KB)
+      Hoạt ảnh   : HT_ZJ_BanMuLaoDa_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1240846142.upk"
+-----------------------------------------------------------------------------------------------
+[066] Nữ Huấn Luyện Viên Kanto Bích Lam (Leaf / Green)
+      Mã 3D Mesh : HT_ZJ_BiLan
+      Gói UPK    : 464537450.upk (1939.4 KB)
+      Hoạt ảnh   : HT_ZJ_BiLan_AnimSet, HT_ZJ_DaWu_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\464537450.upk"
+-----------------------------------------------------------------------------------------------
+[083] Huyền Thoại Trainer Red (Xích Hồng) (Red (Legendary))
+      Mã 3D Mesh : HT_ZJ_ChuanQiChiHong
+      Gói UPK    : 1808458874.upk (638.9 KB)
+      Hoạt ảnh   : HT_ZJ_ChuanQiChiHong_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1808458874.upk"
+-----------------------------------------------------------------------------------------------
+[084] Quán quân Hoenn Steven Stone (Steven Stone (Daigo))
+      Mã 3D Mesh : HT_ZJ_DaWu
+      Gói UPK    : 3467064008.upk (3484.0 KB)
+      Hoạt ảnh   : HT_ZJ_AJu_AnimSet, HT_ZJ_AiLiSi_YongZhuang_AnimSet, HT_ZJ_BiLan_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3467064008.upk"
+-----------------------------------------------------------------------------------------------
+[094] Chỉ Huy Hỏa Tinh Đội Ngân Hà (Mars (Commander))
+      Mã 3D Mesh : HT_ZJ_HuoXing
+      Gói UPK    : 1984072668.upk (835.8 KB)
+      Hoạt ảnh   : HT_ZJ_HuoXing_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1984072668.upk"
+-----------------------------------------------------------------------------------------------
+[109] Quán quân Rồng Kanto / Johto (Lance (Wataru))
+      Mã 3D Mesh : HT_ZJ_LongKui
+      Gói UPK    : 1854680015.upk (1006.4 KB)
+      Hoạt ảnh   : HT_ZJ_LongKui_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1854680015.upk"
+-----------------------------------------------------------------------------------------------
+[111] Chủ Tịch Quỹ Aether Lusamine (Lusamine (President))
+      Mã 3D Mesh : HT_ZJ_LuShaMiNai
+      Gói UPK    : 3467064008.upk (3484.0 KB)
+      Hoạt ảnh   : HT_ZJ_DaWu_AnimSet, HT_ZJ_LuLiNa_AnimSet, HT_ZJ_LuShaMiNai_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3467064008.upk"
+-----------------------------------------------------------------------------------------------
+[114] Mallow Đồ Bơi Mùa Hè (Mallow (Bikini))
+      Mã 3D Mesh : HT_ZJ_MaAo_YongZhuang
+      Gói UPK    : 1514581649.upk (970.7 KB)
+      Hoạt ảnh   : HT_ZJ_MaAo_YongZhuang_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1514581649.upk"
+-----------------------------------------------------------------------------------------------
+[120] Thời Trang Tân Xuân Mộc Lệ (New Year Special (Spring))
+      Mã 3D Mesh : HT_ZJ_MoLiXinChun
+      Gói UPK    : 1753577279.upk (1972.2 KB)
+      Hoạt ảnh   : HT_ZJ_DaWu_AnimSet, HT_ZJ_MoLiXinChun_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1753577279.upk"
+-----------------------------------------------------------------------------------------------
+[122] Thủ Lĩnh Đạo Quán Siêu Linh Sabrina (Sabrina (Natsume))
+      Mã 3D Mesh : HT_ZJ_NaZi
+      Gói UPK    : 327652981.upk (1651.0 KB)
+      Hoạt ảnh   : HT_ZJ_DaWu_AnimSet, HT_ZJ_NaZi_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\327652981.upk"
+-----------------------------------------------------------------------------------------------
+[125] Serena Giáng Sinh (Serena (Christmas))
+      Mã 3D Mesh : HT_ZJ_Serena
+      Gói UPK    : 2775821357.upk (1095.5 KB)
+      Hoạt ảnh   : HT_ZJ_Serena_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2775821357.upk"
+-----------------------------------------------------------------------------------------------
+[127] Đội Trưởng Thử Thách Thủy Liên (Lana (Suiren))
+      Mã 3D Mesh : HT_ZJ_ShuiLian
+      Gói UPK    : 3359567186.upk (3070.3 KB)
+      Hoạt ảnh   : HT_ZJ_DaWu_AnimSet, HT_ZJ_ShuiLian_AnimSet, HT_ZJ_ZhuLanSDZ_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3359567186.upk"
+-----------------------------------------------------------------------------------------------
+[130] Musashi Đội Hỏa Tiễn (Jessie (Musashi))
+      Mã 3D Mesh : HT_ZJ_WuZang
+      Gói UPK    : 4148574356.upk (664.1 KB)
+      Hoạt ảnh   : HT_ZJ_WuZang_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\4148574356.upk"
+-----------------------------------------------------------------------------------------------
+[133] Kojiro Đội Hỏa Tiễn (James (Kojiro))
+      Mã 3D Mesh : HT_ZJ_XiaoCiLang
+      Gói UPK    : 4184151160.upk (821.4 KB)
+      Hoạt ảnh   : HT_ZJ_XiaoCiLang_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\4184151160.upk"
+-----------------------------------------------------------------------------------------------
+[151] May Nữ chính Hoenn (May (Haruka))
+      Mã 3D Mesh : HT_ZJ_XiaoYao
+      Gói UPK    : 1503831123.upk (1986.4 KB)
+      Hoạt ảnh   : HT_ZJ_XiaoYaoHuaLiDaSai_AnimSet, HT_ZJ_XiaoYao_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1503831123.upk"
+-----------------------------------------------------------------------------------------------
+[152] May Lễ Hội Cuộc Thi Trình Diễn (May (Contest))
+      Mã 3D Mesh : HT_ZJ_XiaoYaoHuaLiDaSai
+      Gói UPK    : 1503831123.upk (1986.4 KB)
+      Hoạt ảnh   : HT_ZJ_XiaoYaoHuaLiDaSai_AnimSet, HT_ZJ_XiaoYao_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1503831123.upk"
+-----------------------------------------------------------------------------------------------
+[156] Thời Trang Tết Nữ Giới (Lunar New Year Female)
+      Mã 3D Mesh : HT_ZJ_XinNianShiZhuangNv
+      Gói UPK    : 2209242678.upk (943.7 KB)
+      Hoạt ảnh   : HT_ZJ_XinNianShiZhuangNv_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2209242678.upk"
+-----------------------------------------------------------------------------------------------
+[158] Brendan (Yuki) Cuộc Thi Trình Diễn (Brendan (Contest))
+      Mã 3D Mesh : HT_ZJ_YouShuHuaLiDaSai
+      Gói UPK    : 195272744.upk (697.4 KB)
+      Hoạt ảnh   : HT_ZJ_YouShuHuaLiDaSai_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\195272744.upk"
+-----------------------------------------------------------------------------------------------
+[162] Quán quân Trúc Lan Trang phục gốc (Cynthia (Original))
+      Mã 3D Mesh : HT_ZJ_ZhuLan
+      Gói UPK    : 2346459938.upk (1832.8 KB)
+      Hoạt ảnh   : HT_ZJ_DaWu_AnimSet, HT_ZJ_ZhuLan_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2346459938.upk"
+-----------------------------------------------------------------------------------------------
+[163] Quán quân Sinnoh (Trúc Lan) (Cynthia (Shirona))
+      Mã 3D Mesh : HT_ZJ_ZhuLanSDZ
+      Gói UPK    : 3359567186.upk (3070.3 KB)
+      Hoạt ảnh   : HT_ZJ_DaWu_AnimSet, HT_ZJ_ShuiLian_AnimSet, HT_ZJ_ZhuLanSDZ_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3359567186.upk"
+-----------------------------------------------------------------------------------------------
+
+===============================================================================================
+  --- [PHÂN CẤP 2: THỜI TRANG MASTER - MASTER FASHION] ---
+===============================================================================================
+
+[010] Colress Team Plasma (Colress (Story))
+      Mã 3D Mesh : HT_NPC_AKeLuoMa
+      Gói UPK    : 1009577322.upk (266.0 KB)
+      Hoạt ảnh   : HT_NPC_AKeLuoMa_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1009577322.upk"
+-----------------------------------------------------------------------------------------------
+[013] Cyrus Team Galactic (Cyrus (Story))
+      Mã 3D Mesh : HT_NPC_ChiRi
+      Gói UPK    : 3053376899.upk (417.6 KB)
+      Hoạt ảnh   : HT_NPC_ChiRi_AnimSet, HT_NPC_HuoXing_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3053376899.upk"
+-----------------------------------------------------------------------------------------------
+[014] Thủ Lĩnh Đội Dung Nham Maxie (Maxie (Matsubusa))
+      Mã 3D Mesh : HT_NPC_ChiYanSong
+      Gói UPK    : 931424923.upk (224.8 KB)
+      Hoạt ảnh   : HT_NPC_ChiYanSong_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\931424923.upk"
+-----------------------------------------------------------------------------------------------
+[028] Đại Minh Tinh Quán Quân Diantha (Diantha (Carnet))
+      Mã 3D Mesh : HT_NPC_KaLuNai
+      Gói UPK    : 104921459.upk (698.2 KB)
+      Hoạt ảnh   : HT_NPC_KaLuNai_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\104921459.upk"
+-----------------------------------------------------------------------------------------------
+[029] Ghetsis Team Plasma (Ghetsis (Story))
+      Mã 3D Mesh : HT_NPC_KuiQiSi
+      Gói UPK    : 1061891976.upk (247.6 KB)
+      Hoạt ảnh   : HT_NPC_KuiQiSi_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1061891976.upk"
+-----------------------------------------------------------------------------------------------
+[032] Lillie Nón Trắng Alola (Lillie (Alola Hat))
+      Mã 3D Mesh : HT_NPC_LiLiAi
+      Gói UPK    : 3628758977.upk (405.6 KB)
+      Hoạt ảnh   : HT_NPC_LiLiAi_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3628758977.upk"
+-----------------------------------------------------------------------------------------------
+[037] Marnie Spikemuth (Marnie (Story NPC))
+      Mã 3D Mesh : HT_NPC_MaRuiYin
+      Gói UPK    : 3594881199.upk (428.4 KB)
+      Hoạt ảnh   : HT_NPC_MaRuiYin_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3594881199.upk"
+-----------------------------------------------------------------------------------------------
+[043] Archie Team Aqua (Archie (Story))
+      Mã 3D Mesh : HT_NPC_ShuiWuTong
+      Gói UPK    : 487042470.upk (211.8 KB)
+      Hoạt ảnh   : HT_NPC_ShuiWuTong_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\487042470.upk"
+-----------------------------------------------------------------------------------------------
+[048] Blue Gary Oak (Blue (Story NPC))
+      Mã 3D Mesh : HT_NPC_XiaoMao
+      Gói UPK    : 4172877460.upk (236.2 KB)
+      Hoạt ảnh   : HT_NPC_XiaoMao_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\4172877460.upk"
+-----------------------------------------------------------------------------------------------
+[059] Nhà Khoa Học Colress (Colress (Achroma))
+      Mã 3D Mesh : HT_ZJ_AKeLuoMa
+      Gói UPK    : 619818957.upk (936.0 KB)
+      Hoạt ảnh   : HT_ZJ_AKeLuoMa_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\619818957.upk"
+-----------------------------------------------------------------------------------------------
+[060] Đội Trưởng Thử Thách Ma Acerola (Acerola)
+      Mã 3D Mesh : HT_ZJ_ASaiLuoLa
+      Gói UPK    : 503121763.upk (1163.5 KB)
+      Hoạt ảnh   : HT_ZJ_ASaiLuoLa_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\503121763.upk"
+-----------------------------------------------------------------------------------------------
+[061] Alain Quán quân Giải Đấu Kalos (Alain (Mega Charizard))
+      Mã 3D Mesh : HT_ZJ_AiLan
+      Gói UPK    : 3491473394.upk (2393.2 KB)
+      Hoạt ảnh   : HT_ZJ_AiLan_AnimSet, HT_ZJ_KaQi_AnimSet, HT_ZJ_MaRuiYin_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3491473394.upk"
+-----------------------------------------------------------------------------------------------
+[081] Thủ Lĩnh Tối Cao Đội Ngân Hà Cyrus (Cyrus (Akagi))
+      Mã 3D Mesh : HT_ZJ_ChiRi
+      Gói UPK    : 1616063893.upk (531.0 KB)
+      Hoạt ảnh   : HT_ZJ_ChiRi_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1616063893.upk"
+-----------------------------------------------------------------------------------------------
+[085] Nhà Vô Địch Bất Bại Leon Galar (Leon (Dande))
+      Mã 3D Mesh : HT_ZJ_DanDi
+      Gói UPK    : 4263960851.upk (1522.6 KB)
+      Hoạt ảnh   : HT_ZJ_DanDi_AnimSet, HT_ZJ_MaRuiYin_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\4263960851.upk"
+-----------------------------------------------------------------------------------------------
+[088] Thủ Lĩnh Đội Hỏa Diễm Lysandre (Lysandre (Fladari))
+      Mã 3D Mesh : HT_ZJ_FoLaDaLi
+      Gói UPK    : 1681390795.upk (1484.7 KB)
+      Hoạt ảnh   : HT_ZJ_FoLaDaLi_AnimSet, HT_ZJ_MaRuiYin_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1681390795.upk"
+-----------------------------------------------------------------------------------------------
+[090] Gladion Đối Thủ Alola (Gladion)
+      Mã 3D Mesh : HT_ZJ_GeLaJiOu
+      Gói UPK    : 1383819245.upk (1590.2 KB)
+      Hoạt ảnh   : HT_ZJ_GeLaJiOu_AnimSet, HT_ZJ_MaRuiYin_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1383819245.upk"
+-----------------------------------------------------------------------------------------------
+[103] Thủ Lĩnh Thao Túng Ghetsis (Ghetsis (G-Cis))
+      Mã 3D Mesh : HT_ZJ_KuiQiSi
+      Gói UPK    : 4025031779.upk (865.1 KB)
+      Hoạt ảnh   : HT_ZJ_KuiQiSi_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\4025031779.upk"
+-----------------------------------------------------------------------------------------------
+[106] Lillie Quyết Tâm (Z-Powered Form) (Lillie (Z-Powered))
+      Mã 3D Mesh : HT_ZJ_LiLiAi
+      Gói UPK    : 2753063086.upk (754.9 KB)
+      Hoạt ảnh   : HT_ZJ_LiLiAi_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2753063086.upk"
+-----------------------------------------------------------------------------------------------
+[107] Lillie Học Đường Thanh Xuân (Lillie (School))
+      Mã 3D Mesh : HT_ZJ_LiLiAi_QingQingXiaoYuan
+      Gói UPK    : 3147814572.upk (1200.8 KB)
+      Hoạt ảnh   : HT_ZJ_LiLiAi_QingQingXiaoYuan_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3147814572.upk"
+-----------------------------------------------------------------------------------------------
+[110] Thủ Lĩnh Đạo Quán Nước Nessa Galar (Nessa (Rurina))
+      Mã 3D Mesh : HT_ZJ_LuLiNa
+      Gói UPK    : 3467064008.upk (3484.0 KB)
+      Hoạt ảnh   : HT_ZJ_DaWu_AnimSet, HT_ZJ_LuLiNa_AnimSet, HT_ZJ_LuShaMiNai_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3467064008.upk"
+-----------------------------------------------------------------------------------------------
+[115] Thần Tượng Marnie Galar (Marnie (Mary))
+      Mã 3D Mesh : HT_ZJ_MaRuiYin
+      Gói UPK    : 3491473394.upk (2393.2 KB)
+      Hoạt ảnh   : HT_ZJ_AiLan_AnimSet, HT_ZJ_DanDi_AnimSet, HT_ZJ_FoLaDaLi_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3491473394.upk"
+-----------------------------------------------------------------------------------------------
+[117] Bậc Thầy Trình Diễn Quán quân Wallace (Wallace (Mikuri))
+      Mã 3D Mesh : HT_ZJ_MiKeLi
+      Gói UPK    : 1338059505.upk (1810.6 KB)
+      Hoạt ảnh   : HT_ZJ_DaWu_AnimSet, HT_ZJ_MiKeLi_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1338059505.upk"
+-----------------------------------------------------------------------------------------------
+[121] Vương Tử N Team Plasma (N (Harmonia))
+      Mã 3D Mesh : HT_ZJ_N
+      Gói UPK    : 677582100.upk (918.8 KB)
+      Hoạt ảnh   : HT_ZJ_N_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\677582100.upk"
+-----------------------------------------------------------------------------------------------
+[128] Thủ Lĩnh Đội Thủy Tề Archie (Archie (Aogiri))
+      Mã 3D Mesh : HT_ZJ_ShuiWuTong
+      Gói UPK    : 2460826836.upk (782.6 KB)
+      Hoạt ảnh   : HT_ZJ_ShuiWuTong_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2460826836.upk"
+-----------------------------------------------------------------------------------------------
+[129] Tứ Đại Thiên Vương Rồng Drake (Drake (Genji))
+      Mã 3D Mesh : HT_ZJ_TianWangYuanZhi
+      Gói UPK    : 2043082013.upk (905.7 KB)
+      Hoạt ảnh   : HT_ZJ_TianWangYuanZhi_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2043082013.upk"
+-----------------------------------------------------------------------------------------------
+[135] Quán quân / Đối thủ Blue Gary (Blue (Green / Gary))
+      Mã 3D Mesh : HT_ZJ_XiaoMao
+      Gói UPK    : 672873855.upk (526.8 KB)
+      Hoạt ảnh   : HT_ZJ_XiaoMao_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\672873855.upk"
+-----------------------------------------------------------------------------------------------
+[145] Elaine Nữ chính Eevee Pallet (Elaine (Eevee))
+      Mã 3D Mesh : HT_ZJ_XiaoQuYiBu
+      Gói UPK    : 1921945583.upk (1106.5 KB)
+      Hoạt ảnh   : HT_ZJ_XiaoQuYiBu_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1921945583.upk"
+-----------------------------------------------------------------------------------------------
+[146] Elaine Phiên bản Đặc biệt Eevee (Elaine (Eevee Special))
+      Mã 3D Mesh : HT_ZJ_XiaoQuYiBu02
+      Gói UPK    : 1983667738.upk (1106.5 KB)
+      Hoạt ảnh   : HT_ZJ_XiaoQuYiBu02_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1983667738.upk"
+-----------------------------------------------------------------------------------------------
+[147] Chase Trang phục gốc Let's Go (Chase (Original))
+      Mã 3D Mesh : HT_ZJ_XiaoSheng
+      Gói UPK    : 887412982.upk (850.7 KB)
+      Hoạt ảnh   : HT_ZJ_XiaoSheng_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\887412982.upk"
+-----------------------------------------------------------------------------------------------
+[148] Chase Nhân vật chính Pikachu Kanto (Chase (Pikachu))
+      Mã 3D Mesh : HT_ZJ_XiaoShengFangKeMeng
+      Gói UPK    : 4106722328.upk (851.4 KB)
+      Hoạt ảnh   : HT_ZJ_XiaoShengFangKeMeng_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\4106722328.upk"
+-----------------------------------------------------------------------------------------------
+[149] Chase Tháp Chiến Đấu (Chase (Battle Tower))
+      Mã 3D Mesh : HT_ZJ_XiaoSheng_DuiZhanTa
+      Gói UPK    : 1954479027.upk (842.5 KB)
+      Hoạt ảnh   : HT_ZJ_XiaoSheng_DuiZhanTa_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1954479027.upk"
+-----------------------------------------------------------------------------------------------
+[153] Selene Nữ chính Alola Sun & Moon (Selene (Mizuki))
+      Mã 3D Mesh : HT_ZJ_XiaoYou
+      Gói UPK    : 3774477826.upk (1355.8 KB)
+      Hoạt ảnh   : HT_ZJ_XiaoYou_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3774477826.upk"
+-----------------------------------------------------------------------------------------------
+[154] Selene / Gloria Trang phục Khám phá (Selene / Gloria (Quest))
+      Mã 3D Mesh : HT_ZJ_XiaoYouFangKeMeng
+      Gói UPK    : 1871717372.upk (1353.4 KB)
+      Hoạt ảnh   : HT_ZJ_XiaoYouFangKeMeng_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1871717372.upk"
+-----------------------------------------------------------------------------------------------
+[155] Selene Tháp Chiến Đấu (Selene (Battle Tower))
+      Mã 3D Mesh : HT_ZJ_XiaoYou_DuiZhanTa
+      Gói UPK    : 4026426262.upk (1343.7 KB)
+      Hoạt ảnh   : HT_ZJ_XiaoYou_DuiZhanTa_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\4026426262.upk"
+-----------------------------------------------------------------------------------------------
+
+===============================================================================================
+  --- [PHÂN CẤP 3: THỜI TRANG THƯỜNG - NORMAL FASHION] ---
+===============================================================================================
+
+[011] BaoDaBoss (HT_NPC_BaoDaBoss)
+      Mã 3D Mesh : HT_NPC_BaoDaBoss
+      Gói UPK    : 2846577199.upk (5.6 KB)
+      Hoạt ảnh   : HT_NPC_BaoDaBoss_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2846577199.upk"
+-----------------------------------------------------------------------------------------------
+[012] Chao (HT_NPC_Chao)
+      Mã 3D Mesh : HT_NPC_Chao
+      Gói UPK    : 3005068630.upk (159.1 KB)
+      Hoạt ảnh   : HT_NPC_Chao_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3005068630.upk"
+-----------------------------------------------------------------------------------------------
+[016] Giáo Sư Oak (Đại Mộc Bác Sĩ) (Professor Oak)
+      Mã 3D Mesh : HT_NPC_DaMuBuoShi
+      Gói UPK    : 3484495789.upk (146.5 KB)
+      Hoạt ảnh   : HT_NPC_DaMuBuoShi_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3484495789.upk"
+-----------------------------------------------------------------------------------------------
+[018] Giáo Sư Sycamore (Pháp Đồng Bác Sĩ) (Professor Sycamore)
+      Mã 3D Mesh : HT_NPC_FaTongBoShi
+      Gói UPK    : 2807079114.upk (576.5 KB)
+      Hoạt ảnh   : HT_NPC_FaTongBoShi_AnimSet, HT_NiuDan_BaoXiang_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2807079114.upk"
+-----------------------------------------------------------------------------------------------
+[019] Song Sinh Cốt Truyện (Tate & Liza (NPC))
+      Mã 3D Mesh : HT_NPC_Feng
+      Gói UPK    : 1953982463.upk (312.9 KB)
+      Hoạt ảnh   : HT_NPC_Feng_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1953982463.upk"
+-----------------------------------------------------------------------------------------------
+[020] Thủ Lĩnh Đạo Quán Thép Byron (Steel Gym Leader)
+      Mã 3D Mesh : HT_NPC_GangXiGuanZhang
+      Gói UPK    : 4016431501.upk (98.8 KB)
+      Hoạt ảnh   : HT_NPC_GangXiGuanZhang_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\4016431501.upk"
+-----------------------------------------------------------------------------------------------
+[021] Cán Bộ Đội Dung Nham Courtney (Team Magma Admin (Courtney))
+      Mã 3D Mesh : HT_NPC_GouHuo
+      Gói UPK    : 1519783008.upk (202.5 KB)
+      Hoạt ảnh   : HT_NPC_GouHuo_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1519783008.upk"
+-----------------------------------------------------------------------------------------------
+[024] Y Tá Joy Trung Tâm Pokémon (Nurse Joy)
+      Mã 3D Mesh : HT_NPC_HuShiQiaoYi
+      Gói UPK    : 4187325631.upk (343.0 KB)
+      Hoạt ảnh   : HT_NPC_HuShiQiaoYi_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\4187325631.upk"
+-----------------------------------------------------------------------------------------------
+[025] HuoJianDuiMiaoMiao (HT_NPC_HuoJianDuiMiaoMiao)
+      Mã 3D Mesh : HT_NPC_HuoJianDuiMiaoMiao
+      Gói UPK    : 3177297900.upk (210.1 KB)
+      Hoạt ảnh   : T_HT_NPC_HuoJianDuiMiaoMiao
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3177297900.upk"
+-----------------------------------------------------------------------------------------------
+[026] Thủ Lĩnh Đạo Quán Lửa Blaine (Fire Gym Leader)
+      Mã 3D Mesh : HT_NPC_HuoXiDaoZhang
+      Gói UPK    : 4078042869.upk (119.5 KB)
+      Hoạt ảnh   : HT_NPC_HuoXiDaoZhang_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\4078042869.upk"
+-----------------------------------------------------------------------------------------------
+[035] Mẹ Của Nhân Vật Chính (Player's Mom)
+      Mã 3D Mesh : HT_NPC_MaMa
+      Gói UPK    : 1015234263.upk (154.0 KB)
+      Hoạt ảnh   : HT_NPC_MaMa_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1015234263.upk"
+-----------------------------------------------------------------------------------------------
+[036] MaNiuLa (HT_NPC_MaNiuLa)
+      Mã 3D Mesh : HT_NPC_MaNiuLa
+      Gói UPK    : 3692013346.upk (95.5 KB)
+      Hoạt ảnh   : HT_NPC_MaNiuLa_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3692013346.upk"
+-----------------------------------------------------------------------------------------------
+[038] Valerie Đạo Quán Tiên (Valerie (Story NPC))
+      Mã 3D Mesh : HT_NPC_MaXiu
+      Gói UPK    : 2384800057.upk (937.7 KB)
+      Hoạt ảnh   : HT_NPC_MaXiu_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2384800057.upk"
+-----------------------------------------------------------------------------------------------
+[039] Cậu Bé NPC Thành Phố (Boy NPC)
+      Mã 3D Mesh : HT_NPC_Nan
+      Gói UPK    : 96121182.upk (392.6 KB)
+      Hoạt ảnh   : HT_NPC_Nan_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\96121182.upk"
+-----------------------------------------------------------------------------------------------
+[041] Norman Cha Nhân Vật Chính (Norman (Story NPC))
+      Mã 3D Mesh : HT_NPC_QianLi
+      Gói UPK    : 54555353.upk (313.1 KB)
+      Hoạt ảnh   : HT_NPC_QianLi_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\54555353.upk"
+-----------------------------------------------------------------------------------------------
+[042] Nhân Viên Thu Ngân Cửa Hàng (Pokemart Clerk)
+      Mã 3D Mesh : HT_NPC_ShouHuoYuan
+      Gói UPK    : 281786495.upk (164.5 KB)
+      Hoạt ảnh   : HT_NPC_ShouHuoYuan_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\281786495.upk"
+-----------------------------------------------------------------------------------------------
+[045] Zinnia Cốt Truyện Delta (Zinnia (Story NPC))
+      Mã 3D Mesh : HT_NPC_XiJiaNa
+      Gói UPK    : 4247743636.upk (959.8 KB)
+      Hoạt ảnh   : HT_NPC_XiJiaNa_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\4247743636.upk"
+-----------------------------------------------------------------------------------------------
+[046] Clemont Nhà Sáng Chế (Clemont (Story NPC))
+      Mã 3D Mesh : HT_NPC_XiTeLong
+      Gói UPK    : 1685131228.upk (538.3 KB)
+      Hoạt ảnh   : HT_NPC_XiTeLong_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1685131228.upk"
+-----------------------------------------------------------------------------------------------
+[049] Thủ Lĩnh Đạo Quán Nước Misty Cerulean (Misty (Original Gym))
+      Mã 3D Mesh : HT_NPC_XiaoXia
+      Gói UPK    : 1715326088.upk (102.8 KB)
+      Hoạt ảnh   : HT_NPC_XiaoXia_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1715326088.upk"
+-----------------------------------------------------------------------------------------------
+[051] XiaoYao (HT_NPC_XiaoYao)
+      Mã 3D Mesh : HT_NPC_XiaoYao
+      Gói UPK    : 2298517432.upk (122.3 KB)
+      Hoạt ảnh   : HT_NPC_XiaoYao_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2298517432.upk"
+-----------------------------------------------------------------------------------------------
+[052] XiaoZhong (HT_NPC_XiaoZhong)
+      Mã 3D Mesh : HT_NPC_XiaoZhong
+      Gói UPK    : 2344384410.upk (116.4 KB)
+      Hoạt ảnh   : HT_NPC_XiaoZhong_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2344384410.upk"
+-----------------------------------------------------------------------------------------------
+[053] Tay Sai Tổ Chức Phản Diện (Team Grunt Underling)
+      Mã 3D Mesh : HT_NPC_XieEZuZhiXiaoDi
+      Gói UPK    : 4254579653.upk (134.7 KB)
+      Hoạt ảnh   : HT_NPC_XieEZuZhiXiaoDi_AminSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\4254579653.upk"
+-----------------------------------------------------------------------------------------------
+[054] Flannery Đạo Quán Lửa (Flannery (Story NPC))
+      Mã 3D Mesh : HT_NPC_YaSha
+      Gói UPK    : 652104795.upk (373.1 KB)
+      Hoạt ảnh   : HT_NPC_YaSha_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\652104795.upk"
+-----------------------------------------------------------------------------------------------
+[055] Nghiên Cứu Viên Viện Khoa Học (Lab Assistant)
+      Mã 3D Mesh : HT_NPC_YanJiuSuoGongZuoRenYuan
+      Gói UPK    : 1770845037.upk (1129.7 KB)
+      Hoạt ảnh   : HT_M_BaoLiLong_AnimSet_Matinee, HT_M_GaiOuKa_AnimSet_Matinee, HT_M_LiYuWang_AnimSet_Matinee
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1770845037.upk"
+-----------------------------------------------------------------------------------------------
+[057] Viola Nhiếp Ảnh Gia (Viola (Story NPC))
+      Mã 3D Mesh : HT_NPC_ZiLuoLan
+      Gói UPK    : 2818542531.upk (462.5 KB)
+      Hoạt ảnh   : HT_NPC_ZiLuoLan_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2818542531.upk"
+-----------------------------------------------------------------------------------------------
+[058] Bậc Thầy Ninja Koga (Koga (Ninja Master))
+      Mã 3D Mesh : HT_ZJ_AJu
+      Gói UPK    : 1924773301.upk (1922.5 KB)
+      Hoạt ảnh   : HT_ZJ_AJu_AnimSet, HT_ZJ_DaWu_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1924773301.upk"
+-----------------------------------------------------------------------------------------------
+[064] Nhà Nuôi Dưỡng Pokémon Nam (Pokemon Breeder Male)
+      Mã 3D Mesh : HT_ZJ_BaoKeMengBaoYuJia_Nan
+      Gói UPK    : 997373760.upk (575.1 KB)
+      Hoạt ảnh   : HT_ZJ_BaoKeMengBaoYuJia_Nan_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\997373760.upk"
+-----------------------------------------------------------------------------------------------
+[065] BaoYuJia_Nv (HT_ZJ_BaoYuJia_Nv)
+      Mã 3D Mesh : HT_ZJ_BaoYuJia_Nv
+      Gói UPK    : 3790981929.upk (647.8 KB)
+      Hoạt ảnh   : HT_ZJ_BaoYuJia_Nv_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3790981929.upk"
+-----------------------------------------------------------------------------------------------
+[067] BoNi (HT_ZJ_BoNi)
+      Mã 3D Mesh : HT_ZJ_BoNi
+      Gói UPK    : 2277680890.upk (810.9 KB)
+      Hoạt ảnh   : HT_ZJ_BoNi_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2277680890.upk"
+-----------------------------------------------------------------------------------------------
+[068] Plumeria Biến Thể Thời Trang (Plumeria (Alternate))
+      Mã 3D Mesh : HT_ZJ_BuErMeiLi
+      Gói UPK    : 4208595419.upk (944.5 KB)
+      Hoạt ảnh   : HT_ZJ_BuErMeiLi_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\4208595419.upk"
+-----------------------------------------------------------------------------------------------
+[069] Đại Tỷ Đội Skull Plumeria (Plumeria (Skull Admin))
+      Mã 3D Mesh : HT_ZJ_BuMei
+      Gói UPK    : 1706316694.upk (2157.0 KB)
+      Hoạt ảnh   : HT_ZJ_BuMei_AnimSet, HT_ZJ_Feng_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1706316694.upk"
+-----------------------------------------------------------------------------------------------
+[070] BuMeiBaiChenShan (HT_ZJ_BuMeiBaiChenShan)
+      Mã 3D Mesh : HT_ZJ_BuMeiBaiChenShan
+      Gói UPK    : 2360717085.upk (1511.0 KB)
+      Hoạt ảnh   : HT_ZJ_BuMeiBaiChenShan_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2360717085.upk"
+-----------------------------------------------------------------------------------------------
+[071] Thời Trang Phong Cách Leafeon Nữ (Leafeon Casual Female)
+      Mã 3D Mesh : HT_ZJ_BuMeiCaoYiBu
+      Gói UPK    : 1583598756.upk (1509.8 KB)
+      Hoạt ảnh   : HT_ZJ_BuMeiCaoYiBu_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1583598756.upk"
+-----------------------------------------------------------------------------------------------
+[072] BuMeiHuoJianDui (HT_ZJ_BuMeiHuoJianDui)
+      Mã 3D Mesh : HT_ZJ_BuMeiHuoJianDui
+      Gói UPK    : 2402579288.upk (1497.4 KB)
+      Hoạt ảnh   : HT_ZJ_BuMeiHuoJianDui_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2402579288.upk"
+-----------------------------------------------------------------------------------------------
+[073] Đồng Phục Đội Hỏa Tiễn Nữ (Trắng) (Team Rocket Grunt Female White)
+      Mã 3D Mesh : HT_ZJ_BuMeiHuoJianDuiBai
+      Gói UPK    : 2050838695.upk (1501.2 KB)
+      Hoạt ảnh   : HT_ZJ_BuMeiHuoJianDuiBai_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2050838695.upk"
+-----------------------------------------------------------------------------------------------
+[074] Đồng Phục Nữ Cảnh Sát Trưởng (Police Officer Female)
+      Mã 3D Mesh : HT_ZJ_BuMeiJingCha
+      Gói UPK    : 1697226136.upk (1510.6 KB)
+      Hoạt ảnh   : HT_ZJ_BuMeiJingCha_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1697226136.upk"
+-----------------------------------------------------------------------------------------------
+[075] BuMeiMiCai (HT_ZJ_BuMeiMiCai)
+      Mã 3D Mesh : HT_ZJ_BuMeiMiCai
+      Gói UPK    : 3816103286.upk (1510.5 KB)
+      Hoạt ảnh   : HT_ZJ_BuMeiMiCai_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3816103286.upk"
+-----------------------------------------------------------------------------------------------
+[076] Đồng Phục Thủy Thủ Nữ (Sailor Outfit Female)
+      Mã 3D Mesh : HT_ZJ_BuMeiShuiShou
+      Gói UPK    : 1859620626.upk (1510.5 KB)
+      Hoạt ảnh   : HT_ZJ_BuMeiShuiShou_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1859620626.upk"
+-----------------------------------------------------------------------------------------------
+[077] BuMeiXiFu (HT_ZJ_BuMeiXiFu)
+      Mã 3D Mesh : HT_ZJ_BuMeiXiFu
+      Gói UPK    : 2244516430.upk (1510.4 KB)
+      Hoạt ảnh   : HT_ZJ_BuMeiXiFu_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2244516430.upk"
+-----------------------------------------------------------------------------------------------
+[078] BuMeiYiBu (HT_ZJ_BuMeiYiBu)
+      Mã 3D Mesh : HT_ZJ_BuMeiYiBu
+      Gói UPK    : 2047774262.upk (1509.8 KB)
+      Hoạt ảnh   : HT_ZJ_BuMeiYiBu_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2047774262.upk"
+-----------------------------------------------------------------------------------------------
+[079] BuMeiYiBu02 (HT_ZJ_BuMeiYiBu02)
+      Mã 3D Mesh : HT_ZJ_BuMeiYiBu02
+      Gói UPK    : 337644380.upk (1509.8 KB)
+      Hoạt ảnh   : HT_ZJ_BuMeiYiBu02_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\337644380.upk"
+-----------------------------------------------------------------------------------------------
+[080] Chao (HT_ZJ_Chao)
+      Mã 3D Mesh : HT_ZJ_Chao
+      Gói UPK    : 2394128605.upk (642.8 KB)
+      Hoạt ảnh   : HT_ZJ_Chao_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2394128605.upk"
+-----------------------------------------------------------------------------------------------
+[082] ChiYanSong (HT_ZJ_ChiYanSong)
+      Mã 3D Mesh : HT_ZJ_ChiYanSong
+      Gói UPK    : 3090086889.upk (765.9 KB)
+      Hoạt ảnh   : HT_ZJ_ChiYanSong_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3090086889.upk"
+-----------------------------------------------------------------------------------------------
+[086] Du (HT_ZJ_Du)
+      Mã 3D Mesh : HT_ZJ_Du
+      Gói UPK    : 3126580982.upk (970.7 KB)
+      Hoạt ảnh   : HT_ZJ_Du_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3126580982.upk"
+-----------------------------------------------------------------------------------------------
+[087] Thủ Lĩnh Song Sinh Feng (Tate & Liza (Feng))
+      Mã 3D Mesh : HT_ZJ_Feng
+      Gói UPK    : 1706316694.upk (2157.0 KB)
+      Hoạt ảnh   : HT_ZJ_BuMei_AnimSet, HT_ZJ_Feng_AnimSet, HT_ZJ_XiaoQu_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1706316694.upk"
+-----------------------------------------------------------------------------------------------
+[089] Thủ Lĩnh Đạo Quán Huyền Bí Olympia (Olympia (Gojika))
+      Mã 3D Mesh : HT_ZJ_GeJiHua
+      Gói UPK    : 78114717.upk (1515.9 KB)
+      Hoạt ảnh   : HT_ZJ_GeJiHua_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\78114717.upk"
+-----------------------------------------------------------------------------------------------
+[091] Courtney Đội Dung Nham (Team Magma Courtney Battle)
+      Mã 3D Mesh : HT_ZJ_GouHuo
+      Gói UPK    : 650384143.upk (673.5 KB)
+      Hoạt ảnh   : HT_ZJ_GouHuo_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\650384143.upk"
+-----------------------------------------------------------------------------------------------
+[092] Đặc Điệp Áo Đen Thần Bí (Agent in Black)
+      Mã 3D Mesh : HT_ZJ_HeiYiRen
+      Gói UPK    : 513487619.upk (260.1 KB)
+      Hoạt ảnh   : HT_ZJ_HeiYiRen_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\513487619.upk"
+-----------------------------------------------------------------------------------------------
+[093] HuShiQiaoYi (HT_ZJ_HuShiQiaoYi)
+      Mã 3D Mesh : HT_ZJ_HuShiQiaoYi
+      Gói UPK    : 2303320535.upk (786.6 KB)
+      Hoạt ảnh   : HT_ZJ_HuShiQiaoYi_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2303320535.upk"
+-----------------------------------------------------------------------------------------------
+[095] Anh Hùng Mặt Nạ Đấu Vật (Masked Royal / Masked Hero)
+      Mã 3D Mesh : HT_ZJ_JiaMianNan
+      Gói UPK    : 4179864231.upk (721.6 KB)
+      Hoạt ảnh   : HT_ZJ_JiaMianNan_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\4179864231.upk"
+-----------------------------------------------------------------------------------------------
+[096] JiaMianNv (HT_ZJ_JiaMianNv)
+      Mã 3D Mesh : HT_ZJ_JiaMianNv
+      Gói UPK    : 3783649740.upk (911.3 KB)
+      Hoạt ảnh   : HT_ZJ_JiaMianNv_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3783649740.upk"
+-----------------------------------------------------------------------------------------------
+[097] KaLuNai (HT_ZJ_KaLuNai)
+      Mã 3D Mesh : HT_ZJ_KaLuNai
+      Gói UPK    : 3605187224.upk (934.9 KB)
+      Hoạt ảnh   : HT_ZJ_KaLuNai_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3605187224.upk"
+-----------------------------------------------------------------------------------------------
+[098] KaQi (HT_ZJ_KaQi)
+      Mã 3D Mesh : HT_ZJ_KaQi
+      Gói UPK    : 3491473394.upk (2393.2 KB)
+      Hoạt ảnh   : HT_ZJ_AiLan_AnimSet, HT_ZJ_KaQi_AnimSet, HT_ZJ_MaRuiYin_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3491473394.upk"
+-----------------------------------------------------------------------------------------------
+[099] Tứ Đại Thiên Vương Bay Kahili Alola (Kahili)
+      Mã 3D Mesh : HT_ZJ_KaXiLi
+      Gói UPK    : 4018143098.upk (804.3 KB)
+      Hoạt ảnh   : HT_ZJ_KaXiLi_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\4018143098.upk"
+-----------------------------------------------------------------------------------------------
+[100] KeErNi (HT_ZJ_KeErNi)
+      Mã 3D Mesh : HT_ZJ_KeErNi
+      Gói UPK    : 3706522380.upk (722.2 KB)
+      Hoạt ảnh   : HT_ZJ_KeErNi_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3706522380.upk"
+-----------------------------------------------------------------------------------------------
+[101] KeNa (HT_ZJ_KeNa)
+      Mã 3D Mesh : HT_ZJ_KeNa
+      Gói UPK    : 3491394876.upk (1751.5 KB)
+      Hoạt ảnh   : HT_ZJ_DaWu_AnimSet, HT_ZJ_KeNa_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3491394876.upk"
+-----------------------------------------------------------------------------------------------
+[102] Nữ Võ Sĩ Karate Quyết Đấu (Battle Girl Karate)
+      Mã 3D Mesh : HT_ZJ_KongShouDaoShaoNv
+      Gói UPK    : 828292692.upk (752.2 KB)
+      Hoạt ảnh   : HT_ZJ_KongShouDaoShaoNv_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\828292692.upk"
+-----------------------------------------------------------------------------------------------
+[104] Tứ Đại Thiên Vương Bóng Tối Karen (Karen (Karin))
+      Mã 3D Mesh : HT_ZJ_LiHua
+      Gói UPK    : 781367742.upk (2512.6 KB)
+      Hoạt ảnh   : HT_ZJ_LiHua_AnimSet, HT_ZJ_LiJia_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\781367742.upk"
+-----------------------------------------------------------------------------------------------
+[105] Thủ Lĩnh Đạo Quán Cỏ Erika (Erika (Rika))
+      Mã 3D Mesh : HT_ZJ_LiJia
+      Gói UPK    : 781367742.upk (2512.6 KB)
+      Hoạt ảnh   : HT_ZJ_LiHua_AnimSet, HT_ZJ_LiJia_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\781367742.upk"
+-----------------------------------------------------------------------------------------------
+[108] LiZi (HT_ZJ_LiZi)
+      Mã 3D Mesh : HT_ZJ_LiZi
+      Gói UPK    : 2663749657.upk (969.4 KB)
+      Hoạt ảnh   : HT_ZJ_LiZi_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2663749657.upk"
+-----------------------------------------------------------------------------------------------
+[112] Thiếu Nữ Trượt Patin / Korrina (Roller Skater (Korrina))
+      Mã 3D Mesh : HT_ZJ_LunHuaShaoNv
+      Gói UPK    : 713968706.upk (688.4 KB)
+      Hoạt ảnh   : HT_ZJ_LunHuaShaoNv_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\713968706.upk"
+-----------------------------------------------------------------------------------------------
+[113] Chàng Trai Trượt Patin Năng Động (Roller Skater Male)
+      Mã 3D Mesh : HT_ZJ_LunHuaXiaoZi
+      Gói UPK    : 3596191215.upk (547.8 KB)
+      Hoạt ảnh   : HT_ZJ_LunHuaXiaoZi_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3596191215.upk"
+-----------------------------------------------------------------------------------------------
+[116] Thủ Lĩnh Đạo Quán Tiên Valerie (Valerie (Mache))
+      Mã 3D Mesh : HT_ZJ_MaXiu
+      Gói UPK    : 1535693103.upk (1379.9 KB)
+      Hoạt ảnh   : HT_ZJ_MaXiu_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1535693103.upk"
+-----------------------------------------------------------------------------------------------
+[118] Nữ Sinh Đồng Phục Váy Ngắn (Mini Skirt Schoolgirl)
+      Mã 3D Mesh : HT_ZJ_MiNiQun
+      Gói UPK    : 1239670378.upk (868.1 KB)
+      Hoạt ảnh   : HT_ZJ_MiNiQun_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1239670378.upk"
+-----------------------------------------------------------------------------------------------
+[119] Đội Trưởng Thử Thách Tiên Mina (Mina (Matsurika))
+      Mã 3D Mesh : HT_ZJ_MoLi
+      Gói UPK    : 72016722.upk (1599.0 KB)
+      Hoạt ảnh   : HT_ZJ_DaWu_AnimSet, HT_ZJ_MoLi_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\72016722.upk"
+-----------------------------------------------------------------------------------------------
+[123] Cậu Bé Huấn Luyện Viên Truyền Thống (Classic Boy Trainer)
+      Mã 3D Mesh : HT_ZJ_Nan
+      Gói UPK    : 821278636.upk (960.2 KB)
+      Hoạt ảnh   : HT_ZJ_Nan_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\821278636.upk"
+-----------------------------------------------------------------------------------------------
+[124] Thủ Lĩnh Đạo Quán Thường Norman (Norman (Senri))
+      Mã 3D Mesh : HT_ZJ_QianLi
+      Gói UPK    : 2131914166.upk (1469.2 KB)
+      Hoạt ảnh   : HT_ZJ_DaWu_AnimSet, HT_ZJ_QianLi_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2131914166.upk"
+-----------------------------------------------------------------------------------------------
+[126] Cán Bộ Cấp Cao Đội Thủy Tề (Team Aqua Admin (Shelly))
+      Mã 3D Mesh : HT_ZJ_ShuiJianGanBu
+      Gói UPK    : 900256017.upk (439.5 KB)
+      Hoạt ảnh   : HT_ZJ_ShuiJianGanBu_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\900256017.upk"
+-----------------------------------------------------------------------------------------------
+[131] Hậu Duệ Long Tộc Zinnia (Zinnia (Higana))
+      Mã 3D Mesh : HT_ZJ_XiJiaNa
+      Gói UPK    : 764239743.upk (1353.3 KB)
+      Hoạt ảnh   : HT_ZJ_XiJiaNa_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\764239743.upk"
+-----------------------------------------------------------------------------------------------
+[132] Thủ Lĩnh Đạo Quán Điện Clemont (Clemont (Citron))
+      Mã 3D Mesh : HT_ZJ_XiTeLong
+      Gói UPK    : 2091666811.upk (709.1 KB)
+      Hoạt ảnh   : HT_ZJ_XiTeLong_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2091666811.upk"
+-----------------------------------------------------------------------------------------------
+[134] Thủ Lĩnh Đạo Quán Sét Elesa (Elesa (Kamitsure))
+      Mã 3D Mesh : HT_ZJ_XiaoJuEr
+      Gói UPK    : 1997257980.upk (1562.0 KB)
+      Hoạt ảnh   : HT_ZJ_DaWu_AnimSet, HT_ZJ_XiaoJuEr_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1997257980.upk"
+-----------------------------------------------------------------------------------------------
+[136] Khung Hình Nhân Vật Chính (Player Base Form)
+      Mã 3D Mesh : HT_ZJ_XiaoQu
+      Gói UPK    : 2015416292.upk (1770.3 KB)
+      Hoạt ảnh   : HT_ZJ_Feng_AnimSet, HT_ZJ_XiaoQu_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2015416292.upk"
+-----------------------------------------------------------------------------------------------
+[137] Áo Sơ Mi Trắng Thanh Lịch (White Casual Shirt)
+      Mã 3D Mesh : HT_ZJ_XiaoQuBaiChenShan
+      Gói UPK    : 216414809.upk (1107.3 KB)
+      Hoạt ảnh   : HT_ZJ_XiaoQuBaiChenShan_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\216414809.upk"
+-----------------------------------------------------------------------------------------------
+[138] Thời Trang Phong Cách Leafeon Nam (Leafeon Casual Male)
+      Mã 3D Mesh : HT_ZJ_XiaoQuCaoYiBu
+      Gói UPK    : 939873505.upk (1106.6 KB)
+      Hoạt ảnh   : HT_ZJ_XiaoQuCaoYiBu_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\939873505.upk"
+-----------------------------------------------------------------------------------------------
+[139] Đồng Phục Đội Hỏa Tiễn Nam (Đen) (Team Rocket Grunt Male)
+      Mã 3D Mesh : HT_ZJ_XiaoQuHuoJianDui
+      Gói UPK    : 2792900770.upk (1055.9 KB)
+      Hoạt ảnh   : HT_ZJ_XiaoQuHuoJianDui_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2792900770.upk"
+-----------------------------------------------------------------------------------------------
+[140] Đồng Phục Đội Hỏa Tiễn Nam (Trắng) (Team Rocket Grunt Male White)
+      Mã 3D Mesh : HT_ZJ_XiaoQuHuoJianDuiBai
+      Gói UPK    : 2710878161.upk (1109.2 KB)
+      Hoạt ảnh   : HT_ZJ_XiaoQuHuoJianDuiBai_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2710878161.upk"
+-----------------------------------------------------------------------------------------------
+[141] Đồng Phục Cảnh Sát Trưởng Nam (Police Officer Male)
+      Mã 3D Mesh : HT_ZJ_XiaoQuJingCha
+      Gói UPK    : 120965342.upk (1109.3 KB)
+      Hoạt ảnh   : HT_ZJ_XiaoQuJingCha_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\120965342.upk"
+-----------------------------------------------------------------------------------------------
+[142] Quân Phục Rằn Ri Chiến Đấu (Camouflage Military)
+      Mã 3D Mesh : HT_ZJ_XiaoQuMiCai
+      Gói UPK    : 394443974.upk (1105.9 KB)
+      Hoạt ảnh   : HT_ZJ_XiaoQuMiCai_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\394443974.upk"
+-----------------------------------------------------------------------------------------------
+[143] Đồng Phục Thủy Thủ Nam (Sailor Outfit Male)
+      Mã 3D Mesh : HT_ZJ_XiaoQuShuiShou
+      Gói UPK    : 2207976291.upk (1107.4 KB)
+      Hoạt ảnh   : HT_ZJ_XiaoQuShuiShou_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2207976291.upk"
+-----------------------------------------------------------------------------------------------
+[144] Âu Phục Quý Tộc Lịch Lãm (Gentleman Tuxedo)
+      Mã 3D Mesh : HT_ZJ_XiaoQuXiFu
+      Gói UPK    : 1733638642.upk (1107.3 KB)
+      Hoạt ảnh   : HT_ZJ_XiaoQuXiFu_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1733638642.upk"
+-----------------------------------------------------------------------------------------------
+[150] Misty Thi Đấu Huấn Luyện Viên (Misty (Trainer Battle))
+      Mã 3D Mesh : HT_ZJ_XiaoXia
+      Gói UPK    : 3754687117.upk (822.3 KB)
+      Hoạt ảnh   : HT_ZJ_XiaoXia_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3754687117.upk"
+-----------------------------------------------------------------------------------------------
+[157] Thủ Lĩnh Đạo Quán Lửa Flannery (Flannery (Asumi))
+      Mã 3D Mesh : HT_ZJ_YaSha
+      Gói UPK    : 4084444237.upk (1801.8 KB)
+      Hoạt ảnh   : HT_ZJ_DaWu_AnimSet, HT_ZJ_YaSha_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\4084444237.upk"
+-----------------------------------------------------------------------------------------------
+[159] Tứ Đại Thiên Vương Nước Siebold (Siebold (Zumi))
+      Mã 3D Mesh : HT_ZJ_ZhiMi
+      Gói UPK    : 2687844150.upk (912.4 KB)
+      Hoạt ảnh   : HT_ZJ_ZhiMi_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2687844150.upk"
+-----------------------------------------------------------------------------------------------
+[160] Nhân Vật Chính Nam Khởi Đầu (Default Male Trainer)
+      Mã 3D Mesh : HT_ZJ_ZhuJueNan02
+      Gói UPK    : 2279418328.upk (257.2 KB)
+      Hoạt ảnh   : HT_ZJ_ZhuJueNan02_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2279418328.upk"
+-----------------------------------------------------------------------------------------------
+[161] Nhân Vật Chính Nữ Khởi Đầu (Default Female Trainer)
+      Mã 3D Mesh : HT_ZJ_ZhuJueNv02
+      Gói UPK    : 2820187279.upk (421.7 KB)
+      Hoạt ảnh   : HT_ZJ_ZhuJueNv02_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2820187279.upk"
+-----------------------------------------------------------------------------------------------
+[164] Thủ Lĩnh Đạo Quán Bọ Viola (Viola (Bizora))
+      Mã 3D Mesh : HT_ZJ_ZiLuoLan
+      Gói UPK    : 3466450787.upk (963.2 KB)
+      Hoạt ảnh   : HT_ZJ_ZiLuoLan_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3466450787.upk"
+-----------------------------------------------------------------------------------------------
+
+===============================================================================================
+  --- [PHÂN CẤP 4: THỜI TRANG CROSSOVER & ĐẶC BIỆT] ---
+===============================================================================================
+
+[001] Ruki Nữ Chính Digimon Tamers (Rika Nonaka (Ruki))
+      Mã 3D Mesh : DM_ZJ_DaYuanYangQiu
+      Gói UPK    : 1333884368.upk (466.4 KB)
+      Hoạt ảnh   : DM_ZJ_DaYuanYangQiu_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\1333884368.upk"
+-----------------------------------------------------------------------------------------------
+[002] Huấn Luyện Viên Đặc Biệt K (Special Digimon Tamer K)
+      Mã 3D Mesh : DM_ZJ_K
+      Gói UPK    : 3720306637.upk (541.0 KB)
+      Hoạt ảnh   : DM_ZJ_K_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3720306637.upk"
+-----------------------------------------------------------------------------------------------
+[003] Kouji Chiến Binh Ánh Sáng Digimon (Kouji Minamoto)
+      Mã 3D Mesh : DM_ZJ_KongTai
+      Gói UPK    : 2233868655.upk (418.3 KB)
+      Hoạt ảnh   : DM_ZJ_KongTai_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2233868655.upk"
+-----------------------------------------------------------------------------------------------
+[004] Ryuji Huấn Luyện Viên Rồng (Ryuji Sakamoto Tamer)
+      Mã 3D Mesh : DM_ZJ_LongSi
+      Gói UPK    : 3503924882.upk (529.1 KB)
+      Hoạt ảnh   : DM_ZJ_LongSi_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3503924882.upk"
+-----------------------------------------------------------------------------------------------
+[005] Người Điều Khiển Chiến Xa Digimon (Vehicle / Mount Tamer)
+      Mã 3D Mesh : DM_ZJ_LuChe
+      Gói UPK    : 3717387447.upk (795.3 KB)
+      Hoạt ảnh   : DM_ZJ_LuChe_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\3717387447.upk"
+-----------------------------------------------------------------------------------------------
+[006] Takuya Thủ Lĩnh Chiến Binh Digimon (Takuya Kanbara)
+      Mã 3D Mesh : DM_ZJ_TuoRen
+      Gói UPK    : 343387379.upk (512.0 KB)
+      Hoạt ảnh   : DM_ZJ_TuoRen_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\343387379.upk"
+-----------------------------------------------------------------------------------------------
+[007] Jianliang Huấn Luyện Viên Digimon (Henry Wong (Jianliang))
+      Mã 3D Mesh : DM_ZJ_XiangYu_Nan
+      Gói UPK    : 614964353.upk (401.0 KB)
+      Hoạt ảnh   : DM_ZJ_XiangYu_Nan_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\614964353.upk"
+-----------------------------------------------------------------------------------------------
+[008] Takato Nhân Vật Chính Digimon Tamers (Takato Matsuki (XiaoYe))
+      Mã 3D Mesh : DM_ZJ_XiaoYe
+      Gói UPK    : 577774686.upk (643.1 KB)
+      Hoạt ảnh   : DM_ZJ_XiaoYe_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\577774686.upk"
+-----------------------------------------------------------------------------------------------
+[009] Yu Nhân Vật Digimon Fusion (Yu Amano Digimon)
+      Mã 3D Mesh : DM_ZJ_You
+      Gói UPK    : 639864164.upk (341.5 KB)
+      Hoạt ảnh   : DM_ZJ_You_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\639864164.upk"
+-----------------------------------------------------------------------------------------------
+[015] Hatsune Miku Crossover Anime (Hatsune Miku (ChuYin))
+      Mã 3D Mesh : HT_NPC_ChuYin
+      Gói UPK    : 533843488.upk (1923.8 KB)
+      Hoạt ảnh   : HT_NPC_ChuYin_AnimSet, HT_NPC_GuanJiaShuShu_AnimSet, HT_NPC_Histoire_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\533843488.upk"
+-----------------------------------------------------------------------------------------------
+[022] Quản Gia Biệt Thự Crossover (Butler Steward)
+      Mã 3D Mesh : HT_NPC_GuanJiaShuShu
+      Gói UPK    : 533843488.upk (1923.8 KB)
+      Hoạt ảnh   : HT_NPC_ChuYin_AnimSet, HT_NPC_GuanJiaShuShu_AnimSet, HT_NPC_Histoire_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\533843488.upk"
+-----------------------------------------------------------------------------------------------
+[023] Histoire Thần Sách Neptunia (Histoire (Neptunia))
+      Mã 3D Mesh : HT_NPC_Histoire
+      Gói UPK    : 533843488.upk (1923.8 KB)
+      Hoạt ảnh   : HT_NPC_ChuYin_AnimSet, HT_NPC_GuanJiaShuShu_AnimSet, HT_NPC_Histoire_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\533843488.upk"
+-----------------------------------------------------------------------------------------------
+[030] Ram Hầu Gái Tóc Hồng Re:Zero (Ram (Re:Zero))
+      Mã 3D Mesh : HT_NPC_LaMu
+      Gói UPK    : 533843488.upk (1923.8 KB)
+      Hoạt ảnh   : HT_NPC_ChuYin_AnimSet, HT_NPC_GuanJiaShuShu_AnimSet, HT_NPC_Histoire_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\533843488.upk"
+-----------------------------------------------------------------------------------------------
+[031] Rem Ma Hầu Gái Re:Zero (Rem (Re:Zero))
+      Mã 3D Mesh : HT_NPC_LeiMu
+      Gói UPK    : 533843488.upk (1923.8 KB)
+      Hoạt ảnh   : HT_NPC_ChuYin_AnimSet, HT_NPC_GuanJiaShuShu_AnimSet, HT_NPC_Histoire_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\533843488.upk"
+-----------------------------------------------------------------------------------------------
+[033] Thiếu Nữ Lilia Huyền Ảo (Lilia Anime Special)
+      Mã 3D Mesh : HT_NPC_LiLiYa
+      Gói UPK    : 533843488.upk (1923.8 KB)
+      Hoạt ảnh   : HT_NPC_ChuYin_AnimSet, HT_NPC_GuanJiaShuShu_AnimSet, HT_NPC_Histoire_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\533843488.upk"
+-----------------------------------------------------------------------------------------------
+[034] Lạc Thiên Y Vocaloid Trung Hoa (Luo Tianyi (Vocaloid))
+      Mã 3D Mesh : HT_NPC_LuoTianYi
+      Gói UPK    : 533843488.upk (1923.8 KB)
+      Hoạt ảnh   : HT_NPC_ChuYin_AnimSet, HT_NPC_GuanJiaShuShu_AnimSet, HT_NPC_Histoire_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\533843488.upk"
+-----------------------------------------------------------------------------------------------
+[040] Chaien (PangHu) Doraemon Crossover (Gian / Takeshi Goda)
+      Mã 3D Mesh : HT_NPC_PangHu
+      Gói UPK    : 2191362558.upk (105.2 KB)
+      Hoạt ảnh   : HT_NPC_PangHu_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\2191362558.upk"
+-----------------------------------------------------------------------------------------------
+[056] Rin Phong Cách Anime Phép Thuật (Rin Tohsaka Special)
+      Mã 3D Mesh : HT_NPC_YuanBanLin
+      Gói UPK    : 533843488.upk (1923.8 KB)
+      Hoạt ảnh   : HT_NPC_ChuYin_AnimSet, HT_NPC_GuanJiaShuShu_AnimSet, HT_NPC_Histoire_AnimSet
+      Lệnh mở 3D: C:\Tools\umodel\umodel_64.exe -meshes "decrypted_effects\533843488.upk"
+-----------------------------------------------------------------------------------------------

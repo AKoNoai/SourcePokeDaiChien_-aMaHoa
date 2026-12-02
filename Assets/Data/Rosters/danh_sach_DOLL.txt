@@ -1,0 +1,90 @@
+================================================================================
+  POKEDAICHIEN - DANH SACH TOAN BO DOLL POKEMON 3D (BUP BE DI THEO / 玩偶)
+================================================================================
+
+Trong Pokedaichien, he thong Doll (WanOu / 玩偶 / Bup Be Di Theo) la cac mo hinh
+Pokemon mini thu nho di kem ben canh Huan Luyen Vien tren ban do va the gioi.
+Prefix HT_WO_ = He Thong WanOu (玩偶 = Bup Be / Follow Doll).
+
+Moi Doll deu co mo hinh 3D rieng (SkeletalMesh) va bo dong tac chuyen dong rieng
+(AnimSet) gom: dung yen (Idle), di chuyen (Run/Walk), va bieu cam de thuong (XiuXian)!
+
+================================================================================
+DANH SACH TOAN BO CAC GOI DOLL POKEMON 3D DA GIAI MA:
+================================================================================
+
+01. Lapras Doll (Thua Long Bup Be - ChengLong)
+    - File UPK: 2429411516.upk
+    - Mesh: HT_WO_ChengLong
+    - AnimSet: HT_WO_ChengLong_AnimSet
+    - Mo ta: Chu rua nuoc Lapras mini boi theo sau huan luyen vien
+
+02. Diancie Doll (De An Hi Kim Cuong - DiAnXi)
+    - File UPK: 2429130142.upk
+    - Mesh: HT_WO_DiAnXi (hoac HT_WO_DiAnXi01, HT_WO_DiAnXi_SG - Sang Choi)
+    - AnimSet: HT_WO_DiAnXi_AnimSet
+    - Mo ta: Cong chua kim cuong Diancie bay lung linh ben canh
+
+03. Ho-Oh Doll (Phuong Hoang Lua - FengWang)
+    - File UPK: 830659883.upk
+    - Mesh: HT_WO_FengWang (hoac HT_WO_ShanGuangFengWang - Sang Choi)
+    - AnimSet: HT_WO_FengWang_AnimSet
+    - Mo ta: Than chim Ho-Oh mini bay luon phat sang
+
+04. Groudon Doll (Co Lap Da - Than Dat Groudon)
+    - File UPK: 3671187281.upk
+    - Mesh: HT_WO_GuLaDuo (hoac HT_WO_GuLaDuo_SG - Sang Choi)
+    - AnimSet: HT_WO_GuLaDuo_AnimSet
+    - Mo ta: Groudon mini hinh nhat buoc di de thuong
+
+05. Golden Magikarp Doll (Ca Chep Vang Bup Be - HuangJinLiYuWang)
+    - File UPK: 3142109397.upk
+    - Mesh: HT_WO_HuangJinLiYuWang
+    - AnimSet: HT_WO_HuangJinLiYuWang_AnimSet
+    - Mo ta: Ca chep vang may man quat duoi theo sau
+
+06. Torchic Doll (Ga Lua Bup Be - HuoZhiJi)
+    - File UPK: 2218207829.upk
+    - Mesh: HT_WO_HuoZhiJi
+    - AnimSet: HT_WO_HuoZhiJi_AnimSet
+    - Mo ta: Chu ga con he lua nhay nhot tung tang
+
+07. Meowth Doll (Meo Meowth Bup Be - MiaoMiao)
+    - File UPK: 1576213524.upk
+    - Mesh: HT_WO_MiaoMiao
+    - AnimSet: HT_WO_MiaoMiao_AnimSet
+    - Mo ta: Chu meo chieu tai Meowth om dong xu vang
+
+08. Palkia Doll (Phach Lo Ky A Than Khong Gian - PaLuQiYa)
+    - File UPK: 2745930148.upk
+    - Mesh: HT_WO_PaLuQiYa (hoac HT_WO_PaLuQiYa_SG - Sang Choi)
+    - AnimSet: HT_WO_PaLuQiYa_AnimSet
+    - Mo ta: Than khong gian Palkia mini bay ho tong
+
+09. Mega Charizard X Doll (Rong Lua Den X - PenHuoLongX)
+    - File UPK: 3912423228.upk
+    - Mesh: HT_WO_PenHuoLongX (hoac HT_WO_PenHuoLongX_SG - Sang Choi)
+    - AnimSet: HT_WO_PenHuoLongX_AnimSet
+    - Mo ta: Rong lua Mega X ngau loi voi ngọn lua xanh ben mieng
+
+10. Clefairy Doll (Bi Bi Tinh - Pipi Clefairy)
+    - File UPK: 1343354218.upk (va 3173811197.upk)
+    - Mesh: HT_WO_PiPiJing
+    - AnimSet: HT_WO_PiPiJing_AnimSet
+    - Mo ta: Bup be Clefairy kinh dien nhat the gioi Pokemon
+
+11. Celebi Doll (Tuyet Lap Bi Bup Be - XueLaBi)
+    - File UPK: 4008032989.upk
+    - Effect: HT_WO_FX_XueLaBi
+    - Mo ta: Hieu ung than rung Celebi mini toa sang
+
+================================================================================
+HUONG DAN XEM ANIMATION BUP BE (DOLL):
+  1. Mo bang: view_doll.bat hoac python view_doll.py
+  2. Chon Bup be theo so (1-10) roi nhan Enter
+  3. Trong UModel:
+     - Phim [ ] ]   : Chuyen dong tac (Idle, Run, XiuXian)
+     - Phim SPACE   : Bat/Tat chuyen dong (Play/Pause)
+     - Phim X       : Chay lap lai lien tuc (Loop)
+     - Phim Ctrl+A  : Chuyen doi bo dong tac
+================================================================================

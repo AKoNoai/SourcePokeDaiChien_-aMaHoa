@@ -1,0 +1,2 @@
+Diffuse=T_FX_yanjiusuo_01
+Opacity=T_FX_yanjiusuo_01

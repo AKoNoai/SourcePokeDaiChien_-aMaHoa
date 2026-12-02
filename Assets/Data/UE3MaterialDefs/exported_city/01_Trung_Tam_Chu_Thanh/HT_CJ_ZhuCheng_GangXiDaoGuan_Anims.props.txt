@@ -1,0 +1,40 @@
+bAnimRotationOnly = false
+TrackBoneNames[24] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_gangxidaoguan_001
+    TrackBoneNames[2] = b_gangxidaoguan_002
+    TrackBoneNames[3] = b_gangxidaoguan_003
+    TrackBoneNames[4] = b_gangxidaoguan_004
+    TrackBoneNames[5] = b_gangxidaoguan_005
+    TrackBoneNames[6] = b_gangxidaoguan_006
+    TrackBoneNames[7] = b_gangxidaoguan_007
+    TrackBoneNames[8] = b_gangxidaoguan_008
+    TrackBoneNames[9] = b_gangxidaoguan_009
+    TrackBoneNames[10] = b_gangxidaoguan_010
+    TrackBoneNames[11] = b_gangxidaoguan_011
+    TrackBoneNames[12] = b_gangxidaoguan_012
+    TrackBoneNames[13] = b_gangxidaoguan_013
+    TrackBoneNames[14] = b_gangxidaoguan_014
+    TrackBoneNames[15] = b_gangxidaoguan_015
+    TrackBoneNames[16] = b_gangxidaoguan_016
+    TrackBoneNames[17] = b_gangxidaoguan_017
+    TrackBoneNames[18] = b_gangxidaoguan_018
+    TrackBoneNames[19] = b_gangxidaoguan_019
+    TrackBoneNames[20] = b_gangxidaoguan_020
+    TrackBoneNames[21] = b_gangxidaoguan_021
+    TrackBoneNames[22] = b_gangxidaoguan_022
+    TrackBoneNames[23] = b_gangxidaoguan_023
+}
+Sequences[1] =
+{
+    Sequences[0] = AnimSequence'HT_CJ_ZhuCheng.Mesh.HT_CJ_ZhuCheng_GangXiDaoGuan_Anims.AnimSequence_5'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_CJ_ZhuCheng.Mesh.HT_CJ_ZhuCheng_GangXiDaoGuan
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

@@ -1,0 +1,2 @@
+Diffuse=huoyanji_02
+Opacity=huoyanji_02

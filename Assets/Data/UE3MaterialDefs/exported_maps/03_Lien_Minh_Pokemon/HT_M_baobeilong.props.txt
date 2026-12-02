@@ -1,0 +1,112 @@
+LODInfo[1] =
+{
+    LODInfo[0] =
+    {
+        DisplayFactor = 0
+        LODHysteresis = 0.02
+        LODMaterialMap[0] = {}
+        bEnableShadowCasting[1] = { true }
+        BonesToRemove[0] = {}
+        BonesToPrioritize[0] = {}
+        SourceImportFilename = ""
+    }
+}
+Sockets[11] =
+{
+    Sockets[0] =
+    {
+        SocketName = foot
+        BoneName = b_Root
+        RelativeLocation = { X=0, Y=0, Z=0 }
+        RelativeRotation = { Yaw=16384, Pitch=0, Roll=0 }
+        RelativeScale = { X=1, Y=1, Z=1 }
+    }
+    Sockets[1] =
+    {
+        SocketName = HP
+        BoneName = b_Root
+        RelativeLocation = { X=-2.36514e-06, Y=27.0541, Z=272 }
+        RelativeRotation = { Yaw=16384, Pitch=0, Roll=0 }
+        RelativeScale = { X=1, Y=1, Z=1 }
+    }
+    Sockets[2] =
+    {
+        SocketName = Zhongxin
+        BoneName = b_Spine
+        RelativeLocation = { X=0, Y=0, Z=0 }
+        RelativeRotation = { Yaw=-16384, Pitch=0, Roll=16384 }
+        RelativeScale = { X=1, Y=1, Z=1 }
+    }
+    Sockets[3] =
+    {
+        SocketName = A_01
+        BoneName = b_Root
+        RelativeLocation = { X=0, Y=200.58, Z=184.25 }
+        RelativeRotation = { Yaw=0, Pitch=0, Roll=0 }
+        RelativeScale = { X=1, Y=1, Z=1 }
+    }
+    Sockets[4] =
+    {
+        SocketName = 000
+        BoneName = b_Root
+        RelativeLocation = { X=0, Y=1000, Z=96.75 }
+        RelativeRotation = { Yaw=0, Pitch=0, Roll=0 }
+        RelativeScale = { X=1, Y=1, Z=1 }
+    }
+    Sockets[5] =
+    {
+        SocketName = C_01
+        BoneName = b_Root
+        RelativeLocation = { X=-1.9521e-07, Y=208.603, Z=92.75 }
+        RelativeRotation = { Yaw=16384, Pitch=0, Roll=0 }
+        RelativeScale = { X=1, Y=1, Z=1 }
+    }
+    Sockets[6] =
+    {
+        SocketName = D_01
+        BoneName = b_Root
+        RelativeLocation = { X=-6.05226e-05, Y=692.298, Z=115.25 }
+        RelativeRotation = { Yaw=16384, Pitch=0, Roll=0 }
+        RelativeScale = { X=1, Y=1, Z=1 }
+    }
+    Sockets[7] =
+    {
+        SocketName = D_03
+        BoneName = b_Root
+        RelativeLocation = { X=0, Y=0, Z=0 }
+        RelativeRotation = { Yaw=0, Pitch=0, Roll=0 }
+        RelativeScale = { X=1, Y=1, Z=1 }
+    }
+    Sockets[8] =
+    {
+        SocketName = B_01
+        BoneName = b_Root
+        RelativeLocation = { X=0, Y=178.166, Z=62.5 }
+        RelativeRotation = { Yaw=0, Pitch=0, Roll=0 }
+        RelativeScale = { X=1, Y=1, Z=1 }
+    }
+    Sockets[9] =
+    {
+        SocketName = 0
+        BoneName = b_Root
+        RelativeLocation = { X=-7.94647e-06, Y=535.189, Z=93.5 }
+        RelativeRotation = { Yaw=16384, Pitch=0, Roll=0 }
+        RelativeScale = { X=1, Y=1, Z=1 }
+    }
+    Sockets[10] =
+    {
+        SocketName = BulletStart
+        BoneName = b_Root
+        RelativeLocation = { X=-1.72845e-05, Y=197.711, Z=177.5 }
+        RelativeRotation = { Yaw=16384, Pitch=0, Roll=0 }
+        RelativeScale = { X=1, Y=1, Z=1 }
+    }
+}
+bHasVertexColors = false
+EnableTwistBoneFixers = true
+EnableClavicleFixer = true
+Skeleton = None
+Materials[1] =
+{
+    Materials[0] = MaterialInstanceConstant'HT_M_BaoBeiLong_Mat.Textures.T_HT_M_BaoBeiLong_Mat'
+}

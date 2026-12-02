@@ -1,0 +1,2 @@
+Diffuse=glow010
+Opacity=glow010

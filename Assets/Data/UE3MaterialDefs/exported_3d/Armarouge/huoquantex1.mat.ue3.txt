@@ -1,0 +1,2 @@
+Diffuse=Ef_halo024_N
+Opacity=Ef_halo024_N

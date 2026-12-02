@@ -1,0 +1,73 @@
+LODInfo[1] =
+{
+    LODInfo[0] =
+    {
+        DisplayFactor = 0
+        LODHysteresis = 0.02
+        LODMaterialMap[0] = {}
+        bEnableShadowCasting[2] = { true, true }
+        BonesToRemove[0] = {}
+        BonesToPrioritize[0] = {}
+        SourceImportFilename = ""
+    }
+}
+Sockets[6] =
+{
+    Sockets[0] =
+    {
+        SocketName = HP
+        BoneName = b_Root
+        RelativeLocation = { X=0, Y=0, Z=197.5 }
+        RelativeRotation = { Yaw=16384, Pitch=0, Roll=0 }
+        RelativeScale = { X=1, Y=1, Z=1 }
+    }
+    Sockets[1] =
+    {
+        SocketName = foot
+        BoneName = b_Root
+        RelativeLocation = { X=0, Y=0, Z=0 }
+        RelativeRotation = { Yaw=16384, Pitch=0, Roll=0 }
+        RelativeScale = { X=1, Y=1, Z=1 }
+    }
+    Sockets[2] =
+    {
+        SocketName = Zhongxin
+        BoneName = b_Spine_02
+        RelativeLocation = { X=0, Y=0, Z=0 }
+        RelativeRotation = { Yaw=0, Pitch=0, Roll=16384 }
+        RelativeScale = { X=1, Y=1, Z=1 }
+    }
+    Sockets[3] =
+    {
+        SocketName = skillA01
+        BoneName = b_Root
+        RelativeLocation = { X=0, Y=77, Z=50 }
+        RelativeRotation = { Yaw=0, Pitch=0, Roll=-910 }
+        RelativeScale = { X=1, Y=1, Z=1 }
+    }
+    Sockets[4] =
+    {
+        SocketName = skillB01
+        BoneName = b_Root
+        RelativeLocation = { X=0, Y=1050, Z=0 }
+        RelativeRotation = { Yaw=0, Pitch=0, Roll=0 }
+        RelativeScale = { X=1, Y=1, Z=1 }
+    }
+    Sockets[5] =
+    {
+        SocketName = skillC01
+        BoneName = b_Root
+        RelativeLocation = { X=0, Y=0, Z=150 }
+        RelativeRotation = { Yaw=0, Pitch=0, Roll=0 }
+        RelativeScale = { X=1, Y=1, Z=1 }
+    }
+}
+bHasVertexColors = false
+EnableTwistBoneFixers = true
+EnableClavicleFixer = true
+Skeleton = None
+Materials[2] =
+{
+    Materials[0] = MaterialInstanceConstant'HT_M_LianYeTongZi_Mat.Textures.T_HT_M_LianYeTongZi_Mat'
+    Materials[1] = MaterialInstanceConstant'HT_M_LianYeTongZi_Mat.Textures.T_HT_M_LianYeTongZi_Mat'
+}

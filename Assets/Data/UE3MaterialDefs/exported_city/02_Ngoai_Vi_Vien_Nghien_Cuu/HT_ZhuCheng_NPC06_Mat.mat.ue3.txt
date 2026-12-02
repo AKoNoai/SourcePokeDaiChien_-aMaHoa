@@ -1,0 +1,2 @@
+Diffuse=TE_ZhuCheng_NPC06
+Opacity=HT_ZhuCheng_YuanZheng_Alpha

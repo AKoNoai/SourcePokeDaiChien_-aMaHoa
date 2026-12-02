@@ -1,0 +1,1 @@
+{"id": "0067_HT_ZJ_BoNi", "category": "Fashion", "textures": [], "meshes": {"qiu": "Assets/Effects/VFX_Meshes/qiu.glb"}, "anims": {"Xiuxian_A": [{"t": 0.418, "ps": "HT_FX_BoNi_01", "sock": "JingLingQiu_01", "bone": "b_Hand_L", "loc": [8.36, -6.37, 0.0], "emitters": [{"type": "mesh", "sm": "qiu", "tex": -1, "c": [1.0, 1.0, 1.0]}]}]}}

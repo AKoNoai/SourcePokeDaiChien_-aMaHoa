@@ -1,0 +1,2 @@
+Diffuse=fire013
+Opacity=fire013

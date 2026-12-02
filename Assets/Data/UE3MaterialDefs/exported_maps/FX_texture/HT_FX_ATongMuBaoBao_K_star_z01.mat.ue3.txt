@@ -1,0 +1,2 @@
+Diffuse=atongmubaby_star_z01
+Opacity=atongmubaby_star_z01

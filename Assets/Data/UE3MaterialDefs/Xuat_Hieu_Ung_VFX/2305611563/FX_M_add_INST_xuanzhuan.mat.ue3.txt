@@ -1,0 +1,2 @@
+Diffuse=jpg_twist
+Opacity=jpg_twist

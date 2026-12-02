@@ -1,0 +1,2 @@
+Diffuse=lizi_00016
+Opacity=lizi_00016

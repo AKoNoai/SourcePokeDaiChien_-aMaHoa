@@ -1,0 +1,2 @@
+Diffuse=lichisha_ring_z02
+Opacity=lichisha_ring_z02

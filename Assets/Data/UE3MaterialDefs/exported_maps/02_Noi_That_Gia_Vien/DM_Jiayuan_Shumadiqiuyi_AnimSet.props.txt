@@ -1,0 +1,21 @@
+bAnimRotationOnly = false
+TrackBoneNames[5] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_WuJian_01
+    TrackBoneNames[2] = b_WuJian_02
+    TrackBoneNames[3] = b_WuJian_03
+    TrackBoneNames[4] = b_WuJian_04
+}
+Sequences[1] =
+{
+    Sequences[0] = AnimSequence'DM_DaoYu.AnimSet.DM_Jiayuan_Shumadiqiuyi_AnimSet.AnimSequence_3'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = DM_DaoYu.Mesh.DM_Jiayuan_Shumadiqiuyi
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

@@ -1,0 +1,2 @@
+Diffuse=T_HT_M_AnHeiChaoMengX_Flash
+Opacity=T_HT_M_AnHeiChaoMengX_Alpha

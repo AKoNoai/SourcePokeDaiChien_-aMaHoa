@@ -1,0 +1,2 @@
+Diffuse=zhuangshi_01
+Opacity=zhuangshi_02

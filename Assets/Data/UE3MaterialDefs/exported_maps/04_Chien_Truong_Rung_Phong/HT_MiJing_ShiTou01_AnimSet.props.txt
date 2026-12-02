@@ -1,0 +1,14 @@
+bAnimRotationOnly = false
+TrackBoneNames[4] = { b_Root, b_PiaoFu_01, b_PiaoFu_02, b_PiaoFu_03 }
+Sequences[1] =
+{
+    Sequences[0] = AnimSequence'HT_MiJing.AnimSet.HT_MiJing_ShiTou01_AnimSet.AnimSequence_3'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_MiJing.Mesh.HT_MiJing_ShiTou01
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

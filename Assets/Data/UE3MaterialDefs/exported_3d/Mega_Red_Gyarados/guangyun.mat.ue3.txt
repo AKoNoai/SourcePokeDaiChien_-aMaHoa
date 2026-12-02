@@ -1,0 +1,2 @@
+Diffuse=hao_yan_6_6
+Opacity=hao_yan_6_6

@@ -1,0 +1,44 @@
+bAnimRotationOnly = false
+TrackBoneNames[28] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_Yugang
+    TrackBoneNames[2] = b_Yu1
+    TrackBoneNames[3] = b_Yu2
+    TrackBoneNames[4] = b_Haizao01
+    TrackBoneNames[5] = b_Haizao02
+    TrackBoneNames[6] = b_Haizao03
+    TrackBoneNames[7] = b_Haizao04
+    TrackBoneNames[8] = b_Haizao05
+    TrackBoneNames[9] = b_Haizao06
+    TrackBoneNames[10] = b_Haizao07
+    TrackBoneNames[11] = b_Haizao08
+    TrackBoneNames[12] = b_Haizao09
+    TrackBoneNames[13] = b_Haizao010
+    TrackBoneNames[14] = b_Haizao011
+    TrackBoneNames[15] = b_Haizao012
+    TrackBoneNames[16] = b_Haizao013
+    TrackBoneNames[17] = b_Haizao014
+    TrackBoneNames[18] = b_Haizao015
+    TrackBoneNames[19] = b_Haizao016
+    TrackBoneNames[20] = b_Haizao017
+    TrackBoneNames[21] = b_Haizao018
+    TrackBoneNames[22] = b_Haizao019
+    TrackBoneNames[23] = b_Haizao020
+    TrackBoneNames[24] = b_Haizao021
+    TrackBoneNames[25] = b_Haizao022
+    TrackBoneNames[26] = b_Haizao023
+    TrackBoneNames[27] = b_Haizao024
+}
+Sequences[1] =
+{
+    Sequences[0] = AnimSequence'DM_DaoYu.AnimSet.DM_JiaYuan_shuizuzhantai_AnimSet.AnimSequence_3'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = DM_DaoYu.Mesh.DM_JiaYuan_shuizuzhantai
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

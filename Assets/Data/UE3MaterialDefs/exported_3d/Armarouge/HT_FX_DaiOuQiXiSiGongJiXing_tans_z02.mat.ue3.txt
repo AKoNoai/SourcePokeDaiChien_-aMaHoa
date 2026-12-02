@@ -1,0 +1,2 @@
+Diffuse=daiouqixisi_smoke01
+Opacity=daiouqixisi_smoke01

@@ -1,0 +1,2 @@
+Diffuse=zuotianshi_tex_guangyun_01
+Opacity=zuotianshi_tex_guangyun_01

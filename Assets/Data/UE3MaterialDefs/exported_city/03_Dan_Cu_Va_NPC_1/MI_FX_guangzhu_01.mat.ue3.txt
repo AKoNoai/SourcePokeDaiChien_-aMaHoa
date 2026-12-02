@@ -1,0 +1,2 @@
+Diffuse=T_FX_guangzhu1
+Opacity=T_FX_guangzhu1

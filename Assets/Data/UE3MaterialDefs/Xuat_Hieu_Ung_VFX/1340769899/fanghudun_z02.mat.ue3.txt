@@ -1,0 +1,2 @@
+Diffuse=fanghudun_z01
+Opacity=fanghudun_z02

@@ -1,0 +1,2 @@
+Diffuse=A_Hit_new_ring_emis001
+Opacity=A_Hit_new_ring_emis001

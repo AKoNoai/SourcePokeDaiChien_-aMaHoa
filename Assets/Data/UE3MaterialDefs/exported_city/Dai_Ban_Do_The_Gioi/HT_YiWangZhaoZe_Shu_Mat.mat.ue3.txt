@@ -1,0 +1,2 @@
+Diffuse=TE_YiWangZhaoZe_Shu
+Opacity=TE_YiWangZhaoZe_Shu_Alpha

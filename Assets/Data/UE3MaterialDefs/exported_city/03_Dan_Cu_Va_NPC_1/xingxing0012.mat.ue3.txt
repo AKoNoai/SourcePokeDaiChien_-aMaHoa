@@ -1,0 +1,2 @@
+Diffuse=shici_ganggui_tex
+Opacity=shici_ganggui_tex

@@ -1,0 +1,2 @@
+Diffuse=changjing_ring03
+Opacity=changjing_ring03

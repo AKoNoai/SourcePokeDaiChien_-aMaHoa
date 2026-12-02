@@ -1,0 +1,2 @@
+Diffuse=ramp_12
+Opacity=T_FX_zhuangjiadabai_fly

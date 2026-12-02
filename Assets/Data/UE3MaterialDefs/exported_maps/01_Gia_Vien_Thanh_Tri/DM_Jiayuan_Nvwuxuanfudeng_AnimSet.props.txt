@@ -1,0 +1,29 @@
+bAnimRotationOnly = false
+TrackBoneNames[13] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_MaoZi
+    TrackBoneNames[2] = b_LaZhu01
+    TrackBoneNames[3] = b_MaoYan_R
+    TrackBoneNames[4] = b_LaZhu02
+    TrackBoneNames[5] = b_LaZhu03
+    TrackBoneNames[6] = b_MaoYan_L
+    TrackBoneNames[7] = b_MaoYan_F
+    TrackBoneNames[8] = b_MaoYan_B
+    TrackBoneNames[9] = b_MaoZi01
+    TrackBoneNames[10] = b_MaoZi02
+    TrackBoneNames[11] = b_MaoZi03
+    TrackBoneNames[12] = b_YingZi
+}
+Sequences[1] =
+{
+    Sequences[0] = AnimSequence'DM_DaoYu.AnimSet.DM_Jiayuan_Nvwuxuanfudeng_AnimSet.AnimSequence_1'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = DM_DaoYu.Mesh.DM_Jiayuan_Nvwuxuanfudeng
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

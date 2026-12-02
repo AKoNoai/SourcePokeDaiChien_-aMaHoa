@@ -1,0 +1,329 @@
+================================================================================
+POKEDAICHIEN - DANH SÁCH STICKER BÁ CHỦ & MẢNH THƯỜNG POKÉMON ĐÃ GIẢI MÃ
+Thuật toán tên file: UE3 appStrCrc(stem.lower() + '+90f11c74-16bc-4529-b2f0-f60fbb1d335d')
+Sticker Bá Chủ: 90 | Mảnh Thường: 160 | Cộng Hưởng: 34 | Cự Đại Hóa: 32
+================================================================================
+
+--- 1. STICKER BÁ CHỦ (OVERLORD STICKERS - KHUNG LỤC GIÁC VÀNG) (90 mục) ---
+  [3001] Overlord Deoxys Sticker                  | Synergy | UI_touxiang.touxiang/HT_CW_DaiOuQiXiSi.jpg -> 2132584241.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3001_Overlord_Deoxys_Sticker.png
+  [3002] Overlord Rayquaza Sticker                | Synergy | UI_touxiang.touxiang/HT_CW_MegaLieKongZuo.jpg -> 299561870.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3002_Overlord_Rayquaza_Sticker.png
+  [3003] Overlord Black Kyurem Sticker            | Synergy | UI_touxiang.touxiang/HT_CW_AnHeiQiuLeiMu.jpg -> 2893817806.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3003_Overlord_Black_Kyurem_Sticker.png
+  [3004] Overlord White Kyurem Sticker            | Synergy | UI_touxiang.touxiang/HT_CW_YanBaiQiuLeiMu.jpg -> 1631798907.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3004_Overlord_White_Kyurem_Sticker.png
+  [3005] Overlord Zygarde Sticker                 | Synergy | UI_touxiang.touxiang/HT_CW_Jigeerdewanquanti.jpg -> 3996147840.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3005_Overlord_Zygarde_Sticker.png
+  [3006] Overlord Heatran Sticker                 | Synergy | UI_touxiang.touxiang/HT_CW_XiDuoLanEn.jpg -> 1761842060.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3006_Overlord_Heatran_Sticker.png
+  [3007] Overlord Marshadow Sticker               | SS | UI_touxiang.touxiang/HT_CW_MaXiaDuo.jpg -> 137771106.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3007_Overlord_Marshadow_Sticker.png
+  [3008] Overlord Thundurus Sticker               | SS | UI_touxiang.touxiang/HT_CW_leidianyunlingshou.jpg -> 1326704505.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3008_Overlord_Thundurus_Sticker.png
+  [3009] Overlord Cresselia Sticker               | SS | UI_touxiang.touxiang/HT_CW_KeLeiSeLiYa.jpg -> 151392572.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3009_Overlord_Cresselia_Sticker.png
+  [3010] Overlord Diancie Sticker                 | Mega | UI_touxiang.touxiang/HT_CW_MegaDiAnXi.jpg -> 3986284829.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3010_Overlord_Diancie_Sticker.png
+  [3011] Overlord Buzzwole Sticker                | SS | UI_touxiang.touxiang/HT_CW_BaoJiWen.jpg -> 1070204365.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3011_Overlord_Buzzwole_Sticker.png
+  [3012] Overlord Guzzlord Sticker                | SS | UI_touxiang.touxiang/HT_CW_EShiDaWang.jpg -> 66673015.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3012_Overlord_Guzzlord_Sticker.png
+  [3013] Overlord Solgaleo Sticker                | SS | UI_touxiang.touxiang/HT_CW_Suoerjialeiou.jpg -> 856301553.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3013_Overlord_Solgaleo_Sticker.png
+  [3014] Overlord Lunala Sticker                  | SS | UI_touxiang.touxiang/HT_CW_Lunaiyala.jpg -> 2117070352.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3014_Overlord_Lunala_Sticker.png
+  [3015] Overlord Dialga Sticker                  | Synergy | UI_touxiang.touxiang/HT_CW_DiYaLuKa.jpg -> 2594533019.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3015_Overlord_Dialga_Sticker.png
+  [3016] Overlord Palkia Sticker                  | Synergy | UI_touxiang.touxiang/HT_CW_PaLuQiYa.jpg -> 2362849519.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3016_Overlord_Palkia_Sticker.png
+  [3017] Overlord Magearna Sticker                | SS | UI_touxiang.touxiang/HT_CW_majiyana.jpg -> 2915481519.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3017_Overlord_Magearna_Sticker.png
+  [3018] Overlord Dusk Mane Necrozma Sticker      | SS | UI_touxiang.touxiang/HT_CW_NaiKeLuoZiMa_RiShi.jpg -> 3885493256.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3018_Overlord_Dusk_Mane_Necrozma_Sticker.png
+  [3019] Overlord Dawn Wings Necrozma Sticker     | SS | UI_touxiang.touxiang/HT_CW_NaiKeLuoZiMa_YueShi.jpg -> 1689432739.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3019_Overlord_Dawn_Wings_Necrozma_Sticker.png
+  [3020] Overlord Xerneas Sticker                 | SS | UI_touxiang.touxiang/HT_CW_ZheErNiYaSi.jpg -> 3054718148.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3020_Overlord_Xerneas_Sticker.png
+  [3021] Overlord Yveltal Sticker                 | Synergy | UI_touxiang.touxiang/HT_CW_YiPeiErTaEr.jpg -> 2124721545.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3021_Overlord_Yveltal_Sticker.png
+  [3022] Overlord Keldeo Sticker                  | SS | UI_touxiang.touxiang/HT_CW_kailudioujuewu.jpg -> 521048356.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3022_Overlord_Keldeo_Sticker.png
+  [3023] Overlord Zekrom Sticker                  | SS | UI_touxiang.touxiang/HT_CW_JieKeLuoMu.jpg -> 3066609517.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3023_Overlord_Zekrom_Sticker.png
+  [3024] Overlord Reshiram Sticker                | SS | UI_touxiang.touxiang/HT_CW_LeiXiLaMu.jpg -> 3435442598.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3024_Overlord_Reshiram_Sticker.png
+  [3025] Overlord Zeraora Sticker                 | Synergy | UI_touxiang.touxiang/HT_CW_jielaaola.jpg -> 1023783339.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3025_Overlord_Zeraora_Sticker.png
+  [3026] Overlord Mega Mewtwo X Sticker           | Synergy | UI_touxiang.touxiang/HT_CW_MegaChaoMengX.jpg -> 2933222120.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3026_Overlord_Mega_Mewtwo_X_Sticker.png
+  [3027] Overlord Kartana Sticker                 | SS | UI_touxiang.touxiang/HT_CW_ZhiYuJian.jpg -> 3450375262.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3027_Overlord_Kartana_Sticker.png
+  [3028] Overlord Ho-Oh Sticker                   | Synergy | UI_touxiang.touxiang/HT_CW_FengWang.jpg -> 3985919490.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3028_Overlord_Ho-Oh_Sticker.png
+  [3029] Overlord Celebi Sticker                  | SS | UI_touxiang.touxiang/HT_CW_XueLaBi.jpg -> 3194051759.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3029_Overlord_Celebi_Sticker.png
+  [3030] Overlord Raikou Sticker                  | Synergy | UI_touxiang.touxiang/HT_CW_LeiGong.jpg -> 630618182.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3030_Overlord_Raikou_Sticker.png
+  [3031] Overlord Lugia Sticker                   | Synergy | UI_touxiang.touxiang/HT_CW_LuoQiYa.jpg -> 3539777733.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3031_Overlord_Lugia_Sticker.png
+  [3032] Overlord Victini Sticker                 | SS | UI_touxiang.touxiang/HT_CW_BiKeTiNi.jpg -> 3205443261.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3032_Overlord_Victini_Sticker.png
+  [3033] Overlord Pheromosa Sticker               | SS | UI_touxiang.touxiang/HT_CW_FeiLuoMeiLang.jpg -> 1664272990.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3033_Overlord_Pheromosa_Sticker.png
+  [3034] Overlord Darkrai Sticker                 | Synergy | UI_touxiang.touxiang/HT_CW_DaKeLaiYi.jpg -> 1712153382.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3034_Overlord_Darkrai_Sticker.png
+  [3035] Overlord Jirachi Sticker                 | SS | UI_touxiang.touxiang/HT_CW_JiLaQi.jpg -> 1810491051.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3035_Overlord_Jirachi_Sticker.png
+  [3036] Overlord Volcanion Sticker               | SS | UI_touxiang.touxiang/HT_CW_BoErKaiNiEn.jpg -> 1887168149.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3036_Overlord_Volcanion_Sticker.png
+  [3037] Overlord Giratina Sticker                | Synergy | UI_touxiang.touxiang/HT_CW_QiYuanQiLaDiNa.jpg -> 1775973285.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3037_Overlord_Giratina_Sticker.png
+  [3038] Overlord Mega Charizard X Sticker        | Mega | UI_touxiang.touxiang/HT_CW_MegaPenHuoLongX.jpg -> 2092307938.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3038_Overlord_Mega_Charizard_X_Sticker.png
+  [3039] Overlord Blacephalon Sticker             | SS | UI_touxiang.touxiang/HT_CW_pengtouxiaochou.jpg -> 3176668214.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3039_Overlord_Blacephalon_Sticker.png
+  [3040] Overlord Shadow Mega Mewtwo X Sticker    | Synergy | UI_touxiang.touxiang/HT_CW_HeiAnChaoMengX.jpg -> 3181322569.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3040_Overlord_Shadow_Mega_Mewtwo_X_Sticker.png
+  [3041] Overlord Xurkitree Sticker               | SS | UI_touxiang.touxiang/HT_CW_DianShuMu.jpg -> 3064522336.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3041_Overlord_Xurkitree_Sticker.png
+  [3042] Overlord Greninja Sticker                | Mega | UI_touxiang.touxiang/HT_CW_XiaoZhiDeJiaHeRenWa.jpg -> 711618879.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3042_Overlord_Greninja_Sticker.png
+  [3043] Overlord Shadow Lugia Sticker            | SS | UI_touxiang.touxiang/HT_CW_HeiAnLuoQiYa.jpg -> 1832171352.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3043_Overlord_Shadow_Lugia_Sticker.png
+  [3044] Overlord Hoopa Sticker                   | SS | UI_touxiang.touxiang/HT_CW_JieFangHuPa.jpg -> 2218103772.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3044_Overlord_Hoopa_Sticker.png
+  [3045] Overlord Tapu Koko Sticker               | Synergy | UI_touxiang.touxiang/HT_CW_KaPuMingMing.jpg -> 418794071.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3045_Overlord_Tapu_Koko_Sticker.png
+  [3046] Overlord Regigigas Sticker               | SS | UI_touxiang.touxiang/HT_CW_LeiJiQiKaSi.jpg -> 2335987311.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3046_Overlord_Regigigas_Sticker.png
+  [3047] Overlord Mega Mewtwo Y Sticker           | Synergy | UI_touxiang.touxiang/HT_CW_MegaChaoMengY.jpg -> 3654452001.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3047_Overlord_Mega_Mewtwo_Y_Sticker.png
+  [3048] Overlord Soul Heart Sticker              | SS | UI_touxiang.touxiang/HT_CW_HunXin.jpg -> 4098573947.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3048_Overlord_Soul_Heart_Sticker.png
+  [3049] Overlord Armored Mewtwo Sticker          | SS | UI_touxiang.touxiang/HT_CW_GangTieChaoMeng.jpg -> 3960495596.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3049_Overlord_Armored_Mewtwo_Sticker.png
+  [3050] Overlord Latias Sticker                  | Mega | UI_touxiang.touxiang/HT_CW_MegaLaDiYaSi.jpg -> 3481097421.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3050_Overlord_Latias_Sticker.png
+  [3051] Overlord Latios Sticker                  | Mega | UI_touxiang.touxiang/HT_CW_MegaLaDiOuSi.jpg -> 1920058810.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3051_Overlord_Latios_Sticker.png
+  [3052] Overlord Tapu Fini Sticker               | SS | UI_touxiang.touxiang/HT_CW_KaPuQiQi.jpg -> 2694496796.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3052_Overlord_Tapu_Fini_Sticker.png
+  [3053] Overlord Ground Beast Sticker            | SS | UI_touxiang.touxiang/HT_CW_DiZhiMoWu.jpg -> 930714839.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3053_Overlord_Ground_Beast_Sticker.png
+  [3054] Overlord Sea Beast Sticker               | SS | UI_touxiang.touxiang/HT_CW_HaiZhiMoWu.jpg -> 3454268550.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3054_Overlord_Sea_Beast_Sticker.png
+  [3055] Overlord Phantom Champion Sticker        | SS | UI_touxiang.touxiang/HT_CW_HuanYingBaZhe.jpg -> 1983024344.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3055_Overlord_Phantom_Champion_Sticker.png
+  [3056] Overlord Crystal Tower King Sticker      | Synergy | UI_touxiang.touxiang/HT_CW_JieJingTaDiWang.jpg -> 3434672718.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3056_Overlord_Crystal_Tower_King_Sticker.png
+  [3057] Overlord Genesect Sticker                | SS | UI_touxiang.touxiang/HT_CW_GaiNuoSaiKeTe.jpg -> 2505539695.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3057_Overlord_Genesect_Sticker.png
+  [3058] Overlord Shadow Dialga Sticker           | SS | UI_touxiang.touxiang/HT_CW_HeiAnDiYaluka.jpg -> 3779287871.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3058_Overlord_Shadow_Dialga_Sticker.png
+  [3059] Overlord Fossil Dragon Sticker           | SS | UI_touxiang.touxiang/HT_CW_HuaShiGuLong.jpg -> 3106861808.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3059_Overlord_Fossil_Dragon_Sticker.png
+  [3060] Overlord Pikachu Sticker                 | A | UI_touxiang.touxiang/HT_CW_PiKaQiu_XiaoZhi.jpg -> 2022476564.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3060_Overlord_Pikachu_Sticker.png
+  [3061] Overlord Shadow Ho-Oh Sticker            | SS | UI_touxiang.touxiang/HT_CW_HeiAnFengWang.jpg -> 2524085158.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3061_Overlord_Shadow_Ho-Oh_Sticker.png
+  [3062] Overlord Crystal Onix Sticker            | SS | UI_touxiang.touxiang/HT_CW_ShuiJingDaYanShe.jpg -> 2654568343.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3062_Overlord_Crystal_Onix_Sticker.png
+  [3063] Overlord Stakataka Sticker               | SS | UI_touxiang.touxiang/HT_CW_LeiLeiShi.jpg -> 457510857.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3063_Overlord_Stakataka_Sticker.png
+  [3064] Overlord Zacian Sticker                  | SS | UI_touxiang.touxiang/HT_CW_CangXiang.jpg -> 2197286676.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3064_Overlord_Zacian_Sticker.png
+  [3065] Overlord Zamazenta Sticker               | SS | UI_touxiang.touxiang/HT_CW_ZangMaRanTe.jpg -> 1687697379.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3065_Overlord_Zamazenta_Sticker.png
+  [3066] Overlord Blazing Zygarde Sticker         | SS | UI_touxiang.touxiang/HT_CW_ShanYanJiGeErDe.jpg -> 3509330142.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3066_Overlord_Blazing_Zygarde_Sticker.png
+  [3067] Overlord Kyurem Sticker                  | SS | UI_touxiang.touxiang/HT_CW_HeZhongQiuLeiMu.jpg -> 1151564457.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3067_Overlord_Kyurem_Sticker.png
+  [3068] Overlord Tornadus Sticker                | SS | UI_touxiang.touxiang/HT_CW_lingshoulongjuanyun.jpg -> 3206067084.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3068_Overlord_Tornadus_Sticker.png
+  [3069] Overlord Zoroark Sticker                 | SS | UI_touxiang.touxiang/HT_CW_suoluoyake.jpg -> 174438753.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3069_Overlord_Zoroark_Sticker.png
+  [3070] Overlord Creator Arceus Sticker          | Synergy | UI_touxiang.touxiang/HT_CW_CSAErZhouSi.jpg -> 1720604045.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3070_Overlord_Creator_Arceus_Sticker.png
+  [3071] Overlord Nihilego Sticker                | SS | UI_touxiang.touxiang/HT_CW_XuWuMiNai.jpg -> 1357730025.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3071_Overlord_Nihilego_Sticker.png
+  [3072] Overlord Groudon Sticker                 | SS | UI_touxiang.touxiang/HT_CW_GuLaDuo.jpg -> 1689293687.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3072_Overlord_Groudon_Sticker.png
+  [3073] Overlord Melmetal Sticker                | SS | UI_touxiang.touxiang/HT_CW_MeiLuMeiTa.jpg -> 2600474704.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3073_Overlord_Melmetal_Sticker.png
+  [3074] Overlord Kyogre Sticker                  | Mega | UI_touxiang.touxiang/HT_CW_MegaGaiOuKa.jpg -> 3695133617.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3074_Overlord_Kyogre_Sticker.png
+  [3075] Overlord Tapu Lele Sticker               | SS | UI_touxiang.touxiang/HT_CW_Kapudiedie.jpg -> 3485252742.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3075_Overlord_Tapu_Lele_Sticker.png
+  [3076] Overlord Urshifu (Rapid Strike Style) Sticker | SS | UI_touxiang.touxiang/HT_CW_WuDaoXiongShiLianJiLiu.jpg -> 3192123305.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3076_Overlord_Urshifu_Rapid_Strike_Style_Sticker.png
+  [3077] Overlord Urshifu (Single Strike Style) Sticker | SS | UI_touxiang.touxiang/HT_CW_WuDaoXiongShiYiJiLiu.jpg -> 1628607797.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3077_Overlord_Urshifu_Single_Strike_Style_Sticker.png
+  [3078] Overlord Corviknight Sticker             | SS | UI_touxiang.touxiang/HT_CW_GangKaiYa.jpg -> 3578995839.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3078_Overlord_Corviknight_Sticker.png
+  [3079] Overlord Eternatus Sticker               | SS | UI_touxiang.touxiang/HT_CW_WuJiTaiNa.jpg -> 3463266153.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3079_Overlord_Eternatus_Sticker.png
+  [3080] Overlord Armarouge Sticker               | Synergy | UI_touxiang.touxiang/HT_CW_HongLianKaiQi.jpg -> 401117791.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3080_Overlord_Armarouge_Sticker.png
+  [3081] Overlord Ceruledge Sticker               | Synergy | UI_touxiang.touxiang/HT_CW_CangYanRenGui.jpg -> 4292261914.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3081_Overlord_Ceruledge_Sticker.png
+  [3082] Overlord Koraidon Sticker                | Synergy | UI_touxiang.touxiang/HT_CW_GuLeDun.jpg -> 2133666492.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3082_Overlord_Koraidon_Sticker.png
+  [3083] Overlord Miraidon Sticker                | Synergy | UI_touxiang.touxiang/HT_CW_MiLeDun.jpg -> 1772060098.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3083_Overlord_Miraidon_Sticker.png
+  [3084] Overlord Archaludon Sticker              | Synergy | UI_touxiang.touxiang/HT_CW_lvgangqiaolong.jpg -> 1608751670.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3084_Overlord_Archaludon_Sticker.png
+  [3085] Overlord Tapu Bulu Sticker               | Synergy | UI_touxiang.touxiang/HT_CW_KaPuMouMou.jpg -> 417039531.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3085_Overlord_Tapu_Bulu_Sticker.png
+  [3086] Overlord Arceus Sticker                  | Synergy | UI_touxiang.touxiang/HT_CW_AErZhouSi_GangTie.jpg -> 709034977.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3086_Overlord_Arceus_Sticker.png
+  [3087] Overlord Nihilego Sticker                | Synergy | UI_touxiang.touxiang/HT_CW_Xuwuyide.jpg -> 2973561760.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3087_Overlord_Nihilego_Sticker.png
+  [3088] Overlord Entei Sticker                   | Synergy | UI_touxiang.touxiang/HT_CW_YanDi.jpg -> 4247203689.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3088_Overlord_Entei_Sticker.png
+  [3090] Overlord Mesprit Sticker                 | Synergy | UI_touxiang.touxiang/HT_CW_AiMuLiDuo.jpg -> 3486809045.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3090_Overlord_Mesprit_Sticker.png
+  [3091] Overlord Suicune Sticker                 | Synergy | UI_touxiang.touxiang/HT_CW_ShuiJun.jpg -> 209467239.png -> Giai_Ma_Sticker_Manh/Sticker_Ba_Chu/3091_Overlord_Suicune_Sticker.png
+
+--- 2. MẢNH THƯỜNG POKÉMON (POKÉMON SHARDS - KHUNG MẢNH GHÉP) (160 mục) ---
+  [70051] Ho-Oh Shard                              | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_FengWang.jpg -> 3985919490.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70051_Ho-Oh_Shard.png
+  [70052] Moltres Shard                            | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_HuoYanNiao.jpg -> 2498744716.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70052_Moltres_Shard.png
+  [70054] Shadow Ho-Oh Shard                       | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_HeiAnFengWang.jpg -> 2524085158.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70054_Shadow_Ho-Oh_Shard.png
+  [70101] Frostfang Shard                          | Cần 80 mảnh | UI_touxiang.touxiang/HT_CW_Bingyahu.jpg -> 1440877790.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70101_Frostfang_Shard.png
+  [70193] Metagross Shard                          | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_JuJinGuai.jpg -> 1589481373.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70193_Metagross_Shard.png
+  [70199] Steven's Metagross Shard                 | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_dawujvjingguai.jpg -> 57922155.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70199_Steven_s_Metagross_Shard.png
+  [70211] Cacnea Shard                             | S | Cần 80 mảnh | UI_touxiang.touxiang/HT_CW_Xianrenzhang.jpg -> 190076965.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70211_Cacnea_Shard.png
+  [70351] Joryu Shard                              | Cần 80 mảnh | UI_touxiang.touxiang/HT_CW_ChongJiao.jpg -> 14492063.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70351_Joryu_Shard.png
+  [70352] Rayquaza Shard                           | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_LieKongZuo.jpg -> 2531341484.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70352_Rayquaza_Shard.png
+  [70381] Riolu Shard                              | A | Cần 80 mảnh | UI_touxiang.touxiang/HT_CW_LiOuLu.jpg -> 1382120053.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70381_Riolu_Shard.png
+  [70416] Detective Pikachu Shard                  | S | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_DaZhenTanPiKaQiu.jpg -> 2388057163.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70416_Detective_Pikachu_Shard.png
+  [70421] Mew Shard                                | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_MengHuan.jpg -> 677841761.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70421_Mew_Shard.png
+  [70431] Mewtwo Shard                             | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_ChaoMeng.jpg -> 1438042395.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70431_Mewtwo_Shard.png
+  [70432] Mega Mewtwo X Shard                      | Mega | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_MegaChaoMengX.jpg -> 2933222120.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70432_Mega_Mewtwo_X_Shard.png
+  [70441] Lugia Shard                              | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_LuoQiYa.jpg -> 3539777733.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70441_Lugia_Shard.png
+  [70465] Mega Charizard Y Shard                   | Mega | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_MegaPenHuoLongY.jpg -> 196213803.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70465_Mega_Charizard_Y_Shard.png
+  [70479] Blue's Blastoise Shard                   | S | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_QingLvDeShuiJianGui.jpg -> 2870082903.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70479_Blue_s_Blastoise_Shard.png
+  [70481] Magikarp Shard                           | A | Cần 80 mảnh | UI_touxiang.touxiang/HT_CW_Liyuwang.jpg -> 1958637555.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70481_Magikarp_Shard.png
+  [70486] Golden Magikarp Shard                    | S | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_HuangJinLiYuWang.jpg -> 904921697.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70486_Golden_Magikarp_Shard.png
+  [70499] Ash's Snorlax Shard                      | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_XiaoZhiDeKaBiShou.jpg -> 232969868.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70499_Ash_s_Snorlax_Shard.png
+  [70529] Agatha's Gengar Shard                    | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_JuZiDeGengGui.jpg -> 1095538469.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70529_Agatha_s_Gengar_Shard.png
+  [70551] Yveltal Shard                            | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_YiPeiErTaEr.jpg -> 2124721545.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70551_Yveltal_Shard.png
+  [70561] Kyogre Shard                             | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_GaiOuKa.jpg -> 504596694.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70561_Kyogre_Shard.png
+  [70563] Sea Beast Shard                          | SS | Cần 400 mảnh | UI_touxiang.touxiang/HT_CW_HaiZhiMoWu.jpg -> 3454268550.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70563_Sea_Beast_Shard.png
+  [70571] Zekrom Shard                             | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_JieKeLuoMu.jpg -> 3066609517.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70571_Zekrom_Shard.png
+  [70581] Reshiram Shard                           | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_LeiXiLaMu.jpg -> 3435442598.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70581_Reshiram_Shard.png
+  [70591] Giratina Shard                           | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_QiLaDiNa.jpg -> 53781333.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70591_Giratina_Shard.png
+  [70601] Darkrai Shard                            | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_DaKeLaiYi.jpg -> 1712153382.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70601_Darkrai_Shard.png
+  [70611] Arceus Shard                             | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_AErZhouSi.jpg -> 3887811897.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70611_Arceus_Shard.png
+  [70639] Misty's Psyduck Shard                    | A | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_xiaoxiabankedaya.jpg -> 543454443.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70639_Misty_s_Psyduck_Shard.png
+  [70663] Fossil Dragon Shard                      | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_HuaShiGuLong.jpg -> 3106861808.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70663_Fossil_Dragon_Shard.png
+  [70671] Zapdos Shard                             | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_ShanDianNiao.jpg -> 1944916104.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70671_Zapdos_Shard.png
+  [70681] Articuno Shard                           | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_JiDongNiao.jpg -> 4051811325.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70681_Articuno_Shard.png
+  [70719] Misty's Starmie Shard                    | S | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_xiaoxiabanbaoshihaixing.jpg -> 890872982.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70719_Misty_s_Starmie_Shard.png
+  [70721] Togepi Shard                             | B | Cần 80 mảnh | UI_touxiang.touxiang/HT_CW_BoKeBi.jpg -> 922802901.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70721_Togepi_Shard.png
+  [70739] Lance's Dragonite Shard                  | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_dukuailong.jpg -> 1728498682.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70739_Lance_s_Dragonite_Shard.png
+  [70741] Larvitar Shard                           | A | Cần 80 mảnh | UI_touxiang.touxiang/HT_CW_YouJiLa.jpg -> 986327042.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70741_Larvitar_Shard.png
+  [70841] Happiny Shard                            | B | Cần 80 mảnh | UI_touxiang.touxiang/HT_CW_HaoYunDan.jpg -> 4288946545.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70841_Happiny_Shard.png
+  [70859] Team Rocket's Wobbuffet Shard            | S | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_huojianduiguoranweng.jpg -> 230295288.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70859_Team_Rocket_s_Wobbuffet_Shard.png
+  [70925] Ash's Sceptile Shard                     | S | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_XiaoZhiDeXiYiWang.jpg -> 754286769.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70925_Ash_s_Sceptile_Shard.png
+  [70951] Groudon Shard                            | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_GuLaDuo.jpg -> 1689293687.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70951_Groudon_Shard.png
+  [70953] Ground Beast Shard                       | SS | Cần 400 mảnh | UI_touxiang.touxiang/HT_CW_DiZhiMoWu.jpg -> 930714839.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70953_Ground_Beast_Shard.png
+  [70961] Raikou Shard                             | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_LeiGong.jpg -> 630618182.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70961_Raikou_Shard.png
+  [70971] Entei Shard                              | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_YanDi.jpg -> 4247203689.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70971_Entei_Shard.png
+  [70972] Crystal Tower King Shard                 | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_JieJingTaDiWang.jpg -> 3434672718.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70972_Crystal_Tower_King_Shard.png
+  [70981] Suicune Shard                            | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_ShuiJun.jpg -> 209467239.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70981_Suicune_Shard.png
+  [70991] Celebi Shard                             | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_XueLaBi.jpg -> 3194051759.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/70991_Celebi_Shard.png
+  [71001] Deoxys Shard                             | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_DaiOuQiXiSi.jpg -> 2132584241.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71001_Deoxys_Shard.png
+  [71011] Latias Shard                             | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_LaDiYaSi.jpg -> 3389870994.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71011_Latias_Shard.png
+  [71021] Latios Shard                             | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_LaDiOuSi.jpg -> 1996604133.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71021_Latios_Shard.png
+  [71031] Xerneas Shard                            | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_ZheErNiYaSi.jpg -> 3054718148.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71031_Xerneas_Shard.png
+  [71041] Dialga Shard                             | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_DiYaLuKa.jpg -> 2594533019.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71041_Dialga_Shard.png
+  [71044] Shadow Dialga Shard                      | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_HeiAnDiYaLuKa.jpg -> 3779287871.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71044_Shadow_Dialga_Shard.png
+  [71051] Palkia Shard                             | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_PaLuQiYa.jpg -> 2362849519.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71051_Palkia_Shard.png
+  [71061] Kyurem Shard                             | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_QiuLeiMu.jpg -> 1151235062.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71061_Kyurem_Shard.png
+  [71062] Black Kyurem Shard                       | SS | Cần 800 mảnh | UI_touxiang.touxiang/HT_CW_AnHeiQiuLeiMu.jpg -> 2893817806.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71062_Black_Kyurem_Shard.png
+  [71063] White Kyurem Shard                       | SS | Cần 800 mảnh | UI_touxiang.touxiang/HT_CW_YanBaiQiuLeiMu.jpg -> 1631798907.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71063_White_Kyurem_Shard.png
+  [71081] Zygarde Cell Shard                       | B | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_Jigeerdehexin.jpg -> 3737263850.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71081_Zygarde_Cell_Shard.png
+  [71131] Torchic Shard                            | B | Cần 80 mảnh | UI_touxiang.touxiang/HT_CW_HuoZhiJi.jpg -> 3173835805.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71131_Torchic_Shard.png
+  [71139] May's Blaziken Shard                     | S | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_XiaoYaoDeChaoJiHuoYanJi.jpg -> 3463286157.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71139_May_s_Blaziken_Shard.png
+  [71224] Crystal Onix Shard                       | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_ShuiJingDaYanShe.jpg -> 2654568343.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71224_Crystal_Onix_Shard.png
+  [71229] Brock's Onix Shard                       | B | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_xiaogangbandayanshe.jpg -> 494466129.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71229_Brock_s_Onix_Shard.png
+  [71239] Brendan's Swampert Shard                 | S | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_YouShuDeChaoJiJuZhaoGuai.jpg -> 565673143.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71239_Brendan_s_Swampert_Shard.png
+  [71311] Diancie Shard                            | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_dianxi.jpg -> 3006249472.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71311_Diancie_Shard.png
+  [71329] James's Weezing Shard                    | S | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_XiaoCiLangShuangDanWaSi.jpg -> 1153870023.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71329_James_s_Weezing_Shard.png
+  [71339] New Year Tepig Shard                     | S | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_NuanNuanZhu.jpg -> 1439849486.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71339_New_Year_Tepig_Shard.png
+  [71371] Regirock Shard                           | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_LeiJiLuoKe.jpg -> 1681047995.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71371_Regirock_Shard.png
+  [71381] Regice Shard                             | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_LeiJiAiSi.jpg -> 140240061.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71381_Regice_Shard.png
+  [71391] Registeel Shard                          | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_LeiJiSiQiLu.jpg -> 3759026789.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71391_Registeel_Shard.png
+  [71401] Jirachi Shard                            | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_JiLaQi.jpg -> 1810491051.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71401_Jirachi_Shard.png
+  [71411] Uxie Shard                               | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_YouKeXi.jpg -> 539066091.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71411_Uxie_Shard.png
+  [71421] Mesprit Shard                            | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_AiMuLiDuo.jpg -> 3486809045.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71421_Mesprit_Shard.png
+  [71431] Azelf Shard                              | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_YaKeNuoMu.jpg -> 879590156.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71431_Azelf_Shard.png
+  [71441] Heatran Shard                            | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_XiDuoLanEn.jpg -> 1761842060.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71441_Heatran_Shard.png
+  [71451] Regigigas Shard                          | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_LeiJiQiKaSi.jpg -> 2335987311.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71451_Regigigas_Shard.png
+  [71461] Cresselia Shard                          | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_KeLeiSeLiYa.jpg -> 151392572.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71461_Cresselia_Shard.png
+  [71471] Shaymin (Land Forme) Shard               | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_LuDiXieMi.jpg -> 3423797083.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71471_Shaymin_Land_Forme_Shard.png
+  [71481] Cobalion Shard                           | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_GouPaLuWeng.jpg -> 3972809781.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71481_Cobalion_Shard.png
+  [71491] Terrakion Shard                          | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_DaiLaJiWeng.jpg -> 1821604466.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71491_Terrakion_Shard.png
+  [71501] Virizion Shard                           | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_BiLiJiWeng.jpg -> 1899946572.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71501_Virizion_Shard.png
+  [71511] Tornadus Shard                           | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_LongJuanYun.jpg -> 1892838082.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71511_Tornadus_Shard.png
+  [71521] Thundurus Shard                          | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_LeiDianYun.jpg -> 1068925315.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71521_Thundurus_Shard.png
+  [71531] Landorus Shard                           | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_tudiyun.jpg -> 3660379786.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71531_Landorus_Shard.png
+  [71541] Victini Shard                            | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_BiKeTiNi.jpg -> 3205443261.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71541_Victini_Shard.png
+  [71551] Meloetta Shard                           | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_MeiLuoYeTa.jpg -> 2902051082.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71551_Meloetta_Shard.png
+  [71561] Genesect Shard                           | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_GaiNuoSaiKeTe.jpg -> 2505539695.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71561_Genesect_Shard.png
+  [71571] Hoopa (Confined) Shard                   | SS | Cần 300 mảnh | UI_touxiang.touxiang/HT_CW_ChengJieHuPa.jpg -> 621402084.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71571_Hoopa_Confined_Shard.png
+  [71581] Keldeo Shard                             | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_KaiLuDiOu.jpg -> 3571909175.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71581_Keldeo_Shard.png
+  [71591] Volcanion Shard                          | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_BoErKaiNiEn.jpg -> 1887168149.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71591_Volcanion_Shard.png
+  [71629] Ash's Infernape Shard                    | S | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_Xzlieyanhou.jpg -> 3014434916.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71629_Ash_s_Infernape_Shard.png
+  [71859] Greninja (Battle Bond) Shard             | Mega | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_XiaoZhiDeJiaHeRenWa.jpg -> 711618879.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/71859_Greninja_Battle_Bond_Shard.png
+  [72031] Solgaleo Shard                           | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_Suoerjialeiou.jpg -> 856301553.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72031_Solgaleo_Shard.png
+  [72041] Lunala Shard                             | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_Lunaiyala.jpg -> 2117070352.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72041_Lunala_Shard.png
+  [72071] Tapu Koko Shard                          | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_KaPuMingMing.jpg -> 418794071.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72071_Tapu_Koko_Shard.png
+  [72081] Tapu Lele Shard                          | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_KaPuDieDie.jpg -> 3485252742.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72081_Tapu_Lele_Shard.png
+  [72091] Tapu Bulu Shard                          | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_KaPuMouMou.jpg -> 417039531.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72091_Tapu_Bulu_Shard.png
+  [72101] Tapu Fini Shard                          | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_KaPuQiQi.jpg -> 2694496796.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72101_Tapu_Fini_Shard.png
+  [72111] Nihilego Shard                           | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_XuWuYiDe.jpg -> 2973561760.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72111_Nihilego_Shard.png
+  [72121] Buzzwole Shard                           | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_BaoJiWen.jpg -> 1070204365.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72121_Buzzwole_Shard.png
+  [72131] Pheromosa Shard                          | SS | Cần 400 mảnh | UI_touxiang.touxiang/HT_CW_FeiLuoMeiLang.jpg -> 1664272990.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72131_Pheromosa_Shard.png
+  [72141] Xurkitree Shard                          | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_DianShuMu.jpg -> 3064522336.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72141_Xurkitree_Shard.png
+  [72151] Celesteela Shard                         | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_TieHuoHuiYe.jpg -> 3732661856.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72151_Celesteela_Shard.png
+  [72161] Kartana Shard                            | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_ZhiYuJian.jpg -> 3450375262.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72161_Kartana_Shard.png
+  [72171] Guzzlord Shard                           | SS | Cần 400 mảnh | UI_touxiang.touxiang/HT_CW_EShiDaWang.jpg -> 66673015.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72171_Guzzlord_Shard.png
+  [72181] Necrozma Shard                           | SS | Cần 300 mảnh | UI_touxiang.touxiang/HT_CW_NaiKeLuoZiMa.jpg -> 2811545839.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72181_Necrozma_Shard.png
+  [72229] James's Mareanie Shard                   | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_XiaoCiLangDeHaoHuaiXing.jpg -> 2706793223.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72229_James_s_Mareanie_Shard.png
+  [72239] Jessie's Mimikyu Shard                   | S | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_wuzangminiq.jpg -> 4171144153.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72239_Jessie_s_Mimikyu_Shard.png
+  [72279] Lillie's Vulpix Shard                    | S | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_LiLiAiDeLiuWei.jpg -> 4099730026.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72279_Lillie_s_Vulpix_Shard.png
+  [72280] New Year title Shard                     | B | UI_touxiang.touxiang/HT_CW_NuanNuanZhu.jpg -> 1439849486.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72280_New_Year_title_Shard.png
+  [72291] Ash's Squirtle Shard                     | B | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_xiaozhibanjienigui.jpg -> 3261113238.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72291_Ash_s_Squirtle_Shard.png
+  [72311] Zorua Shard                              | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_suoluoya.jpg -> 2189641926.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72311_Zorua_Shard.png
+  [72313] Phantom Champion Shard                   | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_HuanYingBaZhe.jpg -> 1983024344.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72313_Phantom_Champion_Shard.png
+  [72321] Magearna Shard                           | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_majiyana.jpg -> 2915481519.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72321_Magearna_Shard.png
+  [72323] Soul Heart Shard                         | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_HunXin.jpg -> 4098573947.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72323_Soul_Heart_Shard.png
+  [72333] Nidoqueen Shard                          | S | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_niduohou.jpg -> 3078346713.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72333_Nidoqueen_Shard.png
+  [72343] Nidoking Shard                           | S | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_niduowang.jpg -> 1300954743.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72343_Nidoking_Shard.png
+  [72361] Silvally Shard                           | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_YinBanZhanShou.jpg -> 1757176314.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72361_Silvally_Shard.png
+  [72541] Marshadow Shard                          | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_MaXiaDuo.jpg -> 137771106.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72541_Marshadow_Shard.png
+  [72551] Team Rocket's Meowth Shard               | A | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_MiaoMiao_R.jpg -> 1543668039.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72551_Team_Rocket_s_Meowth_Shard.png
+  [72564] Lycanroc (Dusk Form) Shard               | S | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_zongyanlangrenhuanghun.jpg -> 2523209179.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72564_Lycanroc_Dusk_Form_Shard.png
+  [72581] Dusk Mane Necrozma Shard                 | SS | Cần 300 mảnh | UI_touxiang.touxiang/HT_CW_NaiKeLuoZiMa_RiShi.jpg -> 3885493256.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72581_Dusk_Mane_Necrozma_Shard.png
+  [72591] Dawn Wings Necrozma Shard                | SS | Cần 300 mảnh | UI_touxiang.touxiang/HT_CW_NaiKeLuoZiMa_YueShi.jpg -> 1689432739.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72591_Dawn_Wings_Necrozma_Shard.png
+  [72601] New Year's Growlithe Shard               | A | Cần 80 mảnh | UI_touxiang.touxiang/HT_CW_XinNianKaDiGoug.jpg -> 2416460808.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72601_New_Year_s_Growlithe_Shard.png
+  [72611] Ash's Litten Shard                       | B | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_XiaoZhiDeHuoBanMiao.jpg -> 4149249500.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72611_Ash_s_Litten_Shard.png
+  [72621] Poipole Shard                            | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_DuBeiBi.jpg -> 3421013548.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72621_Poipole_Shard.png
+  [72651] Ultra Necrozma Shard                     | Mega | Cần 300 mảnh | UI_touxiang.touxiang/HT_CW_jiujinaikeluozima.jpg -> 886864056.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72651_Ultra_Necrozma_Shard.png
+  [72661] Zeraora Shard                            | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_jielaaola.jpg -> 1023783339.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72661_Zeraora_Shard.png
+  [72671] Stakataka Shard                          | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_leileishi.jpg -> 457510857.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72671_Stakataka_Shard.png
+  [72681] Blacephalon Shard                        | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_pengtouxiaochou.jpg -> 3176668214.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72681_Blacephalon_Shard.png
+  [72701] Ash's Hawlucha Shard                     | S | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_XiaoZhiDeShuaiJiaoYingRen.jpg -> 604077886.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72701_Ash_s_Hawlucha_Shard.png
+  [72711] Serena's Eevee Shard                     | S | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_ShaLiNaDeYiBu.jpg -> 4275280310.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72711_Serena_s_Eevee_Shard.png
+  [72809] Jessie's Arbok Shard                     | S | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_WuZangDeABoGuai.jpg -> 3294161769.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72809_Jessie_s_Arbok_Shard.png
+  [72879] Iris's Haxorus Shard                     | SS | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_AiLiSiDeChiMianLong.jpg -> 2302626420.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72879_Iris_s_Haxorus_Shard.png
+  [72939] May's Beautifly Shard                    | S | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_XiaoYaoDeShouLieFengDie.jpg -> 2742426370.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/72939_May_s_Beautifly_Shard.png
+  [75171] Kiawe's Turtonator Shard                 | S | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_KaQiDeBaoYanGuiShou.jpg -> 3709920267.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/75171_Kiawe_s_Turtonator_Shard.png
+  [75181] Armored Mewtwo Shard                     | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_GangTieChaoMeng.jpg -> 3960495596.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/75181_Armored_Mewtwo_Shard.png
+  [79051] Christmas Stantler Shard                 | S | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_ShengDanJingJiaoLu.jpg -> 2227305754.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/79051_Christmas_Stantler_Shard.png
+  [79062] Shadow Mega Mewtwo X Shard               | Mega | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_HeiAnChaoMengX.jpg -> 3181322569.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/79062_Shadow_Mega_Mewtwo_X_Shard.png
+  [79091] Shadow Lugia Shard                       | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_HeiAnLuoQiYa.jpg -> 1832171352.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/79091_Shadow_Lugia_Shard.png
+  [79131] Champion Tauros Shard                    | S | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_GuanJunKenTaiLuo.jpg -> 3056781261.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/79131_Champion_Tauros_Shard.png
+  [79411] Blazing Zygarde Shard                    | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_ShanYanJiGeErDe.jpg -> 3509330142.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/79411_Blazing_Zygarde_Shard.png
+  [79421] New Year Morpeko Shard                   | S | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_MoLuBeiKe.jpg -> 3280220036.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/79421_New_Year_Morpeko_Shard.png
+  [79431] Kyurem Shard                             | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_HeZhongQiuLeiMu.jpg -> 1151564457.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/79431_Kyurem_Shard.png
+  [79441] Meowstic ♂ Shard                         | S | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_XiongChaoNengMiaoMiao.jpg -> 444819052.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/79441_Meowstic_Shard.png
+  [79442] Meowstic ♀ Shard                         | S | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_CiChaoNengMiaoMiao.jpg -> 2283441105.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/79442_Meowstic_Shard.png
+  [79501] Zacian Shard                             | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_CangXiang.jpg -> 2197286676.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/79501_Zacian_Shard.png
+  [79521] Creator Arceus Shard                     | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_CSAErZhouSi.jpg -> 1720604045.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/79521_Creator_Arceus_Shard.png
+  [79591] Nihilego Shard                           | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_XuWuMiNai.jpg -> 1357730025.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/79591_Nihilego_Shard.png
+  [79592] Meltan Shard                             | S | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_MeiLuTan.jpg -> 1492675207.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/79592_Meltan_Shard.png
+  [79593] Kubfu Shard                              | S | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_XiongTuDi.jpg -> 3441129646.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/79593_Kubfu_Shard.png
+  [79594] Rookidee Shard                           | A | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_ZhiShanQue.jpg -> 3509036708.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/79594_Rookidee_Shard.png
+  [79595] New Year's Scorbunny Shard               | A | Cần 160 mảnh | UI_touxiang.touxiang/HT_CW_XinNianYanTuEr.jpg -> 3629126945.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/79595_New_Year_s_Scorbunny_Shard.png
+  [79596] Eternatus Shard                          | SS | Cần 300 mảnh | UI_touxiang.touxiang/HT_CW_WuJiTaiNa.jpg -> 3463266153.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/79596_Eternatus_Shard.png
+  [79597] Charcadet Shard                          | S | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_TanXiaoShi.jpg -> 322860090.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/79597_Charcadet_Shard.png
+  [79598] Koraidon Shard                           | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_GuLeDun.jpg -> 2133666492.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/79598_Koraidon_Shard.png
+  [79599] Miraidon Shard                           | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_MiLeDun.jpg -> 1772060098.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/79599_Miraidon_Shard.png
+  [79600] Duraludon Shard                          | S | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_lvganglong.jpg -> 3810733293.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/79600_Duraludon_Shard.png
+  [79601] Zamazenta Shard                          | SS | Cần 200 mảnh | UI_touxiang.touxiang/HT_CW_ZangMaRanTe.jpg -> 1687697379.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/79601_Zamazenta_Shard.png
+  [80115] Rare monster shards                      | UI_touxiang.touxiang/HT_NPC_Huijingling.jpg -> 1220970714.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/80115_Rare_monster_shards.png
+  [80116] Poke Shard                               | UI_Icon.bags/icon_tongyongsuipian.jpg -> 1938736024.png -> Giai_Ma_Sticker_Manh/Manh_Thuong_Pokemon/80116_Poke_Shard.png
+
+--- 3. TINH THỂ CỘNG HƯỞNG (RESONANT CRYSTALS - KHUNG NGŨ GIÁC TÍM) (34 mục) ---
+  [4001] Resonant Deoxys Crystal                  | Synergy | UI_touxiang.touxiang/HT_CW_DaiOuQiXiSi.jpg -> 2132584241.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4001_Resonant_Deoxys_Crystal.png
+  [4002] Resonant Rayquaza Crystal                | Synergy | UI_touxiang.touxiang/HT_CW_MegaLieKongZuo.jpg -> 299561870.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4002_Resonant_Rayquaza_Crystal.png
+  [4003] Resonant Black Kyurem Crystal            | Synergy | UI_touxiang.touxiang/HT_CW_AnHeiQiuLeiMu.jpg -> 2893817806.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4003_Resonant_Black_Kyurem_Crystal.png
+  [4004] Resonant White Kyurem Crystal            | Synergy | UI_touxiang.touxiang/HT_CW_YanBaiQiuLeiMu.jpg -> 1631798907.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4004_Resonant_White_Kyurem_Crystal.png
+  [4005] Resonant Zygarde Crystal                 | Synergy | UI_touxiang.touxiang/HT_CW_Jigeerdewanquanti.jpg -> 3996147840.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4005_Resonant_Zygarde_Crystal.png
+  [4006] Resonant Lugia Crystal                   | Synergy | UI_touxiang.touxiang/HT_CW_LuoQiYa.jpg -> 3539777733.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4006_Resonant_Lugia_Crystal.png
+  [4007] Resonant Zeraora Crystal                 | Synergy | UI_touxiang.touxiang/HT_CW_jielaaola.jpg -> 1023783339.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4007_Resonant_Zeraora_Crystal.png
+  [4008] Resonant Raikou Crystal                  | Synergy | UI_touxiang.touxiang/HT_CW_LeiGong.jpg -> 630618182.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4008_Resonant_Raikou_Crystal.png
+  [4009] Resonant Palkia Crystal                  | Synergy | UI_touxiang.touxiang/HT_CW_PaLuQiYa.jpg -> 2362849519.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4009_Resonant_Palkia_Crystal.png
+  [4010] Resonant Diancie Crystal                 | Mega | UI_touxiang.touxiang/HT_CW_MegaDiAnXi.jpg -> 3986284829.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4010_Resonant_Diancie_Crystal.png
+  [4011] Resonant Shadow Mega Mewtwo X Crystal    | Synergy | UI_touxiang.touxiang/HT_CW_HeiAnChaoMengX.jpg -> 3181322569.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4011_Resonant_Shadow_Mega_Mewtwo_X_Crystal.png
+  [4012] Resonant Dialga Crystal                  | Synergy | UI_touxiang.touxiang/HT_CW_DiYaLuKa.jpg -> 2594533019.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4012_Resonant_Dialga_Crystal.png
+  [4013] Resonant Tapu Koko Crystal               | Synergy | UI_touxiang.touxiang/HT_CW_KaPuMingMing.jpg -> 418794071.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4013_Resonant_Tapu_Koko_Crystal.png
+  [4014] Resonant Mega Mewtwo X Crystal           | Synergy | UI_touxiang.touxiang/HT_CW_MegaChaoMengX.jpg -> 2933222120.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4014_Resonant_Mega_Mewtwo_X_Crystal.png
+  [4015] Resonant Heatran Crystal                 | Synergy | UI_touxiang.touxiang/HT_CW_XiDuoLanEn.jpg -> 1761842060.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4015_Resonant_Heatran_Crystal.png
+  [4016] Resonant Mega Mewtwo Y Crystal           | Synergy | UI_touxiang.touxiang/HT_CW_MegaChaoMengY.jpg -> 3654452001.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4016_Resonant_Mega_Mewtwo_Y_Crystal.png
+  [4017] Resonant Yveltal Crystal                 | Synergy | UI_touxiang.touxiang/HT_CW_YiPeiErTaEr.jpg -> 2124721545.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4017_Resonant_Yveltal_Crystal.png
+  [4018] Resonant Giratina Crystal                | Synergy | UI_touxiang.touxiang/HT_CW_QiYuanQiLaDiNa.jpg -> 1775973285.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4018_Resonant_Giratina_Crystal.png
+  [4019] Resonant Ho-Oh Crystal                   | Synergy | UI_touxiang.touxiang/HT_CW_FengWang.jpg -> 3985919490.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4019_Resonant_Ho-Oh_Crystal.png
+  [4020] Resonant Crystal Tower King Crystal      | Synergy | UI_touxiang.touxiang/HT_CW_JieJingTaDiWang.jpg -> 3434672718.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4020_Resonant_Crystal_Tower_King_Crystal.png
+  [4021] Resonant Darkrai Crystal                 | Synergy | UI_touxiang.touxiang/HT_CW_DaKeLaiYi.jpg -> 1712153382.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4021_Resonant_Darkrai_Crystal.png
+  [4022] Resonant Armarouge Crystal               | Synergy | UI_touxiang.touxiang/HT_CW_HongLianKaiQi.jpg -> 401117791.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4022_Resonant_Armarouge_Crystal.png
+  [4023] Resonant Ceruledge Crystal               | Synergy | UI_touxiang.touxiang/HT_CW_CangYanRenGui.jpg -> 4292261914.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4023_Resonant_Ceruledge_Crystal.png
+  [4024] Resonant Koraidon Crystal                | Synergy | UI_touxiang.touxiang/HT_CW_GuLeDun.jpg -> 2133666492.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4024_Resonant_Koraidon_Crystal.png
+  [4025] Resonant Miraidon Crystal                | Synergy | UI_touxiang.touxiang/HT_CW_MiLeDun.jpg -> 1772060098.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4025_Resonant_Miraidon_Crystal.png
+  [4026] Resonant Archaludon Crystal              | Synergy | UI_touxiang.touxiang/HT_CW_lvgangqiaolong.jpg -> 1608751670.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4026_Resonant_Archaludon_Crystal.png
+  [4027] Resonant Tapu Bulu Crystal               | Synergy | UI_touxiang.touxiang/HT_CW_KaPuMouMou.jpg -> 417039531.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4027_Resonant_Tapu_Bulu_Crystal.png
+  [4028] Resonant Arceus Crystal                  | Synergy | UI_touxiang.touxiang/HT_CW_AErZhouSi_GangTie.jpg -> 709034977.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4028_Resonant_Arceus_Crystal.png
+  [4029] Resonant Nihilego Crystal                | Synergy | UI_touxiang.touxiang/HT_CW_Xuwuyide.jpg -> 2973561760.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4029_Resonant_Nihilego_Crystal.png
+  [4030] Resonant Entei Crystal                   | Synergy | UI_touxiang.touxiang/HT_CW_YanDi.jpg -> 4247203689.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4030_Resonant_Entei_Crystal.png
+  [4031] Resonant Creator Arceus Crystal          | Synergy | UI_touxiang.touxiang/HT_CW_CSAErZhouSi.jpg -> 1720604045.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4031_Resonant_Creator_Arceus_Crystal.png
+  [4032] Resonant Blazing Zygarde Crystal         | Synergy | UI_touxiang.touxiang/HT_CW_BZShanYanJiGeErDe.jpg -> 359962079.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4032_Resonant_Blazing_Zygarde_Crystal.png
+  [4033] Resonant Mesprit Crystal                 | Synergy | UI_touxiang.touxiang/HT_CW_AiMuLiDuo.jpg -> 3486809045.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4033_Resonant_Mesprit_Crystal.png
+  [4034] Resonant Suicune Crystal                 | Synergy | UI_touxiang.touxiang/HT_CW_ShuiJun.jpg -> 209467239.png -> Giai_Ma_Sticker_Manh/Sticker_Cong_Huong/4034_Resonant_Suicune_Crystal.png
+
+--- 4. ẤN CỰ ĐẠI HÓA (DYNAMAX SEALS - KHUNG TRÒN ĐỎ) (32 mục) ---
+  [7001] Dynamax Rayquaza Seal                    | SS | UI_touxiang.touxiang/HT_CW_LieKongZuo.jpg -> 2531341484.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7001_Dynamax_Rayquaza_Seal.png
+  [7002] Dynamax Marshadow Seal                   | SS | UI_touxiang.touxiang/HT_CW_MaXiaDuo.jpg -> 137771106.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7002_Dynamax_Marshadow_Seal.png
+  [7003] Dynamax Celebi Seal                      | SS | UI_touxiang.touxiang/HT_CW_XueLaBi.jpg -> 3194051759.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7003_Dynamax_Celebi_Seal.png
+  [7004] Dynamax Overlord Diancie                 | Mega | UI_touxiang.touxiang/HT_CW_MegaDiAnXi.jpg -> 3986284829.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7004_Dynamax_Overlord_Diancie.png
+  [7005] Dynamax Resonant Diancie                 | Mega | UI_touxiang.touxiang/HT_CW_MegaDiAnXi.jpg -> 3986284829.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7005_Dynamax_Resonant_Diancie.png
+  [7006] Dynamax Thundurus Seal                   | SS | UI_touxiang.touxiang/HT_CW_leidianyunlingshou.jpg -> 1326704505.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7006_Dynamax_Thundurus_Seal.png
+  [7007] Dynamax Pikachu Seal                     | A | UI_touxiang.touxiang/HT_CW_PiKaQiu_XiaoZhi.jpg -> 2022476564.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7007_Dynamax_Pikachu_Seal.png
+  [7008] Dynamax Ho-Oh Seal                       | Synergy | UI_touxiang.touxiang/HT_CW_FengWang.jpg -> 3985919490.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7008_Dynamax_Ho-Oh_Seal.png
+  [7009] Dynamax Black Kyurem Seal                | Synergy | UI_touxiang.touxiang/HT_CW_AnHeiQiuLeiMu.jpg -> 2893817806.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7009_Dynamax_Black_Kyurem_Seal.png
+  [7010] Dynamax White Kyurem Seal                | Synergy | UI_touxiang.touxiang/HT_CW_YanBaiQiuLeiMu.jpg -> 1631798907.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7010_Dynamax_White_Kyurem_Seal.png
+  [7011] Dynamax Victini Seal                     | SS | UI_touxiang.touxiang/HT_CW_BiKeTiNi.jpg -> 3205443261.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7011_Dynamax_Victini_Seal.png
+  [7012] Dynamax Crowned Sword Seal               | OverLoad | UI_touxiang.touxiang/HT_CW_BZJianzhiwang.jpg -> 3958663230.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7012_Dynamax_Crowned_Sword_Seal.png
+  [7013] Dynamax Crowned Shield Seal              | OverLoad | UI_touxiang.touxiang/HT_CW_BZDunZhiWang.jpg -> 253664004.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7013_Dynamax_Crowned_Shield_Seal.png
+  [7014] Dynamax Melmetal Seal                    | SS | UI_touxiang.touxiang/HT_CW_MeiLuMeiTa.jpg -> 2600474704.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7014_Dynamax_Melmetal_Seal.png
+  [7015] Gigantamax Melmetal Seal                 | SS | UI_touxiang.touxiang/HT_CW_MeiLuMeiTa.jpg -> 2600474704.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7015_Gigantamax_Melmetal_Seal.png
+  [7016] Dynamax Rapid Strike Style Urshifu Seal  | SS | UI_touxiang.touxiang/HT_CW_WuDaoXiongShiLianJiLiu.jpg -> 3192123305.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7016_Dynamax_Rapid_Strike_Style_Urshifu_Seal.png
+  [7017] Gigantamax Rapid Strike Style Urshifu Seal | UI_touxiang.touxiang/HT_CW_WuDaoXiongShiYiJiLiuCJJ.jpg -> 1176591925.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7017_Gigantamax_Rapid_Strike_Style_Urshifu_Seal.png
+  [7018] Dynamax Corviknight Seal                 | SS | UI_touxiang.touxiang/HT_CW_GangKaiYa.jpg -> 3578995839.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7018_Dynamax_Corviknight_Seal.png
+  [7019] Dynamax Eternatus Seal                   | SS | UI_touxiang.touxiang/HT_CW_WuJiTaiNa.jpg -> 3463266153.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7019_Dynamax_Eternatus_Seal.png
+  [7020] Dynamax Armarouge Seal                   | Synergy | UI_touxiang.touxiang/HT_CW_HongLianKaiQi.jpg -> 401117791.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7020_Dynamax_Armarouge_Seal.png
+  [7021] Dynamax Ceruledge Seal                   | Synergy | UI_touxiang.touxiang/HT_CW_CangYanRenGui.jpg -> 4292261914.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7021_Dynamax_Ceruledge_Seal.png
+  [7022] Dynamax Koraidon Seal                    | Synergy | UI_touxiang.touxiang/HT_CW_GuLeDun.jpg -> 2133666492.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7022_Dynamax_Koraidon_Seal.png
+  [7023] Dynamax Miraidon Seal                    | Synergy | UI_touxiang.touxiang/HT_CW_MiLeDun.jpg -> 1772060098.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7023_Dynamax_Miraidon_Seal.png
+  [7024] Gigantamax Archaludon Seal               | UI_touxiang.touxiang/HT_CW_JDLvGangQaioLong.jpg -> 986886493.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7024_Gigantamax_Archaludon_Seal.png
+  [7025] Dynamax Tapu Bulu Seal                   | Synergy | UI_touxiang.touxiang/HT_CW_KaPuMouMou.jpg -> 417039531.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7025_Dynamax_Tapu_Bulu_Seal.png
+  [7026] Dynamax Arceus (Steel) Seal              | Synergy | UI_touxiang.touxiang/HT_CW_AErZhouSi_GangTie.jpg -> 709034977.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7026_Dynamax_Arceus_Steel_Seal.png
+  [7027] Dynamax Nihilego Seal                    | Synergy | UI_touxiang.touxiang/HT_CW_Xuwuyide.jpg -> 2973561760.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7027_Dynamax_Nihilego_Seal.png
+  [7028] Dynamax Entei Seal                       | Synergy | UI_touxiang.touxiang/HT_CW_YanDi.jpg -> 4247203689.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7028_Dynamax_Entei_Seal.png
+  [7029] Dynamax Creator Arceus Seal              | Synergy | UI_touxiang.touxiang/HT_CW_CSAErZhouSi.jpg -> 1720604045.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7029_Dynamax_Creator_Arceus_Seal.png
+  [7030] Dynamax Blazing Zygarde Seal             | Synergy | UI_touxiang.touxiang/HT_CW_BZShanYanJiGeErDe.jpg -> 359962079.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7030_Dynamax_Blazing_Zygarde_Seal.png
+  [7031] Dynamax Mesprit Seal                     | Synergy | UI_touxiang.touxiang/HT_CW_AiMuLiDuo.jpg -> 3486809045.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7031_Dynamax_Mesprit_Seal.png
+  [7032] Dynamax Suicune Seal                     | Synergy | UI_touxiang.touxiang/HT_CW_ShuiJun.jpg -> 209467239.png -> Giai_Ma_Sticker_Manh/An_Cu_Dai_Hoa/7032_Dynamax_Suicune_Seal.png

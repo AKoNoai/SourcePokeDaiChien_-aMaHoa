@@ -1,0 +1,20 @@
+bAnimRotationOnly = false
+TrackBoneNames[4] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_xinshoucun_01
+    TrackBoneNames[2] = b_xinshoucun_02
+    TrackBoneNames[3] = b_xinshoucun_03
+}
+Sequences[1] =
+{
+    Sequences[0] = AnimSequence'HT_DaDiTu.AnimSet.HT_DaDiTu_XinShouCun_Anims.AnimSequence_3'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_DaDiTu.AnimSet.HT_DaDiTu_XinShouCun
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

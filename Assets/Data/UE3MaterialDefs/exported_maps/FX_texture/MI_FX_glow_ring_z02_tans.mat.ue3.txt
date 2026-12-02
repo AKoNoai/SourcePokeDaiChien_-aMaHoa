@@ -1,0 +1,2 @@
+Diffuse=ring_z02
+Opacity=ring_z02

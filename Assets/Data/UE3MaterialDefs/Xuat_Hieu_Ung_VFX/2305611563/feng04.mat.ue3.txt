@@ -1,0 +1,2 @@
+Diffuse=fengwang_line01
+Opacity=fengwang_line01

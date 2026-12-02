@@ -1,0 +1,2 @@
+Diffuse=HT_LeagueMatch_Hard_Shu01
+Opacity=HT_LeagueMatch_Hard_Shu01_A

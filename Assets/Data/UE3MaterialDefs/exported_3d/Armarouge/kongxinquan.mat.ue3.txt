@@ -1,0 +1,2 @@
+Diffuse=guangquan02
+Opacity=guangquan02

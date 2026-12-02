@@ -1,0 +1,2 @@
+Diffuse=zheerniyasi_spot01
+Opacity=zheerniyasi_spot01

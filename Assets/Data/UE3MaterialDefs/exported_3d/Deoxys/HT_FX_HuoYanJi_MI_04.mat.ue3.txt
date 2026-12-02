@@ -1,0 +1,2 @@
+Diffuse=piaodai_011
+Opacity=piaodai_011

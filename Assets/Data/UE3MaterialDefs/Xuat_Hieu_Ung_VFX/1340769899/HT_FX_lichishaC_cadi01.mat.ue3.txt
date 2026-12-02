@@ -1,0 +1,2 @@
+Diffuse=HT_FX_lichishaC_cadi
+Opacity=HT_FX_lichishaC_cadi

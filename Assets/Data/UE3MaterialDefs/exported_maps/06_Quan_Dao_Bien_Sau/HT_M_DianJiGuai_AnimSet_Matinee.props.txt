@@ -1,0 +1,48 @@
+bAnimRotationOnly = false
+TrackBoneNames[21] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_Pelvis
+    TrackBoneNames[2] = b_Thigh_L
+    TrackBoneNames[3] = b_Calf_L
+    TrackBoneNames[4] = b_Foot_L
+    TrackBoneNames[5] = b_Thigh_R
+    TrackBoneNames[6] = b_Calf_R
+    TrackBoneNames[7] = b_Foot_R
+    TrackBoneNames[8] = b_Spine
+    TrackBoneNames[9] = b_Head
+    TrackBoneNames[10] = b_Head01
+    TrackBoneNames[11] = b_UpperArm_L
+    TrackBoneNames[12] = b_Forearm_l
+    TrackBoneNames[13] = b_Hand_L
+    TrackBoneNames[14] = b_L-Finger0
+    TrackBoneNames[15] = b_L-Finger1
+    TrackBoneNames[16] = b_UpperArm_R
+    TrackBoneNames[17] = b_Forearm_r
+    TrackBoneNames[18] = b_Hand_R
+    TrackBoneNames[19] = b_R-Finger0
+    TrackBoneNames[20] = b_R-Finger1
+}
+Sequences[12] =
+{
+    Sequences[0] = AnimSequence'HT_M_DianJiGuai.AnimSet.HT_M_DianJiGuai_AnimSet_Matinee.AnimSequence_1'
+    Sequences[1] = AnimSequence'HT_M_DianJiGuai.AnimSet.HT_M_DianJiGuai_AnimSet_Matinee.AnimSequence_2'
+    Sequences[2] = AnimSequence'HT_M_DianJiGuai.AnimSet.HT_M_DianJiGuai_AnimSet_Matinee.AnimSequence_3'
+    Sequences[3] = AnimSequence'HT_M_DianJiGuai.AnimSet.HT_M_DianJiGuai_AnimSet_Matinee.AnimSequence_4'
+    Sequences[4] = AnimSequence'HT_M_DianJiGuai.AnimSet.HT_M_DianJiGuai_AnimSet_Matinee.AnimSequence_5'
+    Sequences[5] = AnimSequence'HT_M_DianJiGuai.AnimSet.HT_M_DianJiGuai_AnimSet_Matinee.AnimSequence_6'
+    Sequences[6] = AnimSequence'HT_M_DianJiGuai.AnimSet.HT_M_DianJiGuai_AnimSet_Matinee.AnimSequence_7'
+    Sequences[7] = AnimSequence'HT_M_DianJiGuai.AnimSet.HT_M_DianJiGuai_AnimSet_Matinee.AnimSequence_8'
+    Sequences[8] = AnimSequence'HT_M_DianJiGuai.AnimSet.HT_M_DianJiGuai_AnimSet_Matinee.AnimSequence_9'
+    Sequences[9] = AnimSequence'HT_M_DianJiGuai.AnimSet.HT_M_DianJiGuai_AnimSet_Matinee.AnimSequence_10'
+    Sequences[10] = AnimSequence'HT_M_DianJiGuai.AnimSet.HT_M_DianJiGuai_AnimSet_Matinee.AnimSequence_11'
+    Sequences[11] = AnimSequence'HT_M_DianJiGuai.AnimSet.HT_M_DianJiGuai_AnimSet_Matinee.AnimSequence_12'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_M_DianJiGuai.Mesh.HT_M_DianJiGuai
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

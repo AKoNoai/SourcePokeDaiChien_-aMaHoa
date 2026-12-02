@@ -1,0 +1,2 @@
+Diffuse=kapuqiqi_shuibo_01
+Opacity=kapuqiqi_shuibo_01

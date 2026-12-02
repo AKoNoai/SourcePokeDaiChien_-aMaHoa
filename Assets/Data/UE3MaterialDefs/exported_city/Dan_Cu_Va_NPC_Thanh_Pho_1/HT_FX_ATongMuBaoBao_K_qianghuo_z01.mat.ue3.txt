@@ -1,0 +1,2 @@
+Diffuse=atongmubaby_qianghuo_01
+Opacity=atongmubaby_qianghuo_01

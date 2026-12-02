@@ -1,0 +1,878 @@
+fileFormatVersion: 2
+guid: 7606ad656af7432720c63d2f62ad059f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 17445779691303732
+    second: Dongtaitouxiang2_wuji_00
+  - first:
+      213: 4403569060094488
+    second: Dongtaitouxiang2_wuji_01
+  - first:
+      213: 61511234553717064
+    second: Dongtaitouxiang2_wuji_02
+  - first:
+      213: 20360466696890922
+    second: Dongtaitouxiang2_wuji_03
+  - first:
+      213: 9129687768803909
+    second: Dongtaitouxiang2_wuji_04
+  - first:
+      213: 47376876590087763
+    second: Dongtaitouxiang2_wuji_05
+  - first:
+      213: 20202700561149984
+    second: Dongtaitouxiang2_wuji_06
+  - first:
+      213: 17377513171906065
+    second: Dongtaitouxiang2_wuji_07
+  - first:
+      213: 50659656229653454
+    second: Dongtaitouxiang2_wuji_08
+  - first:
+      213: 34904431529359601
+    second: Dongtaitouxiang2_wuji_09
+  - first:
+      213: 14586653827576189
+    second: Dongtaitouxiang2_wuji_10
+  - first:
+      213: 1430685297381202
+    second: Dongtaitouxiang2_wuji_11
+  - first:
+      213: 67396210146587593
+    second: Dongtaitouxiang2_wuji_12
+  - first:
+      213: 39032561248181084
+    second: Dongtaitouxiang2_wuji_13
+  - first:
+      213: 40554888284249693
+    second: Dongtaitouxiang2_wuji_14
+  - first:
+      213: 11229180039278577
+    second: Dongtaitouxiang2_wuji_15
+  - first:
+      213: 40437299636432036
+    second: Dongtaitouxiang2_wuji_16
+  - first:
+      213: 50904095900605002
+    second: Dongtaitouxiang2_wuji_17
+  - first:
+      213: 20060771082603456
+    second: Dongtaitouxiang2_wuji_18
+  - first:
+      213: 59236080229714226
+    second: Dongtaitouxiang2_wuji_19
+  - first:
+      213: 61945594767595662
+    second: Dongtaitouxiang2_wuji_20
+  - first:
+      213: 18964865424123368
+    second: Dongtaitouxiang2_wuji_21
+  - first:
+      213: 57343769931554536
+    second: Dongtaitouxiang2_wuji_22
+  - first:
+      213: 19040233219806903
+    second: Dongtaitouxiang2_wuji_23
+  - first:
+      213: 10296156552647872
+    second: Dongtaitouxiang2_wuji_24
+  - first:
+      213: 21977020521780974
+    second: Dongtaitouxiang2_wuji_25
+  - first:
+      213: 65513729518572693
+    second: Dongtaitouxiang2_wuji_26
+  - first:
+      213: 51350932791163808
+    second: Dongtaitouxiang2_wuji_27
+  - first:
+      213: 48311111237850341
+    second: Dongtaitouxiang2_wuji_28
+  - first:
+      213: 70887937619594724
+    second: Dongtaitouxiang2_wuji_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  doesMipmapHaveCorrectPhysicalSize: 1
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 646e64f29703d9995d650610064f2579
+      internalID: 17445779691303732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_01
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105f53dce38c59e68a07ad63adb6c6b0
+      internalID: 4403569060094488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_02
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c164798b8d3dc7aa14b8d3245429e436
+      internalID: 61511234553717064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_03
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5464cb2d4f75348ffb60a9d567b51777
+      internalID: 20360466696890922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_04
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f3e88157e061a053c63359a3522135c
+      internalID: 9129687768803909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_05
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9fb9ed91785df8d5dfcab68e211d9df
+      internalID: 47376876590087763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_06
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bfc74e002b1d6fc185e57c9f8f26f54
+      internalID: 20202700561149984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_07
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e391939c3c0894309fa53a0fde14a92
+      internalID: 17377513171906065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_08
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acd6ce500b0e200674ace6a4ee474cf2
+      internalID: 50659656229653454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_09
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f18a923a244f65291a5d4e832f857ab0
+      internalID: 34904431529359601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95ad239394a8a8b35a72af6642dc3cba
+      internalID: 14586653827576189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_11
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c44d886fcb423c7e147daee951e399
+      internalID: 1430685297381202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_12
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ff24c3748ae76a99fb46a9ffd23109
+      internalID: 67396210146587593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_13
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0701d4491916d957fd45aa98b130a8f
+      internalID: 39032561248181084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_14
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e06791eb36b3f87a4b53366a8fc783
+      internalID: 40554888284249693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_15
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67158a109c468369479d8e112d2985b3
+      internalID: 11229180039278577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_16
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf52d681f568eb2136ba3cba63f9d2e
+      internalID: 40437299636432036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_17
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f950a6e31bd31c37d381d7af16b6412
+      internalID: 50904095900605002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_18
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b85fd1971d80071a47708407d903d29
+      internalID: 20060771082603456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_19
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4b3a2f20d114e1d8490dc9b1a14abb2
+      internalID: 59236080229714226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4d4ade5043d705c30adc755a8056107
+      internalID: 61945594767595662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_21
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8baf6536c3a75d75fef3fad3793550
+      internalID: 18964865424123368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_22
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c2bf71c837da658cf8c588020f4f5c
+      internalID: 57343769931554536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_23
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f73d010540ff287228243716a926af
+      internalID: 19040233219806903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_24
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c58f762372615fd9a2c9722f86f789b9
+      internalID: 10296156552647872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_25
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 068ba6ab85891033a88051fc841be8b2
+      internalID: 21977020521780974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_26
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060d4fdbff3213466d5bac1c23815747
+      internalID: 65513729518572693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_27
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f3627b3060eaada30b4e6cf88070b8
+      internalID: 51350932791163808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_28
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74906f69a1c020e1f1f20a70b01e8479
+      internalID: 48311111237850341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang2_wuji_29
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e877a1798d92dac056ab4733cf343a7
+      internalID: 70887937619594724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ab402edebe7b3172bb7101bec9270ecf
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dongtaitouxiang2_wuji_00: 17445779691303732
+      Dongtaitouxiang2_wuji_01: 4403569060094488
+      Dongtaitouxiang2_wuji_02: 61511234553717064
+      Dongtaitouxiang2_wuji_03: 20360466696890922
+      Dongtaitouxiang2_wuji_04: 9129687768803909
+      Dongtaitouxiang2_wuji_05: 47376876590087763
+      Dongtaitouxiang2_wuji_06: 20202700561149984
+      Dongtaitouxiang2_wuji_07: 17377513171906065
+      Dongtaitouxiang2_wuji_08: 50659656229653454
+      Dongtaitouxiang2_wuji_09: 34904431529359601
+      Dongtaitouxiang2_wuji_10: 14586653827576189
+      Dongtaitouxiang2_wuji_11: 1430685297381202
+      Dongtaitouxiang2_wuji_12: 67396210146587593
+      Dongtaitouxiang2_wuji_13: 39032561248181084
+      Dongtaitouxiang2_wuji_14: 40554888284249693
+      Dongtaitouxiang2_wuji_15: 11229180039278577
+      Dongtaitouxiang2_wuji_16: 40437299636432036
+      Dongtaitouxiang2_wuji_17: 50904095900605002
+      Dongtaitouxiang2_wuji_18: 20060771082603456
+      Dongtaitouxiang2_wuji_19: 59236080229714226
+      Dongtaitouxiang2_wuji_20: 61945594767595662
+      Dongtaitouxiang2_wuji_21: 18964865424123368
+      Dongtaitouxiang2_wuji_22: 57343769931554536
+      Dongtaitouxiang2_wuji_23: 19040233219806903
+      Dongtaitouxiang2_wuji_24: 10296156552647872
+      Dongtaitouxiang2_wuji_25: 21977020521780974
+      Dongtaitouxiang2_wuji_26: 65513729518572693
+      Dongtaitouxiang2_wuji_27: 51350932791163808
+      Dongtaitouxiang2_wuji_28: 48311111237850341
+      Dongtaitouxiang2_wuji_29: 70887937619594724
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

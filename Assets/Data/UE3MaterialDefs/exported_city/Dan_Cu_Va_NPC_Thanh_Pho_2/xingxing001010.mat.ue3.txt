@@ -1,0 +1,2 @@
+Diffuse=katongyanwu001
+Opacity=katongyanwu001

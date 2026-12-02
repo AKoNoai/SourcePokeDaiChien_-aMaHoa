@@ -1,0 +1,2 @@
+Diffuse=Darkblue
+Opacity=T_FX_leimingxiagu_a

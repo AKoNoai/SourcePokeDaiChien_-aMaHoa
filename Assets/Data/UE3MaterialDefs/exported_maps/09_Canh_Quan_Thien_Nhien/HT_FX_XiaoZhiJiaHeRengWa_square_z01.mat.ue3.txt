@@ -1,0 +1,2 @@
+Diffuse=jiaherenwa_square01
+Opacity=jiaherenwa_square01

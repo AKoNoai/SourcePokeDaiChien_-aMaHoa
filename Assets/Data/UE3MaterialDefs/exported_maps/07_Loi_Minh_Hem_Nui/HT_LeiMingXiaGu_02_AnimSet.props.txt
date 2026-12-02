@@ -1,0 +1,28 @@
+bAnimRotationOnly = false
+TrackBoneNames[12] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = boen000
+    TrackBoneNames[2] = boen009
+    TrackBoneNames[3] = boen010
+    TrackBoneNames[4] = boen011
+    TrackBoneNames[5] = boen007
+    TrackBoneNames[6] = boen008
+    TrackBoneNames[7] = boen006
+    TrackBoneNames[8] = boen002
+    TrackBoneNames[9] = boen003
+    TrackBoneNames[10] = boen004
+    TrackBoneNames[11] = boen005
+}
+Sequences[1] =
+{
+    Sequences[0] = AnimSequence'HT_LeiMingXiaGu.AnimSet.HT_LeiMingXiaGu_02_AnimSet.AnimSequence_1'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_LeiMingXiaGu.Mesh.HT_LeiMingXiaGu_02
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

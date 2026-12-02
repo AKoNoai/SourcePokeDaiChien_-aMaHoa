@@ -1,0 +1,166 @@
+{
+  "avatars": [
+    {
+      "name": "Dongtaitouxiang1_gaiouka",
+      "sheetPath": "Assets/UI/Avatars_Animated/SpriteSheets/Dongtaitouxiang1_gaiouka_sheet.png",
+      "sheetGuid": "88f036240190a6d04f48fca167468de5",
+      "frameCount": 30,
+      "frameWidth": 200,
+      "frameHeight": 200,
+      "fps": 12.5
+    },
+    {
+      "name": "Dongtaitouxiang1_guladuo",
+      "sheetPath": "Assets/UI/Avatars_Animated/SpriteSheets/Dongtaitouxiang1_guladuo_sheet.png",
+      "sheetGuid": "93460a1f6e201c1a1ce36dd862498ba2",
+      "frameCount": 32,
+      "frameWidth": 200,
+      "frameHeight": 200,
+      "fps": 12.5
+    },
+    {
+      "name": "Dongtaitouxiang2_dun",
+      "sheetPath": "Assets/UI/Avatars_Animated/SpriteSheets/Dongtaitouxiang2_dun_sheet.png",
+      "sheetGuid": "9bc0dc1a9469c08ae66c65777ae79d13",
+      "frameCount": 30,
+      "frameWidth": 200,
+      "frameHeight": 200,
+      "fps": 12.5
+    },
+    {
+      "name": "Dongtaitouxiang2_jian",
+      "sheetPath": "Assets/UI/Avatars_Animated/SpriteSheets/Dongtaitouxiang2_jian_sheet.png",
+      "sheetGuid": "9561efb3e976fceb8614196f5f62f647",
+      "frameCount": 30,
+      "frameWidth": 200,
+      "frameHeight": 200,
+      "fps": 12.5
+    },
+    {
+      "name": "Dongtaitouxiang2_wuji",
+      "sheetPath": "Assets/UI/Avatars_Animated/SpriteSheets/Dongtaitouxiang2_wuji_sheet.png",
+      "sheetGuid": "7606ad656af7432720c63d2f62ad059f",
+      "frameCount": 30,
+      "frameWidth": 200,
+      "frameHeight": 200,
+      "fps": 12.5
+    },
+    {
+      "name": "Dongtaitouxiang3_jng",
+      "sheetPath": "Assets/UI/Avatars_Animated/SpriteSheets/Dongtaitouxiang3_jng_sheet.png",
+      "sheetGuid": "681c67fc505f063e9d5a7cacd4831286",
+      "frameCount": 30,
+      "frameWidth": 200,
+      "frameHeight": 200,
+      "fps": 12.5
+    },
+    {
+      "name": "Dongtaitouxiang3_mwzz",
+      "sheetPath": "Assets/UI/Avatars_Animated/SpriteSheets/Dongtaitouxiang3_mwzz_sheet.png",
+      "sheetGuid": "c7b7ae2d66d2b9d06a047fb817d9d89b",
+      "frameCount": 30,
+      "frameWidth": 200,
+      "frameHeight": 200,
+      "fps": 12.5
+    },
+    {
+      "name": "Dongtaitouxiang3_xhl",
+      "sheetPath": "Assets/UI/Avatars_Animated/SpriteSheets/Dongtaitouxiang3_xhl_sheet.png",
+      "sheetGuid": "2c89026d33f0160b5a5705249a28f1cf",
+      "frameCount": 30,
+      "frameWidth": 200,
+      "frameHeight": 200,
+      "fps": 12.5
+    },
+    {
+      "name": "Dongtaitouxiang4_pikaqiu",
+      "sheetPath": "Assets/UI/Avatars_Animated/SpriteSheets/Dongtaitouxiang4_pikaqiu_sheet.png",
+      "sheetGuid": "3df2e4b834b1055c8ead016faf629562",
+      "frameCount": 30,
+      "frameWidth": 200,
+      "frameHeight": 200,
+      "fps": 12.5
+    },
+    {
+      "name": "Dongtaitouxiang4_zhucl",
+      "sheetPath": "Assets/UI/Avatars_Animated/SpriteSheets/Dongtaitouxiang4_zhucl_sheet.png",
+      "sheetGuid": "0c31b24f5564104e086ecc893bdea118",
+      "frameCount": 30,
+      "frameWidth": 200,
+      "frameHeight": 200,
+      "fps": 12.5
+    },
+    {
+      "name": "Dongtaitouxiang5_zhuzl",
+      "sheetPath": "Assets/UI/Avatars_Animated/SpriteSheets/Dongtaitouxiang5_zhuzl_sheet.png",
+      "sheetGuid": "1c50fdf25b1b091eb60e342f220af6d0",
+      "frameCount": 30,
+      "frameWidth": 200,
+      "frameHeight": 200,
+      "fps": 12.5
+    },
+    {
+      "name": "Dongtaitouxiang5_zicl",
+      "sheetPath": "Assets/UI/Avatars_Animated/SpriteSheets/Dongtaitouxiang5_zicl_sheet.png",
+      "sheetGuid": "86203b219ae2ac62d453429846cd03d1",
+      "frameCount": 30,
+      "frameWidth": 200,
+      "frameHeight": 200,
+      "fps": 12.5
+    },
+    {
+      "name": "Dongtaitouxiang5_zizl",
+      "sheetPath": "Assets/UI/Avatars_Animated/SpriteSheets/Dongtaitouxiang5_zizl_sheet.png",
+      "sheetGuid": "2189e89110d6cf45adbe7d571774d1d4",
+      "frameCount": 30,
+      "frameWidth": 200,
+      "frameHeight": 200,
+      "fps": 12.5
+    },
+    {
+      "name": "Dongtaitouxiang_dzt",
+      "sheetPath": "Assets/UI/Avatars_Animated/SpriteSheets/Dongtaitouxiang_dzt_sheet.png",
+      "sheetGuid": "957dce30c38ca9a9383fc4dbdb1712fb",
+      "frameCount": 20,
+      "frameWidth": 256,
+      "frameHeight": 128,
+      "fps": 12.5
+    },
+    {
+      "name": "Dongtaitouxiang_JiJuHuaAnNiu",
+      "sheetPath": "Assets/UI/Avatars_Animated/SpriteSheets/Dongtaitouxiang_JiJuHuaAnNiu_sheet.png",
+      "sheetGuid": "e21ff7106f7a5fe7eb3a5cfac02f3333",
+      "frameCount": 13,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12.5
+    },
+    {
+      "name": "Dongtaitouxiang_skill",
+      "sheetPath": "Assets/UI/Avatars_Animated/SpriteSheets/Dongtaitouxiang_skill_sheet.png",
+      "sheetGuid": "59f445efb7adb5e0a3e9eb96330a41dd",
+      "frameCount": 10,
+      "frameWidth": 150,
+      "frameHeight": 150,
+      "fps": 12.5
+    },
+    {
+      "name": "Dongtaitouxiang_suoluoyake",
+      "sheetPath": "Assets/UI/Avatars_Animated/SpriteSheets/Dongtaitouxiang_suoluoyake_sheet.png",
+      "sheetGuid": "64d3b52783c65651883d087502705306",
+      "frameCount": 20,
+      "frameWidth": 200,
+      "frameHeight": 200,
+      "fps": 12.5
+    },
+    {
+      "name": "Dongtaitouxiang_yandi",
+      "sheetPath": "Assets/UI/Avatars_Animated/SpriteSheets/Dongtaitouxiang_yandi_sheet.png",
+      "sheetGuid": "3375fc55eb183cc5fb74f7f5d5e1a6c1",
+      "frameCount": 20,
+      "frameWidth": 200,
+      "frameHeight": 200,
+      "fps": 12.5
+    }
+  ]
+}

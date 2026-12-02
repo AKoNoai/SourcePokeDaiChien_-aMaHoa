@@ -1,0 +1,2 @@
+Diffuse=02
+Opacity=02

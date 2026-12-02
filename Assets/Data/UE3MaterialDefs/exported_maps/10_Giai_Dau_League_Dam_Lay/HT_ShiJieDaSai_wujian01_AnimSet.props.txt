@@ -1,0 +1,14 @@
+bAnimRotationOnly = true
+TrackBoneNames[1] = { b_Root }
+Sequences[1] =
+{
+    Sequences[0] = AnimSequence'ht_shijiedasai.AnimSet.HT_ShiJieDaSai_wujian01_AnimSet.AnimSequence_0'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_ShiJieDaSai.Mesh.HT_ShiJieDaSai_wujian01
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

@@ -1,0 +1,2 @@
+Diffuse=megabanjila_light_z01
+Opacity=megabanjila_light_z01

@@ -1,0 +1,2 @@
+Diffuse=T_HT_M_YuanChuangJiGeErDe50_TengMan_Flash
+Opacity=T_HT_M_YuanChuangJiGeErDe50_TengMan_Mask

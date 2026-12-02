@@ -1,0 +1,2 @@
+Diffuse=HT_FX_NaiKeLuoZiMa_shandian_01
+Opacity=HT_FX_NaiKeLuoZiMa_shandian_01

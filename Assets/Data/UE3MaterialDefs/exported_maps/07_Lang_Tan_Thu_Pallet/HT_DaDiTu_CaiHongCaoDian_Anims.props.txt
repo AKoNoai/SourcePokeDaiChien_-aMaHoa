@@ -1,0 +1,24 @@
+bAnimRotationOnly = false
+TrackBoneNames[8] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_Caihongcaodian_00
+    TrackBoneNames[2] = b_Caihongcaodian_03
+    TrackBoneNames[3] = b_Caihongcaodian_04
+    TrackBoneNames[4] = b_Caihongcaodian_05
+    TrackBoneNames[5] = b_Caihongcaodian_06
+    TrackBoneNames[6] = b_Caihongcaodian_01
+    TrackBoneNames[7] = b_Caihongcaodian_02
+}
+Sequences[1] =
+{
+    Sequences[0] = AnimSequence'HT_DaDiTu.AnimSet.HT_DaDiTu_CaiHongCaoDian_Anims.AnimSequence_0'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_DaDiTu.AnimSet.HT_DaDiTu_CaiHongCaoDian
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

@@ -1,0 +1,2 @@
+Diffuse=baolilong_ring_z01
+Opacity=baolilong_ring_z01

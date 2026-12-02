@@ -1,0 +1,2 @@
+Diffuse=TE_Zd_Miwusenlin_Zhiwu
+Opacity=TE_Zd_Miwusenlin_Zhiwu_Alpha

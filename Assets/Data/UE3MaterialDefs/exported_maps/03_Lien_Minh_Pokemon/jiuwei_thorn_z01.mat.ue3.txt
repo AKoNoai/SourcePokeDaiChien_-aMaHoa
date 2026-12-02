@@ -1,0 +1,2 @@
+Diffuse=jiuwei_thorn_z01
+Opacity=jiuwei_thorn_z01

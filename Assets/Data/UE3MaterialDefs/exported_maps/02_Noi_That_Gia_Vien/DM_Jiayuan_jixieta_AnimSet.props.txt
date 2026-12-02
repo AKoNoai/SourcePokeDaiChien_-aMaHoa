@@ -1,0 +1,31 @@
+bAnimRotationOnly = false
+TrackBoneNames[15] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_ChiLun01
+    TrackBoneNames[2] = b_ChiLun02
+    TrackBoneNames[3] = b_ChiLun03
+    TrackBoneNames[4] = b_ChiLun04
+    TrackBoneNames[5] = b_ChiLun05
+    TrackBoneNames[6] = b_ChiLun06
+    TrackBoneNames[7] = b_ChiLunB
+    TrackBoneNames[8] = b_ChiLunF
+    TrackBoneNames[9] = b_ChiLunL
+    TrackBoneNames[10] = b_ChiLunR
+    TrackBoneNames[11] = b_Light01
+    TrackBoneNames[12] = b_Light02
+    TrackBoneNames[13] = b_Light03
+    TrackBoneNames[14] = b_Light04
+}
+Sequences[1] =
+{
+    Sequences[0] = AnimSequence'DM_DaoYu.AnimSet.DM_Jiayuan_jixieta_AnimSet.AnimSequence_2'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = DM_DaoYu.Mesh.DM_Jiayuan_jixieta
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

@@ -1,0 +1,2 @@
+Diffuse=yanwu_04
+Opacity=Ef_halo024_N

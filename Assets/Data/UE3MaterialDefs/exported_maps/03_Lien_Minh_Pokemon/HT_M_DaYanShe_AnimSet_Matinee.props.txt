@@ -1,0 +1,44 @@
+bAnimRotationOnly = false
+TrackBoneNames[17] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_Pelvis
+    TrackBoneNames[2] = b_Spine00
+    TrackBoneNames[3] = b_Spine01
+    TrackBoneNames[4] = b_Spine02
+    TrackBoneNames[5] = b_Spine03
+    TrackBoneNames[6] = b_Spine04
+    TrackBoneNames[7] = b_Head
+    TrackBoneNames[8] = b_ZuiBa
+    TrackBoneNames[9] = b_WeiBa00
+    TrackBoneNames[10] = b_WeiBa01
+    TrackBoneNames[11] = b_WeiBa02
+    TrackBoneNames[12] = b_WeiBa03
+    TrackBoneNames[13] = b_WeiBa04
+    TrackBoneNames[14] = b_WeiBa05
+    TrackBoneNames[15] = b_WeiBa06
+    TrackBoneNames[16] = b_WeiBa07
+}
+Sequences[12] =
+{
+    Sequences[0] = AnimSequence'HT_M_DaYanShe.AnimSet.HT_M_DaYanShe_AnimSet_Matinee.AnimSequence_1'
+    Sequences[1] = AnimSequence'HT_M_DaYanShe.AnimSet.HT_M_DaYanShe_AnimSet_Matinee.AnimSequence_2'
+    Sequences[2] = AnimSequence'HT_M_DaYanShe.AnimSet.HT_M_DaYanShe_AnimSet_Matinee.AnimSequence_3'
+    Sequences[3] = AnimSequence'HT_M_DaYanShe.AnimSet.HT_M_DaYanShe_AnimSet_Matinee.AnimSequence_4'
+    Sequences[4] = AnimSequence'HT_M_DaYanShe.AnimSet.HT_M_DaYanShe_AnimSet_Matinee.AnimSequence_5'
+    Sequences[5] = AnimSequence'HT_M_DaYanShe.AnimSet.HT_M_DaYanShe_AnimSet_Matinee.AnimSequence_6'
+    Sequences[6] = AnimSequence'HT_M_DaYanShe.AnimSet.HT_M_DaYanShe_AnimSet_Matinee.AnimSequence_7'
+    Sequences[7] = AnimSequence'HT_M_DaYanShe.AnimSet.HT_M_DaYanShe_AnimSet_Matinee.AnimSequence_8'
+    Sequences[8] = AnimSequence'HT_M_DaYanShe.AnimSet.HT_M_DaYanShe_AnimSet_Matinee.AnimSequence_9'
+    Sequences[9] = AnimSequence'HT_M_DaYanShe.AnimSet.HT_M_DaYanShe_AnimSet_Matinee.AnimSequence_10'
+    Sequences[10] = AnimSequence'HT_M_DaYanShe.AnimSet.HT_M_DaYanShe_AnimSet_Matinee.AnimSequence_11'
+    Sequences[11] = AnimSequence'HT_M_DaYanShe.AnimSet.HT_M_DaYanShe_AnimSet_Matinee.AnimSequence_12'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_M_DaYanShe.Mesh.HT_M_DaYanShe
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

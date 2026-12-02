@@ -1,0 +1,2 @@
+Diffuse=Ef_Ring_020_N
+Opacity=Ef_Ring_020_N

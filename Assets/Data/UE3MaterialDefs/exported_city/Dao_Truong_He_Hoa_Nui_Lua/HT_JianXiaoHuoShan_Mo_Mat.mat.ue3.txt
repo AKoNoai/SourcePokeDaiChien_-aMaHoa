@@ -1,0 +1,2 @@
+Diffuse=TE_JianXiaoHuoShan_Mo
+Opacity=TE_JianXiaoHuoShan_Mo_Alpha

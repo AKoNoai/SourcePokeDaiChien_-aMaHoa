@@ -1,0 +1,42 @@
+LODInfo[1] =
+{
+    LODInfo[0] =
+    {
+        DisplayFactor = 0
+        LODHysteresis = 0.02
+        LODMaterialMap[0] = {}
+        bEnableShadowCasting[3] = { true, true, true }
+        BonesToRemove[0] = {}
+        BonesToPrioritize[0] = {}
+        SourceImportFilename = ""
+    }
+}
+Sockets[2] =
+{
+    Sockets[0] =
+    {
+        SocketName = SK_01
+        BoneName = b_Root
+        RelativeLocation = { X=0, Y=0, Z=0 }
+        RelativeRotation = { Yaw=0, Pitch=0, Roll=0 }
+        RelativeScale = { X=1, Y=1, Z=1 }
+    }
+    Sockets[1] =
+    {
+        SocketName = sign
+        BoneName = b_Root
+        RelativeLocation = { X=0, Y=0, Z=274.5 }
+        RelativeRotation = { Yaw=16384, Pitch=0, Roll=0 }
+        RelativeScale = { X=1, Y=1, Z=1 }
+    }
+}
+bHasVertexColors = true
+EnableTwistBoneFixers = true
+EnableClavicleFixer = true
+Skeleton = None
+Materials[3] =
+{
+    Materials[0] = MaterialInstanceConstant'ht_shijiedasai.Material.HT_LeagueMatch_Hard_jinglingqiu_Mat'
+    Materials[1] = MaterialInstanceConstant'ht_shijiedasai.Material.HT_LeagueMatch_Hard_jinglingqiu04_Mat'
+    Materials[2] = MaterialInstanceConstant'ht_shijiedasai.Material.HT_LeagueMatch_Hard_YuanPan02_Mat'
+}

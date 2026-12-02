@@ -1,0 +1,5 @@
+{
+  "channel": "gw",
+  "base_url": "https://sdkapi.sdkapi.hcsdk3ds.com",
+  "log_url": "https://log.sdkapi.hcsdk3ds.com"
+}

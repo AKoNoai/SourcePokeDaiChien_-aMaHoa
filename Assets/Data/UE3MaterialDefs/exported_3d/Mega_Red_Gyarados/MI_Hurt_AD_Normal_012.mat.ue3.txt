@@ -1,0 +1,2 @@
+Diffuse=T_fx_shui_001
+Opacity=T_fx_shui_001

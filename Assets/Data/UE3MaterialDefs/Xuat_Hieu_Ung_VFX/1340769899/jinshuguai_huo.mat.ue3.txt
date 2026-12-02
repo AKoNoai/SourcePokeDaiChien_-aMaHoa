@@ -1,0 +1,2 @@
+Diffuse=huoyan_01
+Opacity=01010101010111

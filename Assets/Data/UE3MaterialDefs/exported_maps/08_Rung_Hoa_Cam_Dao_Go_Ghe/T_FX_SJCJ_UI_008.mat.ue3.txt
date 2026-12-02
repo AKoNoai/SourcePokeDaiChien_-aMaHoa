@@ -1,0 +1,2 @@
+Diffuse=T_FX_SJCJ_UI_06
+Opacity=T_FX_SJCJ_UI_06

@@ -1,0 +1,2 @@
+Diffuse=003
+Opacity=003

@@ -1,0 +1,22 @@
+bAnimRotationOnly = false
+TrackBoneNames[6] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_mingyunqiuling_01
+    TrackBoneNames[2] = b_mingyunqiuling_02
+    TrackBoneNames[3] = b_mingyunqiuling_03
+    TrackBoneNames[4] = b_mingyunqiuling_04
+    TrackBoneNames[5] = b_mingyunqiuling_05
+}
+Sequences[1] =
+{
+    Sequences[0] = AnimSequence'HT_DaDiTu.AnimSet.HT_DaDiTu_MingYunQiuLing_Anims.AnimSequence_1'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_DaDiTu.AnimSet.HT_DaDiTu_MingYunQiuLing
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

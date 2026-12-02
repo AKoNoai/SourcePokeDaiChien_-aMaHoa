@@ -1,0 +1,2 @@
+Diffuse=DIANQIU
+Opacity=xiaoguangyun_diandian

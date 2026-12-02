@@ -1,0 +1,20 @@
+bAnimRotationOnly = false
+TrackBoneNames[4] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_zhucheng_npc_01
+    TrackBoneNames[2] = b_zhucheng_npc_02
+    TrackBoneNames[3] = b_zhucheng_npc_03
+}
+Sequences[1] =
+{
+    Sequences[0] = AnimSequence'HT_CJ_ZhuCheng.Mesh.HT_CJ_ZhuCheng_NPC01_Anims.AnimSequence_2'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_CJ_ZhuCheng.Mesh.HT_CJ_ZhuCheng_NPC01
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

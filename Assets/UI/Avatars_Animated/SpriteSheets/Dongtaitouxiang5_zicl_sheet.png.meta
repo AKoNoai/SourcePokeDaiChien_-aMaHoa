@@ -1,0 +1,878 @@
+fileFormatVersion: 2
+guid: 86203b219ae2ac62d453429846cd03d1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 27367043352266300
+    second: Dongtaitouxiang5_zicl_00
+  - first:
+      213: 39202503185809748
+    second: Dongtaitouxiang5_zicl_01
+  - first:
+      213: 31034687793648928
+    second: Dongtaitouxiang5_zicl_02
+  - first:
+      213: 11419954701384574
+    second: Dongtaitouxiang5_zicl_03
+  - first:
+      213: 50919541652115916
+    second: Dongtaitouxiang5_zicl_04
+  - first:
+      213: 68053473378568320
+    second: Dongtaitouxiang5_zicl_05
+  - first:
+      213: 71315920305725238
+    second: Dongtaitouxiang5_zicl_06
+  - first:
+      213: 21237197886721584
+    second: Dongtaitouxiang5_zicl_07
+  - first:
+      213: 52014761734046533
+    second: Dongtaitouxiang5_zicl_08
+  - first:
+      213: 62807099202522262
+    second: Dongtaitouxiang5_zicl_09
+  - first:
+      213: 26841125784668223
+    second: Dongtaitouxiang5_zicl_10
+  - first:
+      213: 56572680139252276
+    second: Dongtaitouxiang5_zicl_11
+  - first:
+      213: 65746371269795568
+    second: Dongtaitouxiang5_zicl_12
+  - first:
+      213: 226805128060931
+    second: Dongtaitouxiang5_zicl_13
+  - first:
+      213: 25903882066040258
+    second: Dongtaitouxiang5_zicl_14
+  - first:
+      213: 55950540265913340
+    second: Dongtaitouxiang5_zicl_15
+  - first:
+      213: 47833844763880989
+    second: Dongtaitouxiang5_zicl_16
+  - first:
+      213: 46713723741451142
+    second: Dongtaitouxiang5_zicl_17
+  - first:
+      213: 64488549568870541
+    second: Dongtaitouxiang5_zicl_18
+  - first:
+      213: 57970041067875112
+    second: Dongtaitouxiang5_zicl_19
+  - first:
+      213: 57301067923257852
+    second: Dongtaitouxiang5_zicl_20
+  - first:
+      213: 5635438004225889
+    second: Dongtaitouxiang5_zicl_21
+  - first:
+      213: 32448414464424602
+    second: Dongtaitouxiang5_zicl_22
+  - first:
+      213: 40644759981980772
+    second: Dongtaitouxiang5_zicl_23
+  - first:
+      213: 50099937999608245
+    second: Dongtaitouxiang5_zicl_24
+  - first:
+      213: 42702512782865512
+    second: Dongtaitouxiang5_zicl_25
+  - first:
+      213: 11210081937803390
+    second: Dongtaitouxiang5_zicl_26
+  - first:
+      213: 32863626836333342
+    second: Dongtaitouxiang5_zicl_27
+  - first:
+      213: 3071911884281740
+    second: Dongtaitouxiang5_zicl_28
+  - first:
+      213: 17366539880342048
+    second: Dongtaitouxiang5_zicl_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  doesMipmapHaveCorrectPhysicalSize: 1
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c478df7cb1342f377494968564227c1e
+      internalID: 27367043352266300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_01
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd1042ff99cbcc5e23e2d61a55c095b
+      internalID: 39202503185809748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_02
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7712417752e8492de8892d99d9ea26e4
+      internalID: 31034687793648928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_03
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e52ecb85ae94ebf09281f718e8844b8
+      internalID: 11419954701384574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_04
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ac56d2fafe4bb7f38db6a84deb55bf
+      internalID: 50919541652115916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_05
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 218af93a9c5abc3afb1745a7fb238f12
+      internalID: 68053473378568320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_06
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fcdfe5b056cf22d5c11034e6126f931
+      internalID: 71315920305725238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_07
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76a0b1bc602e7582347aa0f8a1a48e20
+      internalID: 21237197886721584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_08
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d31199fa24b6e2c7a06196b85a7693
+      internalID: 52014761734046533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_09
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f6f1c93cb28b5df13bded7a36820ba
+      internalID: 62807099202522262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f113293f7113a41360368c95e42bdf
+      internalID: 26841125784668223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_11
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca44f1699af78d4c54b43cdfb97ada9c
+      internalID: 56572680139252276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_12
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616225a9df2422d92c5e557916327d79
+      internalID: 65746371269795568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_13
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e77fab6cfb7d3b91c7a2c48a86fca706
+      internalID: 226805128060931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_14
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3155a4f1689551c7ebf0eb38324ac492
+      internalID: 25903882066040258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_15
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 977e336a7454b834e51ce56dc48c18d5
+      internalID: 55950540265913340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_16
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd5a25d7f29f2a8e5502fff7165db647
+      internalID: 47833844763880989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_17
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dcb2664194990645f55999b268c6091
+      internalID: 46713723741451142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_18
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa91c24dc7abe7708de158b677b18871
+      internalID: 64488549568870541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_19
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7957047644c554940cd6d6546c99849c
+      internalID: 57970041067875112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6cdd3dadea41fabff027cba0ca7388a
+      internalID: 57301067923257852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_21
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9db25817bdc612c97eeaa53142304f03
+      internalID: 5635438004225889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_22
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6779d09f6c578f364578b8eeb9dcc3ca
+      internalID: 32448414464424602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_23
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3616485f4653a4e6392602d1556e9cb
+      internalID: 40644759981980772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_24
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78969d60b3f54e069380a5d4b8c125ca
+      internalID: 50099937999608245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_25
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d6d69cfcc7e38ce4d06107508945ef
+      internalID: 42702512782865512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_26
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c56486dad33a368a05a596b3b5dd65e
+      internalID: 11210081937803390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_27
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92feb9fa8a576a7b17b4a2b811313107
+      internalID: 32863626836333342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_28
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ab2f93c6ef88ca5443edb5174e8518
+      internalID: 3071911884281740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang5_zicl_29
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3f3fd73f8641c381ebe7c24f2812a46
+      internalID: 17366539880342048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 474bd72d660965beab5f0928ffac957e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dongtaitouxiang5_zicl_00: 27367043352266300
+      Dongtaitouxiang5_zicl_01: 39202503185809748
+      Dongtaitouxiang5_zicl_02: 31034687793648928
+      Dongtaitouxiang5_zicl_03: 11419954701384574
+      Dongtaitouxiang5_zicl_04: 50919541652115916
+      Dongtaitouxiang5_zicl_05: 68053473378568320
+      Dongtaitouxiang5_zicl_06: 71315920305725238
+      Dongtaitouxiang5_zicl_07: 21237197886721584
+      Dongtaitouxiang5_zicl_08: 52014761734046533
+      Dongtaitouxiang5_zicl_09: 62807099202522262
+      Dongtaitouxiang5_zicl_10: 26841125784668223
+      Dongtaitouxiang5_zicl_11: 56572680139252276
+      Dongtaitouxiang5_zicl_12: 65746371269795568
+      Dongtaitouxiang5_zicl_13: 226805128060931
+      Dongtaitouxiang5_zicl_14: 25903882066040258
+      Dongtaitouxiang5_zicl_15: 55950540265913340
+      Dongtaitouxiang5_zicl_16: 47833844763880989
+      Dongtaitouxiang5_zicl_17: 46713723741451142
+      Dongtaitouxiang5_zicl_18: 64488549568870541
+      Dongtaitouxiang5_zicl_19: 57970041067875112
+      Dongtaitouxiang5_zicl_20: 57301067923257852
+      Dongtaitouxiang5_zicl_21: 5635438004225889
+      Dongtaitouxiang5_zicl_22: 32448414464424602
+      Dongtaitouxiang5_zicl_23: 40644759981980772
+      Dongtaitouxiang5_zicl_24: 50099937999608245
+      Dongtaitouxiang5_zicl_25: 42702512782865512
+      Dongtaitouxiang5_zicl_26: 11210081937803390
+      Dongtaitouxiang5_zicl_27: 32863626836333342
+      Dongtaitouxiang5_zicl_28: 3071911884281740
+      Dongtaitouxiang5_zicl_29: 17366539880342048
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

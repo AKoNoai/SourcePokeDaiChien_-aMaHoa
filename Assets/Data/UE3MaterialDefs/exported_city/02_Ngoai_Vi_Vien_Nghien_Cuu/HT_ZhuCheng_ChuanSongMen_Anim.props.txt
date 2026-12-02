@@ -1,0 +1,26 @@
+bAnimRotationOnly = false
+TrackBoneNames[10] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_ChuanSongMen_01
+    TrackBoneNames[2] = b_ChuanSongMen_07
+    TrackBoneNames[3] = b_ChuanSongMen_08
+    TrackBoneNames[4] = b_ChuanSongMen_02
+    TrackBoneNames[5] = b_ChuanSongMen_03
+    TrackBoneNames[6] = b_ChuanSongMen_04
+    TrackBoneNames[7] = b_ChuanSongMen_09
+    TrackBoneNames[8] = b_ChuanSongMen_05
+    TrackBoneNames[9] = b_ChuanSongMen_06
+}
+Sequences[1] =
+{
+    Sequences[0] = AnimSequence'HT_ZhuCheng.Anim.HT_ZhuCheng_ChuanSongMen_Anim.AnimSequence_2'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_ZhuCheng.Mesh.HT_ZhuCheng_ChuanSongMen
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

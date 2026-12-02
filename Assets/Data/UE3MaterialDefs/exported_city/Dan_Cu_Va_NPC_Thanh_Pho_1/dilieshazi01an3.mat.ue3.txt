@@ -1,0 +1,2 @@
+Diffuse=T_FX_Wenli_00700000
+Opacity=T_FX_Wenli_007_Mask

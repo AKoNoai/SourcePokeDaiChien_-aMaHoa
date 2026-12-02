@@ -1,0 +1,2 @@
+Diffuse=yagushou_ring02
+Opacity=yagushou_ring02

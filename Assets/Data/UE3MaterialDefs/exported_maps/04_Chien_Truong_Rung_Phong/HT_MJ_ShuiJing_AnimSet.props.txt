@@ -1,0 +1,21 @@
+bAnimRotationOnly = false
+TrackBoneNames[5] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_PiaoFu_01
+    TrackBoneNames[2] = b_PiaoFu_04
+    TrackBoneNames[3] = b_PiaoFu_02
+    TrackBoneNames[4] = b_PiaoFu_03
+}
+Sequences[1] =
+{
+    Sequences[0] = AnimSequence'HT_MiJing.AnimSet.HT_MJ_ShuiJing_AnimSet.AnimSequence_1'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_MiJing.Mesh.HT_MJ_ShuiJing
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

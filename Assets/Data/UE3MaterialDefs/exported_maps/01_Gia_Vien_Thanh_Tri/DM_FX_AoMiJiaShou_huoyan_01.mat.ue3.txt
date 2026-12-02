@@ -1,0 +1,2 @@
+Diffuse=aomiga_huoyan_01
+Opacity=aomiga_huoyan_01

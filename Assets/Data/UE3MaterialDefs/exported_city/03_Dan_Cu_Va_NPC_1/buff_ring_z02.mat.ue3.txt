@@ -1,0 +1,2 @@
+Diffuse=buff_ring_z02
+Opacity=buff_ring_z02

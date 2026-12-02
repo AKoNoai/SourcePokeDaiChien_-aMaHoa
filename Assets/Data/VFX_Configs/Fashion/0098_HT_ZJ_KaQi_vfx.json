@@ -1,0 +1,1 @@
+{"id": "0098_HT_ZJ_KaQi", "category": "Fashion", "textures": ["Assets/Effects/VFX_Textures/DecodedSkillVFX/vfx_tex_ad31ec7500fa.png"], "meshes": {}, "anims": {"Xiuxian_B": [{"t": 1.259, "ps": "kaqi", "sock": "Skill", "bone": "b_Root", "loc": [-27.29, 981.43, 133.5], "emitters": [{"type": "sprite", "tex": 0, "c": [1.0, 1.0, 1.0], "sub": [4, 4], "cnt": 1}]}]}}

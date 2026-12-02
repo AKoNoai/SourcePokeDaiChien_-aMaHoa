@@ -1,0 +1,2 @@
+Diffuse=T_FX_Light_006
+Opacity=T_FX_Light_006

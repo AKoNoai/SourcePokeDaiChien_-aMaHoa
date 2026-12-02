@@ -1,0 +1,14 @@
+bAnimRotationOnly = false
+TrackBoneNames[3] = { b_Root, b_fengche, b_House }
+Sequences[1] =
+{
+    Sequences[0] = AnimSequence'DM_DaoYu.AnimSet.DM_Jiayuan_Lansefengche_AnimSet.AnimSequence_0'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = DM_DaoYu.Mesh.DM_JiaYuan_LanSeFengChe
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

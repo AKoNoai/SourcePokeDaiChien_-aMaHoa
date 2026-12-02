@@ -1,0 +1,1 @@
+{"id": "0088_HT_ZJ_FoLaDaLi", "category": "Fashion", "textures": ["Assets/Effects/VFX_Textures/DecodedSkillVFX/vfx_tex_19ae2684f633.png"], "meshes": {}, "anims": {"Xiuxian_B": [{"t": 0.727, "ps": "HT_FX_FoLaDaLi_xiuxianB", "sock": "xiuxianB", "bone": "b_Root", "loc": [0.0, 36.65, 193.0], "emitters": [{"type": "sprite", "tex": 0, "c": [1.0, 1.0, 1.0], "sub": [1, 1], "cnt": 1}]}]}}

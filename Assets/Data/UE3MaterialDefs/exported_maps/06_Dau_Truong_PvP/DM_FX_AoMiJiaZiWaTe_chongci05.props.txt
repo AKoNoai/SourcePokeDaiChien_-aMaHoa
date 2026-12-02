@@ -1,0 +1,16 @@
+Parent = Material3'HT_FX.Material.M_FX_trans_2s'
+ScalarParameterValues[0] = {}
+TextureParameterValues[0] = {}
+VectorParameterValues[0] = {}
+BasePropertyOverrides = 
+StaticParameters = 
+RuntimeVirtualTextureParameterValues[0] = {}
+FontParameterValues[0] = {}
+FlattenedTexture = None
+MobileBaseTexture = Texture2D'DM_FX_FanZhangShiZiShou.Tex.changjing_ring03'
+MobileNormalTexture = None
+bUseMobileSpecular = false
+MobileSpecularPower = 16
+MobileSpecularMask = MSM_Constant (0)
+MobileMaskTexture = Texture2D'DM_FX_FanZhangShiZiShou.Tex.changjing_ring03'
+TextureStreamingData[0] = {}

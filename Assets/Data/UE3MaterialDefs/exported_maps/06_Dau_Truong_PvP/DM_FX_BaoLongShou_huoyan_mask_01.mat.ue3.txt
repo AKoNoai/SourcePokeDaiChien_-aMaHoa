@@ -1,0 +1,2 @@
+Diffuse=bai
+Opacity=yagushou_fire02

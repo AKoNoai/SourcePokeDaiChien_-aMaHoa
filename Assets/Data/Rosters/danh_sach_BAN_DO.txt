@@ -1,0 +1,167 @@
+================================================================================
+  POKEDAICHIEN - DANH SACH TOAN BO BAN DO, CHU THANH & CHIEN TRUONG 3D
+  Phuc hoi 100% mau sac texture ruc ro, giai ma toan bo cong trinh & dia hinh
+================================================================================
+
+
+########################################
+# CHU_THANH
+########################################
+
+[01_Trung_Tam_Chu_Thanh] Trung Tâm Chủ Thành (Center City)
+  - Goi goc UPK : 2788425833.upk
+  - So mo hinh  : 101 mo hinh 3D (.gltf) [Phuc hoi mau sac: 94]
+  - Textures    : 158 anh (.png)
+  - Mo ta       : Các tòa cao ốc, Đạo quán Băng/Cỏ/Điện/Lửa/Nước/Đất, Ga tàu, Cầu vượt, Đường phố chính
+  - Thu muc luu : C:\Users\Admin\Downloads\Pokedaichien\exported_city\01_Trung_Tam_Chu_Thanh
+
+[02_Ngoai_Vi_Vien_Nghien_Cuu] Ngoại Vi & Viện Nghiên Cứu (Research Lab)
+  - Goi goc UPK : 3757292458.upk
+  - So mo hinh  : 54 mo hinh 3D (.gltf) [Phuc hoi mau sac: 50]
+  - Textures    : 90 anh (.png)
+  - Mo ta       : Khu nhà ở dân cư, Viện nghiên cứu giáo sư, Phố xá ngoại vi, Bảng tin, Cây xanh
+  - Thu muc luu : C:\Users\Admin\Downloads\Pokedaichien\exported_city\02_Ngoai_Vi_Vien_Nghien_Cuu
+
+[03_Dan_Cu_Va_NPC_1] Dân Cư & Thương Nhân Thành Phố
+  - Goi goc UPK : 4060150713.upk
+  - So mo hinh  : 7 mo hinh 3D (.gltf) [Phuc hoi mau sac: 2]
+  - Textures    : 43 anh (.png)
+  - Mo ta       : NPC dân cư, chủ tiệm vật phẩm, người giao nhiệm vụ trong thành phố
+  - Thu muc luu : C:\Users\Admin\Downloads\Pokedaichien\exported_city\03_Dan_Cu_Va_NPC_1
+
+[04_Dan_Cu_Va_NPC_2] Huấn Luyện Viên & Cảnh Sát Thành Phố
+  - Goi goc UPK : 1770845037.upk
+  - So mo hinh  : 6 mo hinh 3D (.gltf) [Phuc hoi mau sac: 4]
+  - Textures    : 13 anh (.png)
+  - Mo ta       : Sĩ quan Jenny, các huấn luyện viên thách đấu, nhân vật cốt truyện
+  - Thu muc luu : C:\Users\Admin\Downloads\Pokedaichien\exported_city\04_Dan_Cu_Va_NPC_2
+
+
+########################################
+# DAI_BAN_DO_THE_GIOI
+########################################
+
+[01_Kien_Truc_Va_Cot_Moc_The_Gioi] Đại Bản Đồ Thế Giới - Kiến Trúc & Cột Mốc
+  - Goi goc UPK : 3046030216.upk
+  - So mo hinh  : 67 mo hinh 3D (.gltf) [Phuc hoi mau sac: 61]
+  - Textures    : 57 anh (.png)
+  - Mo ta       : Hệ thống công trình kiến trúc kết nối giữa các vùng đất, cột mốc địa lý, tuyến đường liên khu
+  - Thu muc luu : C:\Users\Admin\Downloads\Pokedaichien\exported_maps\01_Kien_Truc_Va_Cot_Moc_The_Gioi
+
+[02_Dia_Hinh_Lien_Luc_Dia] Đại Bản Đồ Thế Giới - Địa Hình Liên Lục Địa
+  - Goi goc UPK : 2939722998.upk
+  - So mo hinh  : 59 mo hinh 3D (.gltf) [Phuc hoi mau sac: 51]
+  - Textures    : 62 anh (.png)
+  - Mo ta       : Các mảng địa hình đồi núi, sông ngòi, thung lũng trên toàn bản đồ thế giới
+  - Thu muc luu : C:\Users\Admin\Downloads\Pokedaichien\exported_maps\02_Dia_Hinh_Lien_Luc_Dia
+
+[03_Lien_Minh_Pokemon] Liên Minh Pokemon & Đạo Trường Tối Cao
+  - Goi goc UPK : 2060720177.upk
+  - So mo hinh  : 70 mo hinh 3D (.gltf) [Phuc hoi mau sac: 64]
+  - Textures    : 73 anh (.png)
+  - Mo ta       : Khu vực thi đấu Pokemon League đỉnh cao, cổng vào hang động bí mật
+  - Thu muc luu : C:\Users\Admin\Downloads\Pokedaichien\exported_maps\03_Lien_Minh_Pokemon
+
+[04_Nui_Tuyet_Dong_Co_Cau_Vong] Núi Tuyết GuGu & Đồng Cỏ Cầu Vồng
+  - Goi goc UPK : 909158061.upk
+  - So mo hinh  : 56 mo hinh 3D (.gltf) [Phuc hoi mau sac: 47]
+  - Textures    : 97 anh (.png)
+  - Mo ta       : Vùng núi băng tuyết trắng xoá, cao nguyên và đồng cỏ cầu vồng rực rỡ
+  - Thu muc luu : C:\Users\Admin\Downloads\Pokedaichien\exported_maps\04_Nui_Tuyet_Dong_Co_Cau_Vong
+
+[05_Nui_Lua_Va_Sa_Mac_Co] Núi Lửa Nham Thạch & Sa Mạc Cổ Đại
+  - Goi goc UPK : 3822854762.upk
+  - So mo hinh  : 54 mo hinh 3D (.gltf) [Phuc hoi mau sac: 47]
+  - Textures    : 84 anh (.png)
+  - Mo ta       : Vùng đất lửa cháy rực rỡ, hẻm núi nứt nẻ và đụn cát sa mạc
+  - Thu muc luu : C:\Users\Admin\Downloads\Pokedaichien\exported_maps\05_Nui_Lua_Va_Sa_Mac_Co
+
+[06_Quan_Dao_Bien_Sau] Quần Đảo Biển Sâu & Di Tích Cổ
+  - Goi goc UPK : 3979037403.upk
+  - So mo hinh  : 19 mo hinh 3D (.gltf) [Phuc hoi mau sac: 15]
+  - Textures    : 38 anh (.png)
+  - Mo ta       : Khu vực bờ biển nhiệt đới, rạn san hô và các di tích thần thoại
+  - Thu muc luu : C:\Users\Admin\Downloads\Pokedaichien\exported_maps\06_Quan_Dao_Bien_Sau
+
+[07_Lang_Tan_Thu_Pallet] Làng Tân Thủ (XinShouCun / Pallet Town)
+  - Goi goc UPK : 3361758377.upk
+  - So mo hinh  : 54 mo hinh 3D (.gltf) [Phuc hoi mau sac: 47]
+  - Textures    : 85 anh (.png)
+  - Mo ta       : Ngôi làng khởi đầu bình yên của các nhà huấn luyện Pokemon
+  - Thu muc luu : C:\Users\Admin\Downloads\Pokedaichien\exported_maps\07_Lang_Tan_Thu_Pallet
+
+[08_Rung_Hoa_Cam_Dao_Go_Ghe] Rừng Hoa Cam & Đảo Núi Gồ Ghề
+  - Goi goc UPK : 753655063.upk
+  - So mo hinh  : 56 mo hinh 3D (.gltf) [Phuc hoi mau sac: 50]
+  - Textures    : 58 anh (.png)
+  - Mo ta       : Khu bảo tồn thiên nhiên Petalburg Woods và quần đảo địa hình gồ ghề
+  - Thu muc luu : C:\Users\Admin\Downloads\Pokedaichien\exported_maps\08_Rung_Hoa_Cam_Dao_Go_Ghe
+
+[09_Canh_Quan_Thien_Nhien] Cảnh Quan & Thảm Thực Vật Thiên Nhiên
+  - Goi goc UPK : 3663962493.upk
+  - So mo hinh  : 0 mo hinh 3D (.gltf) [Phuc hoi mau sac: 0]
+  - Textures    : 45 anh (.png)
+  - Mo ta       : Rừng cây nguyên sinh, thác nước, thảm cỏ, hoa dại và chi tiết môi trường
+  - Thu muc luu : C:\Users\Admin\Downloads\Pokedaichien\exported_maps\09_Canh_Quan_Thien_Nhien
+
+[10_Giai_Dau_League_Dam_Lay] Khu Vực Thi Đấu League & Đầm Lầy
+  - Goi goc UPK : 1435605049.upk
+  - So mo hinh  : 54 mo hinh 3D (.gltf) [Phuc hoi mau sac: 44]
+  - Textures    : 46 anh (.png)
+  - Mo ta       : Chiến trường đầm lầy huyền bí và đấu trường thi đấu phân hạng
+  - Thu muc luu : C:\Users\Admin\Downloads\Pokedaichien\exported_maps\10_Giai_Dau_League_Dam_Lay
+
+
+########################################
+# CHIEN_TRUONG_VA_GIA_VIEN
+########################################
+
+[01_Gia_Vien_Thanh_Tri] Gia Viên / Lâu Đài Thành Trì Người Chơi
+  - Goi goc UPK : 1844834775.upk
+  - So mo hinh  : 61 mo hinh 3D (.gltf) [Phuc hoi mau sac: 47]
+  - Textures    : 83 anh (.png)
+  - Mo ta       : Lâu đài kiến trúc gia viên, hải đăng, đài ngắm cảnh và sân vườn
+  - Thu muc luu : C:\Users\Admin\Downloads\Pokedaichien\exported_maps\01_Gia_Vien_Thanh_Tri
+
+[02_Noi_That_Gia_Vien] Nội Thất Phòng Ở Gia Viên
+  - Goi goc UPK : 3129521971.upk
+  - So mo hinh  : 35 mo hinh 3D (.gltf) [Phuc hoi mau sac: 35]
+  - Textures    : 43 anh (.png)
+  - Mo ta       : Bàn ghế, kệ tivi, giường nệm, đồ trang trí nội thất của nhà huấn luyện
+  - Thu muc luu : C:\Users\Admin\Downloads\Pokedaichien\exported_maps\02_Noi_That_Gia_Vien
+
+[03_Dao_Truong_He_Hoa] Đạo Trường Hệ Hỏa & Núi Lửa
+  - Goi goc UPK : 345099267.upk
+  - So mo hinh  : 20 mo hinh 3D (.gltf) [Phuc hoi mau sac: 20]
+  - Textures    : 34 anh (.png)
+  - Mo ta       : Đạo quán thi đấu hệ Hỏa với nham thạch sôi sục
+  - Thu muc luu : C:\Users\Admin\Downloads\Pokedaichien\exported_maps\03_Dao_Truong_He_Hoa
+
+[04_Chien_Truong_Rung_Phong] Chiến Trường Rừng Phong Đỏ (FengYeLin)
+  - Goi goc UPK : 588737032.upk
+  - So mo hinh  : 50 mo hinh 3D (.gltf) [Phuc hoi mau sac: 44]
+  - Textures    : 78 anh (.png)
+  - Mo ta       : Khu rừng phong rực rỡ sắc đỏ mùa thu nơi diễn ra các trận quyết đấu
+  - Thu muc luu : C:\Users\Admin\Downloads\Pokedaichien\exported_maps\04_Chien_Truong_Rung_Phong
+
+[05_Me_Canh_Bi_An] Mê Cảnh Bí Ẩn (Secret Realm)
+  - Goi goc UPK : 850112639.upk
+  - So mo hinh  : 25 mo hinh 3D (.gltf) [Phuc hoi mau sac: 22]
+  - Textures    : 49 anh (.png)
+  - Mo ta       : Khu rừng ảo ảnh, hồ nước lung linh và cổng dịch chuyển không gian
+  - Thu muc luu : C:\Users\Admin\Downloads\Pokedaichien\exported_maps\05_Me_Canh_Bi_An
+
+[06_Dau_Truong_PvP] Đấu Trường Quyết Đấu (Arena PvP)
+  - Goi goc UPK : 4153940552.upk
+  - So mo hinh  : 29 mo hinh 3D (.gltf) [Phuc hoi mau sac: 0]
+  - Textures    : 40 anh (.png)
+  - Mo ta       : Võ đài chiến đấu chuyên nghiệp tiêu chuẩn giải đấu quốc tế
+  - Thu muc luu : C:\Users\Admin\Downloads\Pokedaichien\exported_maps\06_Dau_Truong_PvP
+
+[07_Loi_Minh_Hem_Nui] Lôi Minh Hẻm Núi (Thunder Valley)
+  - Goi goc UPK : 630598395.upk
+  - So mo hinh  : 29 mo hinh 3D (.gltf) [Phuc hoi mau sac: 28]
+  - Textures    : 48 anh (.png)
+  - Mo ta       : Vùng thung lũng đá cuội sấm sét, nơi cư ngụ của các Pokemon huyền thoại hệ Lôi
+  - Thu muc luu : C:\Users\Admin\Downloads\Pokedaichien\exported_maps\07_Loi_Minh_Hem_Nui
+

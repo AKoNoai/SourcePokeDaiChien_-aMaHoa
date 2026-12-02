@@ -1,0 +1,14 @@
+bAnimRotationOnly = false
+TrackBoneNames[3] = { b_Root, b_GuanCai02, b_GuanCai01 }
+Sequences[1] =
+{
+    Sequences[0] = AnimSequence'DM_DaoYu.AnimSet.DM_Jiayuan_Wanshengjieguancai_AnimSet.AnimSequence_1'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = DM_DaoYu.Mesh.DM_Jiayuan_Wanshengjieguancai
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

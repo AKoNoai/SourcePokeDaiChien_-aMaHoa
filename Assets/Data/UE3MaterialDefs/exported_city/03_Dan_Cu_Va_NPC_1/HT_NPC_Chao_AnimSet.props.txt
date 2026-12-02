@@ -1,0 +1,48 @@
+bAnimRotationOnly = false
+TrackBoneNames[25] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_Pelvis
+    TrackBoneNames[2] = b_Thigh_L
+    TrackBoneNames[3] = b_Calf_L
+    TrackBoneNames[4] = b_Foot_L
+    TrackBoneNames[5] = b_Thigh_R
+    TrackBoneNames[6] = b_Calf_R
+    TrackBoneNames[7] = b_Foot_R
+    TrackBoneNames[8] = b_Spine
+    TrackBoneNames[9] = b_Head
+    TrackBoneNames[10] = b_Eye
+    TrackBoneNames[11] = b_UpperArm_L
+    TrackBoneNames[12] = b_Forearm_l
+    TrackBoneNames[13] = b_Hand_L
+    TrackBoneNames[14] = b_Finger_L_A
+    TrackBoneNames[15] = b_Finger_L_B
+    TrackBoneNames[16] = b_UpperArm_R
+    TrackBoneNames[17] = b_Forearm_r
+    TrackBoneNames[18] = b_Hand_R
+    TrackBoneNames[19] = b_Finger_R_A
+    TrackBoneNames[20] = b_Finger_R_B
+    TrackBoneNames[21] = b_Spine_Other_1
+    TrackBoneNames[22] = b_Spine_Other_2
+    TrackBoneNames[23] = b_Spine_Other_3
+    TrackBoneNames[24] = b_Spine_Other_4
+}
+Sequences[8] =
+{
+    Sequences[0] = AnimSequence'HT_NPC_Chao.AnimSet.HT_NPC_Chao_AnimSet.AnimSequence_1'
+    Sequences[1] = AnimSequence'HT_NPC_Chao.AnimSet.HT_NPC_Chao_AnimSet.AnimSequence_2'
+    Sequences[2] = AnimSequence'HT_NPC_Chao.AnimSet.HT_NPC_Chao_AnimSet.AnimSequence_3'
+    Sequences[3] = AnimSequence'HT_NPC_Chao.AnimSet.HT_NPC_Chao_AnimSet.AnimSequence_7'
+    Sequences[4] = AnimSequence'HT_NPC_Chao.AnimSet.HT_NPC_Chao_AnimSet.AnimSequence_9'
+    Sequences[5] = AnimSequence'HT_NPC_Chao.AnimSet.HT_NPC_Chao_AnimSet.AnimSequence_10'
+    Sequences[6] = AnimSequence'HT_NPC_Chao.AnimSet.HT_NPC_Chao_AnimSet.AnimSequence_12'
+    Sequences[7] = AnimSequence'HT_NPC_Chao.AnimSet.HT_NPC_Chao_AnimSet.AnimSequence_13'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_NPC_Chao.Mesh.HT_NPC_Chao
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

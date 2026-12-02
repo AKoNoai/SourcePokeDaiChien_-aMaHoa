@@ -1,0 +1,2 @@
+Diffuse=T_zhuangjiasha_waihuan
+Opacity=T_zhuangjiasha_waihuan

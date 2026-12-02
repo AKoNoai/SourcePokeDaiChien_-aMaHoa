@@ -1,0 +1,2 @@
+Diffuse=yuedaoguang_01
+Opacity=yuedaoguang_01

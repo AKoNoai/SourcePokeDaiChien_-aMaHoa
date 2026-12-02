@@ -1,0 +1,2 @@
+Diffuse=baolilong_light_z02
+Opacity=jiesishou_mask02

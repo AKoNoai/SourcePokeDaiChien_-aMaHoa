@@ -1,0 +1,2 @@
+Diffuse=glow_star_z01
+Opacity=glow_star_z01

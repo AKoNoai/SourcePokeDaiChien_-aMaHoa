@@ -1,0 +1,46 @@
+bAnimRotationOnly = false
+TrackBoneNames[19] =
+{
+    TrackBoneNames[0] = Root
+    TrackBoneNames[1] = b_Root
+    TrackBoneNames[2] = b_Spine_01
+    TrackBoneNames[3] = b_Neck
+    TrackBoneNames[4] = b_Head
+    TrackBoneNames[5] = b_Mouth
+    TrackBoneNames[6] = b_Ears_L
+    TrackBoneNames[7] = b_Ears_R
+    TrackBoneNames[8] = b_Arm_L
+    TrackBoneNames[9] = b_Hand_L
+    TrackBoneNames[10] = b_Arm_R
+    TrackBoneNames[11] = b_Hand_R
+    TrackBoneNames[12] = b_Pelvis
+    TrackBoneNames[13] = b_Spine_02
+    TrackBoneNames[14] = b_Calf_R
+    TrackBoneNames[15] = b_Foot_R
+    TrackBoneNames[16] = b_Calf_L
+    TrackBoneNames[17] = b_Foot_L
+    TrackBoneNames[18] = b_Tail_01
+}
+Sequences[12] =
+{
+    Sequences[0] = AnimSequence'HT_M_ChengLong.AnimSet.HT_M_ChengLong_AnimSet_Matinee.AnimSequence_1'
+    Sequences[1] = AnimSequence'HT_M_ChengLong.AnimSet.HT_M_ChengLong_AnimSet_Matinee.AnimSequence_2'
+    Sequences[2] = AnimSequence'HT_M_ChengLong.AnimSet.HT_M_ChengLong_AnimSet_Matinee.AnimSequence_3'
+    Sequences[3] = AnimSequence'HT_M_ChengLong.AnimSet.HT_M_ChengLong_AnimSet_Matinee.AnimSequence_4'
+    Sequences[4] = AnimSequence'HT_M_ChengLong.AnimSet.HT_M_ChengLong_AnimSet_Matinee.AnimSequence_5'
+    Sequences[5] = AnimSequence'HT_M_ChengLong.AnimSet.HT_M_ChengLong_AnimSet_Matinee.AnimSequence_7'
+    Sequences[6] = AnimSequence'HT_M_ChengLong.AnimSet.HT_M_ChengLong_AnimSet_Matinee.AnimSequence_8'
+    Sequences[7] = AnimSequence'HT_M_ChengLong.AnimSet.HT_M_ChengLong_AnimSet_Matinee.AnimSequence_10'
+    Sequences[8] = AnimSequence'HT_M_ChengLong.AnimSet.HT_M_ChengLong_AnimSet_Matinee.AnimSequence_0'
+    Sequences[9] = AnimSequence'HT_M_ChengLong.AnimSet.HT_M_ChengLong_AnimSet_Matinee.AnimSequence_9'
+    Sequences[10] = AnimSequence'HT_M_ChengLong.AnimSet.HT_M_ChengLong_AnimSet_Matinee.AnimSequence_11'
+    Sequences[11] = AnimSequence'HT_M_ChengLong.AnimSet.HT_M_ChengLong_AnimSet_Matinee.AnimSequence_13'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_M_ChengLong.Mesh.HT_M_ChengLong
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

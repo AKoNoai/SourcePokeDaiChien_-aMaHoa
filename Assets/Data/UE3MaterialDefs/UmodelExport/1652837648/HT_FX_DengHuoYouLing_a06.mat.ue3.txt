@@ -1,0 +1,2 @@
+Diffuse=HT_FX_ALuoLaChouNi_a02
+Opacity=HT_FX_ALuoLaChouNi_a01

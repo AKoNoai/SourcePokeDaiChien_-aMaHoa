@@ -1,0 +1,69 @@
+================================================================================
+  POKEDAICHIEN - DANH SÁCH TOÀN BỘ NHÂN VẬT, HUẤN LUYỆN VIÊN & NPC
+  Tổng cộng: 16 gói nhân vật và trang phục
+================================================================================
+
+[01] Tên nhân vật: HT_M_LiLiAiDeLiuWei                 | File: 1515895889.upk   ( 481.7 KB)
+     Mô hình 3D : HT_M_LiLiAiDeLiuWei
+     Chuyển động: HT_M_LiLiAiDeLiuWei_AnimSet, HT_M_LiLiAiDeLiuWei_AnimSet_Walk
+--------------------------------------------------------------------------------
+[02] Tên nhân vật: HT_M_LiLiAiDeLiuWei                 | File: 1515895889.upk   ( 481.7 KB)
+     Mô hình 3D : HT_M_LiLiAiDeLiuWei
+     Chuyển động: HT_M_LiLiAiDeLiuWei_AnimSet, HT_M_LiLiAiDeLiuWei_AnimSet_Walk
+--------------------------------------------------------------------------------
+[03] Tên nhân vật: HT_NPC_AKeLuoMa                     | File: 1009577322.upk   ( 266.0 KB)
+     Mô hình 3D : HT_NPC_AKeLuoMa
+     Chuyển động: HT_NPC_AKeLuoMa_AnimSet
+--------------------------------------------------------------------------------
+[04] Tên nhân vật: HT_NPC_BaoDaBoss                    | File: 2846577199.upk   (   5.6 KB)
+     Mô hình 3D : HT_NPC_BaoDaBoss
+     Chuyển động: HT_NPC_BaoDaBoss_AnimSet
+--------------------------------------------------------------------------------
+[05] Tên nhân vật: HT_NPC_ChuYin                       | File: 533843488.upk    (1923.8 KB)
+     Mô hình 3D : HT_NPC_ChuYin, HT_NPC_GuanJiaShuShu, HT_NPC_Histoire, HT_NPC_LaMu, HT_NPC_LeiMu, HT_NPC_LiLiYa, HT_NPC_LuoTianYi, HT_NPC_YuanBanLin
+     Chuyển động: HT_NPC_ChuYin_AnimSet, HT_NPC_GuanJiaShuShu_AnimSet, HT_NPC_Histoire_AnimSet
+--------------------------------------------------------------------------------
+[06] Tên nhân vật: HT_NPC_FaTongBoShi                  | File: 1041722932.upk   ( 241.7 KB)
+     Mô hình 3D : HT_NPC_FaTongBoShi
+     Chuyển động: HT_NPC_FaTongBoShi_AnimSet
+--------------------------------------------------------------------------------
+[07] Tên nhân vật: HT_NPC_FaTongBoShi                  | File: 2807079114.upk   ( 576.5 KB)
+     Mô hình 3D : HT_NPC_FaTongBoShi
+     Chuyển động: HT_NiuDan_BaoXiang_AnimSet, HT_NPC_FaTongBoShi_AnimSet
+--------------------------------------------------------------------------------
+[08] Tên nhân vật: HT_NPC_KaLuNai                      | File: 104921459.upk    ( 698.2 KB)
+     Mô hình 3D : HT_NPC_KaLuNai
+     Chuyển động: HT_NPC_KaLuNai_AnimSet
+--------------------------------------------------------------------------------
+[09] Tên nhân vật: HT_NPC_KuiQiSi                      | File: 1061891976.upk   ( 247.6 KB)
+     Mô hình 3D : HT_NPC_KuiQiSi
+     Chuyển động: HT_NPC_KuiQiSi_AnimSet
+--------------------------------------------------------------------------------
+[10] Tên nhân vật: HT_NPC_LiLiAi                       | File: 1004842354.upk   ( 405.5 KB)
+     Mô hình 3D : HT_NPC_LiLiAi
+     Chuyển động: HT_NPC_LiLiAi_AnimSet
+--------------------------------------------------------------------------------
+[11] Tên nhân vật: HT_NPC_MaMa                         | File: 1015234263.upk   ( 154.0 KB)
+     Mô hình 3D : HT_NPC_MaMa
+     Chuyển động: HT_NPC_MaMa_AnimSet
+--------------------------------------------------------------------------------
+[12] Tên nhân vật: HT_NPC_YanJiuSuoGongZuoRenYuan      | File: 1770845037.upk   (1129.7 KB)
+     Mô hình 3D : HT_NPC_YanJiuSuoGongZuoRenYuan
+     Chuyển động: HT_M_BaoLiLong_AnimSet_Matinee, HT_M_GaiOuKa_AnimSet_Matinee, HT_M_LiYuWang_AnimSet_Matinee
+--------------------------------------------------------------------------------
+[13] Tên nhân vật: HT_NPC_YanJiuSuoGongZuoRenYuan      | File: 1770845037.upk   (1129.7 KB)
+     Mô hình 3D : HT_NPC_YanJiuSuoGongZuoRenYuan
+     Chuyển động: HT_M_BaoLiLong_AnimSet_Matinee, HT_M_GaiOuKa_AnimSet_Matinee, HT_M_LiYuWang_AnimSet_Matinee
+--------------------------------------------------------------------------------
+[14] Tên nhân vật: HT_ZJ_DaWu                          | File: 3467064008.upk   (3484.0 KB)
+     Mô hình 3D : HT_ZJ_DaWu, HT_ZJ_LuLiNa, HT_ZJ_LuShaMiNai
+     Chuyển động: HT_ZJ_DaWu_AnimSet, HT_ZJ_LuLiNa_AnimSet, HT_ZJ_LuShaMiNai_AnimSet
+--------------------------------------------------------------------------------
+[15] Tên nhân vật: HT_ZJ_DaWu                          | File: 1753577279.upk   (1972.2 KB)
+     Mô hình 3D : HT_ZJ_DaWu, HT_ZJ_MoLiXinChun
+     Chuyển động: HT_ZJ_DaWu_AnimSet, HT_ZJ_MoLiXinChun_AnimSet
+--------------------------------------------------------------------------------
+[16] Tên nhân vật: HT_ZJ_DaWu                          | File: 3359567186.upk   (3070.3 KB)
+     Mô hình 3D : HT_ZJ_DaWu, HT_ZJ_ShuiLian, HT_ZJ_ZhuLanSDZ
+     Chuyển động: HT_ZJ_DaWu_AnimSet, HT_ZJ_ShuiLian_AnimSet, HT_ZJ_ZhuLanSDZ_AnimSet
+--------------------------------------------------------------------------------

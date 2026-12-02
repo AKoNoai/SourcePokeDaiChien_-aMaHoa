@@ -1,0 +1,57 @@
+bAnimRotationOnly = false
+TrackBoneNames[32] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_Pelvis
+    TrackBoneNames[2] = b_Thigh_L
+    TrackBoneNames[3] = b_Calf_L
+    TrackBoneNames[4] = b_Foot_L
+    TrackBoneNames[5] = b_Thigh_R
+    TrackBoneNames[6] = b_Calf_R
+    TrackBoneNames[7] = b_Foot_R
+    TrackBoneNames[8] = b_Spine
+    TrackBoneNames[9] = b_Head
+    TrackBoneNames[10] = b_Eye
+    TrackBoneNames[11] = b_Fair04
+    TrackBoneNames[12] = b_Fair01
+    TrackBoneNames[13] = b_Fair02
+    TrackBoneNames[14] = b_Fair05
+    TrackBoneNames[15] = b_Fair03
+    TrackBoneNames[16] = b_UpperArm_L
+    TrackBoneNames[17] = b_Forearm_l
+    TrackBoneNames[18] = b_Hand_L
+    TrackBoneNames[19] = b_L-Finger01
+    TrackBoneNames[20] = b_L-Finger11
+    TrackBoneNames[21] = b_L-Finger14
+    TrackBoneNames[22] = b_L-Finger12
+    TrackBoneNames[23] = b_L-Finger13
+    TrackBoneNames[24] = b_UpperArm_R
+    TrackBoneNames[25] = b_Forearm_r
+    TrackBoneNames[26] = b_Hand_R
+    TrackBoneNames[27] = b_R-Finger11
+    TrackBoneNames[28] = b_R-Finger01
+    TrackBoneNames[29] = b_R-Finger14
+    TrackBoneNames[30] = b_R-Finger13
+    TrackBoneNames[31] = b_R-Finger12
+}
+Sequences[10] =
+{
+    Sequences[0] = AnimSequence'HT_NPC_DaWu.AnimSet.HT_NPC_DaWu_AnimSet.AnimSequence_1'
+    Sequences[1] = AnimSequence'HT_NPC_DaWu.AnimSet.HT_NPC_DaWu_AnimSet.AnimSequence_5'
+    Sequences[2] = AnimSequence'HT_NPC_DaWu.AnimSet.HT_NPC_DaWu_AnimSet.AnimSequence_6'
+    Sequences[3] = AnimSequence'HT_NPC_DaWu.AnimSet.HT_NPC_DaWu_AnimSet.AnimSequence_7'
+    Sequences[4] = AnimSequence'HT_NPC_DaWu.AnimSet.HT_NPC_DaWu_AnimSet.AnimSequence_8'
+    Sequences[5] = AnimSequence'HT_NPC_DaWu.AnimSet.HT_NPC_DaWu_AnimSet.AnimSequence_10'
+    Sequences[6] = AnimSequence'HT_NPC_DaWu.AnimSet.HT_NPC_DaWu_AnimSet.AnimSequence_11'
+    Sequences[7] = AnimSequence'HT_NPC_DaWu.AnimSet.HT_NPC_DaWu_AnimSet.AnimSequence_13'
+    Sequences[8] = AnimSequence'HT_NPC_DaWu.AnimSet.HT_NPC_DaWu_AnimSet.AnimSequence_14'
+    Sequences[9] = AnimSequence'HT_NPC_DaWu.AnimSet.HT_NPC_DaWu_AnimSet.AnimSequence_25'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_NPC_DaWu.Mesh.HT_NPC_DaWu
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

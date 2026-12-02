@@ -1,0 +1,2 @@
+Diffuse=baolongshou_xingxing_01
+Opacity=baolongshou_xingxing_01

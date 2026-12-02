@@ -1,0 +1,2 @@
+Diffuse=t_dilie001_1265002
+Opacity=t_dilie001_1265002

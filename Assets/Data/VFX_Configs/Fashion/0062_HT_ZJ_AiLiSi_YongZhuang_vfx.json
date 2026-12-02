@@ -1,0 +1,1 @@
+{"id": "0062_HT_ZJ_AiLiSi_YongZhuang", "category": "Fashion", "textures": [], "meshes": {"qiu": "Assets/Effects/VFX_Meshes/qiu.glb"}, "anims": {"Xiuxian_A": [{"t": 0.0, "ps": "HT_FX_AiLiSi_xiuxian_01", "sock": "jinglingqiu", "bone": "b_Hand_R", "loc": [10.12, -7.84, 0.0], "emitters": [{"type": "mesh", "sm": "qiu", "tex": -1, "c": [1.0, 1.0, 1.0]}]}]}}

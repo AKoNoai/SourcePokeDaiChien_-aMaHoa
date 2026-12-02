@@ -1,0 +1,2 @@
+Diffuse=bai
+Opacity=baolongshou_noise_01

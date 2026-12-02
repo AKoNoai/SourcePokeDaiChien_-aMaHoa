@@ -1,0 +1,2 @@
+Diffuse=T_ZhenYin_Shu02
+Opacity=T_ZhenYin_Shu02_Alpha

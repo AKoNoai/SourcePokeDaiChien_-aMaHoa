@@ -1,0 +1,2 @@
+Diffuse=jiuwei_star_z01
+Opacity=jiuwei_star_z01

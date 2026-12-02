@@ -1,0 +1,2 @@
+Diffuse=dakalaiyi_sleep_z01
+Opacity=dakalaiyi_sleep_z01

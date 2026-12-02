@@ -1,0 +1,2 @@
+Diffuse=cjphl_light_z05
+Opacity=cjphl_light_z05

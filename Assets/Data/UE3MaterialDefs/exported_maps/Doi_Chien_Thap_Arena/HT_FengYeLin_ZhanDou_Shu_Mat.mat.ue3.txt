@@ -1,0 +1,2 @@
+Diffuse=HT_FengYeLin_ZhanDou_Shu
+Opacity=HT_FengYeLin_ZhanDou_Shu_A

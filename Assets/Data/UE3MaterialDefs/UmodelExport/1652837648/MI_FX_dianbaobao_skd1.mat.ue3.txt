@@ -1,0 +1,2 @@
+Diffuse=T_FX_dianbaobao_skd
+Opacity=T_FX_dianbaobao_skd

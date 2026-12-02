@@ -1,0 +1,2 @@
+Diffuse=gok_water_z01
+Opacity=gok_water_z01

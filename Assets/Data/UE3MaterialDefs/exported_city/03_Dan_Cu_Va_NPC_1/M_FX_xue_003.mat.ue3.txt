@@ -1,0 +1,2 @@
+Diffuse=acid_swirl_diff
+Opacity=acid_swirl_diff

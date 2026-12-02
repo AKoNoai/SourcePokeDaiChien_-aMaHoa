@@ -1,0 +1,2 @@
+Diffuse=boom02
+Opacity=daoguang1

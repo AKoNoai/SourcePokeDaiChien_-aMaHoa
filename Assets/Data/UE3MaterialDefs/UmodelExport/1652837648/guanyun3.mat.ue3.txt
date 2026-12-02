@@ -1,0 +1,2 @@
+Diffuse=Ef_radial023_N
+Opacity=Ef_radial023_N

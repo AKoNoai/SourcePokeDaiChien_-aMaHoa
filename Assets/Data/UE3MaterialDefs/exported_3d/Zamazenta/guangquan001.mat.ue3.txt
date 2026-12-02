@@ -1,0 +1,2 @@
+Diffuse=T_FX_Ring_016
+Opacity=T_FX_Ring_016

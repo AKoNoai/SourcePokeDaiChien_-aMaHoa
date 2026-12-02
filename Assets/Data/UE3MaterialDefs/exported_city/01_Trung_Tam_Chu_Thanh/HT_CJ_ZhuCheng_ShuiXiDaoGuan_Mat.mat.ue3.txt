@@ -1,0 +1,2 @@
+Diffuse=TE_CJ_ZhuCheng_ShuiXiDaoGuan
+Opacity=HT_CJ_ZhuCheng_ShuiXiDaoGuan_Alpha

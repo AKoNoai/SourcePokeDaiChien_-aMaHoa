@@ -1,0 +1,2 @@
+Diffuse=DM_ZhuCheng_DiQiu02
+Opacity=DM_ZhuCheng_DiQiu02_Alpha

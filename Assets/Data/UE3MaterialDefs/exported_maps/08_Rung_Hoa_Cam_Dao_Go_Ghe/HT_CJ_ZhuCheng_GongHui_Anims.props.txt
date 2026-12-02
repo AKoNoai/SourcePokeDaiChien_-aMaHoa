@@ -1,0 +1,25 @@
+bAnimRotationOnly = false
+TrackBoneNames[9] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_gonghui_01
+    TrackBoneNames[2] = b_gonghui_02
+    TrackBoneNames[3] = b_gonghui_03
+    TrackBoneNames[4] = b_gonghui_04
+    TrackBoneNames[5] = b_gonghui_05
+    TrackBoneNames[6] = b_gonghui_06
+    TrackBoneNames[7] = b_gonghui_07
+    TrackBoneNames[8] = b_gonghui_08
+}
+Sequences[1] =
+{
+    Sequences[0] = AnimSequence'HT_CJ_ZhuCheng.Mesh.HT_CJ_ZhuCheng_GongHui_Anims.AnimSequence_1'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_CJ_ZhuCheng.Mesh.HT_CJ_ZhuCheng_GongHui
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

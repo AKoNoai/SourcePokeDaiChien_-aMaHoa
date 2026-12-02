@@ -1,0 +1,2 @@
+Diffuse=daiouqixisi_ring02
+Opacity=daiouqixisi_ring02

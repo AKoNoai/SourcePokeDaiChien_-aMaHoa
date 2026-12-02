@@ -1,0 +1,43 @@
+bAnimRotationOnly = false
+TrackBoneNames[23] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_Pelvis
+    TrackBoneNames[2] = b_Thigh_L
+    TrackBoneNames[3] = b_Calf_L
+    TrackBoneNames[4] = b_Foot_L
+    TrackBoneNames[5] = b_Thigh_R
+    TrackBoneNames[6] = b_Calf_R
+    TrackBoneNames[7] = b_Foot_R
+    TrackBoneNames[8] = b_Spine
+    TrackBoneNames[9] = b_Head
+    TrackBoneNames[10] = b_Glass
+    TrackBoneNames[11] = b_HuZi_R
+    TrackBoneNames[12] = b_HuZi_L
+    TrackBoneNames[13] = b_HiZi02
+    TrackBoneNames[14] = b_UpperArm_L
+    TrackBoneNames[15] = b_Forearm_l
+    TrackBoneNames[16] = b_Hand_L
+    TrackBoneNames[17] = b_UpperArm_R
+    TrackBoneNames[18] = b_Forearm_r
+    TrackBoneNames[19] = b_Hand_R
+    TrackBoneNames[20] = b_Hand_Finger_01
+    TrackBoneNames[21] = b_GuaiZhang
+    TrackBoneNames[22] = b_YanTou
+}
+Sequences[5] =
+{
+    Sequences[0] = AnimSequence'HT_NPC_HuoXiDaoZhang.AnimSet.HT_NPC_HuoXiDaoZhang_AnimSet.AnimSequence_1'
+    Sequences[1] = AnimSequence'HT_NPC_HuoXiDaoZhang.AnimSet.HT_NPC_HuoXiDaoZhang_AnimSet.AnimSequence_2'
+    Sequences[2] = AnimSequence'HT_NPC_HuoXiDaoZhang.AnimSet.HT_NPC_HuoXiDaoZhang_AnimSet.AnimSequence_3'
+    Sequences[3] = AnimSequence'HT_NPC_HuoXiDaoZhang.AnimSet.HT_NPC_HuoXiDaoZhang_AnimSet.AnimSequence_4'
+    Sequences[4] = AnimSequence'HT_NPC_HuoXiDaoZhang.AnimSet.HT_NPC_HuoXiDaoZhang_AnimSet.AnimSequence_10'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_NPC_HuoXiDaoZhang.Mesh.HT_NPC_HuoXiDaoZhang
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

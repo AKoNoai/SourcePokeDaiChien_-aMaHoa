@@ -1,0 +1,2 @@
+Diffuse=zidan_miaowazhongzi2
+Opacity=zhongzi_zidan_zhezhao

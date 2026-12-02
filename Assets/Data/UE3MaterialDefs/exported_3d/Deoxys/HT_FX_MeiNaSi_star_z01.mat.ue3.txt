@@ -1,0 +1,2 @@
+Diffuse=meinasi_star_z01
+Opacity=meinasi_star_z01

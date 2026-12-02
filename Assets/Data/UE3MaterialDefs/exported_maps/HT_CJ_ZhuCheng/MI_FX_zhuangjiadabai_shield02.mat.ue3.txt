@@ -1,0 +1,2 @@
+Diffuse=T_FX_guiwang_01
+Opacity=ramp_03

@@ -1,0 +1,2 @@
+Diffuse=yinfu_2_2
+Opacity=bai_yinfu

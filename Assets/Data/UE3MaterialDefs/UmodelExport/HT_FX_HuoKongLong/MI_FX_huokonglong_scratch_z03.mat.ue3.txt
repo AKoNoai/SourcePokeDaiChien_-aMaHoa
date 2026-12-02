@@ -1,0 +1,2 @@
+Diffuse=huokonglong_scratch_z03
+Opacity=huokonglong_scratch_z03

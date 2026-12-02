@@ -1,0 +1,111 @@
+================================================================================
+  POKEDAICHIEN - DANH SACH TOAN BO DANH HIEU 3D & TEXTURE (TITLES / CHENGHAO / 称号)
+================================================================================
+
+Trong Pokedaichien, he thong Danh Hieu (ChengHao / 称号 / Titles) hien thi tren dau
+Huan Luyen Vien va Pokemon voi cac hieu ung 3D, Particle hao quang va chu mau sac.
+
+Goi tai nguyen chinh:
+  1. 2717020828.upk - Goi hieu ung 3D Particle, vung hao quang va chu dong (Overhead VFX)
+  2. 1691049805.upk - Goi Texture Sprite toan bo 70+ bieu tuong danh hieu goc
+  3. 399217438.upk  - Goi ChenghaoEffect (Hieu ung Particle danh hieu tong hop)
+
+================================================================================
+[NHOM 1] DANH HIEU HUAN LUYEN VIEN & CAP BAC (TRAINER RANK TITLES)
+================================================================================
+01. Huấn Luyện Sư Tập Sự (JianXiXunLianShi)
+    - Effect/Tex: jianxixunlianshi01, jianxixunlianshi02, jianxixunlianshi03
+
+02. Huấn Luyện Sư Cao Cấp (GaoJiXunLianShi)
+    - Effect/Tex: chenghao_gaojixunlianshi_01, _02, _03
+
+03. Huấn Luyện Sư Đặc Cấp (TeJiXunLianShi)
+    - Effect/Tex: chenghao_tejixunlianshi_01, _02, _03
+
+04. Huấn Luyện Sư Thiên Vương (TianWangJiXunLianShi)
+    - Effect/Tex: chenghao_tianwangjixunlianshi_01, _02, _03
+
+05. Huấn Luyện Sư Thần Kỳ (ShenQiXunLianShi)
+    - Effect/Tex: chenghao_shenqixunlianshi_01, _02, _03
+
+06. Quán Trưởng Đạo Quán (DaoGuanGuanZhu)
+    - Effect/Tex: chenghao_daoguanguanzhu_01, _02, _03
+
+07. Tứ Đại Thiên Vương (SiTianWang)
+    - Effect/Tex: chenghao_sitianwang_01, _02, _03
+
+================================================================================
+[NHOM 2] DANH HIEU DAU TRUONG & QUAN QUAN (PVP & CHAMPION TITLES)
+================================================================================
+08. Quán Quân Truyền Thuyết (ChuanShuoGuanJun)
+    - Effect/Tex: chenghao_chuanshuoguanjun_01, _02, _03
+
+09. Á Quân Đại Sư Hội (DaShiSaiYaJun)
+    - Effect/Tex: chenghao_dashisaiyajun01, 02, 03
+
+10. Đệ Nhất Đua Ngựa (SaiMaGuanJun)
+    - Effect/Tex: chenghao_saimaguanjun_01, _02, _03
+
+11. Bá Chủ Toàn Server (ZhiBaQuanFu)
+    - Effect/Tex: chenghao_zhibaquanfu_01, _02, _03
+
+12. Uy Chấn Thiên Hạ (WeiZhenTianXia)
+    - Effect/Tex: ChengHao_WZTX, chenghao_weizhentianxia
+
+13. Đấu Chiến Đạt Nhân (DuiZhanDaRen)
+    - Effect/Tex: chenghao_duizhandaren_01, _02, _03
+
+14. Siêu Tân Tinh Đấu Trường (ChaoXinXing)
+    - Effect/Tex: chenghao_chaoxinxing_01, _02, _03
+
+================================================================================
+[NHOM 3] DANH HIEU SAN BOSS & PVE (BOSS HUNTER & PVE TITLES)
+================================================================================
+15. Sát Thủ BOSS (BOSSShaShou)
+    - Effect/Tex: chenghao_bossshashou_01, _02, _03
+
+16. Chung Kết BOSS (BOSSZhongJieZhe)
+    - Effect/Tex: chenghao_bosszhongjiezhe_01, _02, _03
+
+17. Tiên Phong Khai Hoang (KaiTuoShouLing)
+    - Effect/Tex: kaituoshouling_01, _02, _03
+
+18. Tinh Anh Khai Hoang (KaiTuoZheJingYing)
+    - Effect/Tex: kaituozhejingying_01, _02, _03
+
+19. Dã Tâm Gia Tân Thế Giới (XinShiJieDeYeXinJia)
+    - Effect/Tex: xinshijiedeyexinjia_01, _02, _03
+
+20. Vua Săn Bắn (ShouLieZhiWang)
+    - Effect/Tex: chenghao_shouliezhiwang_01, _02, _03
+
+================================================================================
+[NHOM 4] DANH HIEU TUOC VI QUY TOC (NOBILITY TITLES)
+================================================================================
+21. Huân Tước (XunJue)      - chenghao_xunjue01, 02, 03
+22. Nam Tước (NanJue)      - chenghao_nanjue01, 02, 03
+23. Tử Tước (ZiJue)        - chenghao_zijue01, 02, 03
+24. Bá Tước (BoJue)        - chenghao_bojue_01, 02, 03
+25. Hầu Tước (HouJue)      - chenghao_houjue01, 02, 03
+26. Công Tước (GongJue)    - chenghao_gongjue01, 02, 03
+27. Đại Công (DaGong)      - chenghao_dagong01, 02, 03
+
+================================================================================
+[NHOM 5] DANH HIEU KY NIEM & DAC BIET (ANNIVERSARY & SPECIAL TITLES)
+================================================================================
+28. Kỷ Niệm 6 Năm (6th Anniversary) - ChengHao_6ZN
+29. Kỷ Niệm 7 Năm (7th Anniversary) - ChengHao_7ZN
+30. Kỷ Niệm 8 Năm (8th Anniversary) - ChengHao_8ZN
+31. Chí Tôn VIP (ZhiZun VIP)        - chenghao_zhizunvip_01, _02, _03
+32. Tối Cường V0 (Vô Địch Cày Chay) - chenghao_zuiqiangv0_01, _02, _03
+33. Nhà Thám Hiểm Lão Thành        - chenghao_zishentanxianjia_01, _02, _03
+34. Người Theo Dõi Trung Thành      - zhongchengdezhuisuizhe_01, _02, _03
+35. Chiến Binh Tương Lai            - chenghao_weilaizhanshi_01, _02, _03
+
+================================================================================
+HUONG DAN XEM DANH HIEU TRONG UMODEL:
+  1. Chay file: view_danh_hieu.bat hoac python view_danh_hieu.py
+  2. Goi 2717020828.upk: Chua toan bo mo hinh hao quang 3D va Particle System
+  3. Goi 1691049805.upk: Chua Texture Sprite goc cua toan bo danh hieu
+  4. Goi 399217438.upk : Chua hieu ung Particle danh hieu xoay quanh nhan vat
+================================================================================

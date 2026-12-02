@@ -1,0 +1,52 @@
+bAnimRotationOnly = false
+TrackBoneNames[24] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_Pelvis
+    TrackBoneNames[2] = b_Thigh_L
+    TrackBoneNames[3] = b_Calf_L
+    TrackBoneNames[4] = b_Foot_L
+    TrackBoneNames[5] = b_Thigh_R
+    TrackBoneNames[6] = b_Calf_R
+    TrackBoneNames[7] = b_Foot_R
+    TrackBoneNames[8] = b_Spine
+    TrackBoneNames[9] = b_Head
+    TrackBoneNames[10] = b_TouFa_B
+    TrackBoneNames[11] = b_Toufa_R
+    TrackBoneNames[12] = b_yanjing
+    TrackBoneNames[13] = b_UpperArm_L
+    TrackBoneNames[14] = b_Forearm_l
+    TrackBoneNames[15] = b_Hand_L
+    TrackBoneNames[16] = b_L-Finger01
+    TrackBoneNames[17] = b_L-Finger11
+    TrackBoneNames[18] = b_UpperArm_R
+    TrackBoneNames[19] = b_Forearm_r
+    TrackBoneNames[20] = b_Hand_R
+    TrackBoneNames[21] = b_-R-Finger11
+    TrackBoneNames[22] = b_R-Finger01
+    TrackBoneNames[23] = b_Ball
+}
+Sequences[13] =
+{
+    Sequences[0] = AnimSequence'HT_NPC_XiaoMao.Mesh.HT_NPC_XiaoMao_AnimSet.AnimSequence_13'
+    Sequences[1] = AnimSequence'HT_NPC_XiaoMao.Mesh.HT_NPC_XiaoMao_AnimSet.AnimSequence_14'
+    Sequences[2] = AnimSequence'HT_NPC_XiaoMao.Mesh.HT_NPC_XiaoMao_AnimSet.AnimSequence_15'
+    Sequences[3] = AnimSequence'HT_NPC_XiaoMao.Mesh.HT_NPC_XiaoMao_AnimSet.AnimSequence_16'
+    Sequences[4] = AnimSequence'HT_NPC_XiaoMao.Mesh.HT_NPC_XiaoMao_AnimSet.AnimSequence_17'
+    Sequences[5] = AnimSequence'HT_NPC_XiaoMao.Mesh.HT_NPC_XiaoMao_AnimSet.AnimSequence_18'
+    Sequences[6] = AnimSequence'HT_NPC_XiaoMao.Mesh.HT_NPC_XiaoMao_AnimSet.AnimSequence_19'
+    Sequences[7] = AnimSequence'HT_NPC_XiaoMao.Mesh.HT_NPC_XiaoMao_AnimSet.AnimSequence_20'
+    Sequences[8] = AnimSequence'HT_NPC_XiaoMao.Mesh.HT_NPC_XiaoMao_AnimSet.AnimSequence_21'
+    Sequences[9] = AnimSequence'HT_NPC_XiaoMao.Mesh.HT_NPC_XiaoMao_AnimSet.AnimSequence_22'
+    Sequences[10] = AnimSequence'HT_NPC_XiaoMao.Mesh.HT_NPC_XiaoMao_AnimSet.AnimSequence_23'
+    Sequences[11] = AnimSequence'HT_NPC_XiaoMao.Mesh.HT_NPC_XiaoMao_AnimSet.AnimSequence_24'
+    Sequences[12] = AnimSequence'HT_NPC_XiaoMao.Mesh.HT_NPC_XiaoMao_AnimSet.AnimSequence_27'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_NPC_XiaoMao.Mesh.HT_NPC_XiaoMao
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

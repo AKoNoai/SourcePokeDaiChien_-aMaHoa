@@ -1,0 +1,25 @@
+LODInfo[1] =
+{
+    LODInfo[0] =
+    {
+        DisplayFactor = 0
+        LODHysteresis = 0.02
+        LODMaterialMap[0] = {}
+        bEnableShadowCasting[2] = { true, true }
+        BonesToRemove[0] = {}
+        BonesToPrioritize[0] = {}
+        SourceImportFilename = ""
+    }
+}
+Sockets[0] = {}
+bHasVertexColors = true
+EnableTwistBoneFixers = true
+EnableClavicleFixer = true
+Skeleton = None
+Materials[4] =
+{
+    Materials[0] = MaterialInstanceConstant'DM_DaoYu.Material.DM_JiaYuan_yugang_Mat'
+    Materials[1] = MaterialInstanceConstant'DM_DaDiTu.Material.DM_DaDiTu_YingZi_Mat'
+    Materials[2] = MaterialInstanceConstant'DM_DaoYu.Material.DM_JiaYuan_ShiYanYuGang_Mat'
+    Materials[3] = MaterialInstanceConstant'DM_DaoYu.Material.DM_JiaYuan_shuizuzhantai_Mat'
+}

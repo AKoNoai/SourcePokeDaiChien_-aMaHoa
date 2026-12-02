@@ -1,0 +1,2 @@
+Diffuse=T_FX_zhaozeni_02
+Opacity=T_FX_zhaozeni_02

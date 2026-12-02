@@ -1,0 +1,21 @@
+bAnimRotationOnly = false
+TrackBoneNames[5] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_miwusenlin_01
+    TrackBoneNames[2] = b_miwusenlin_02
+    TrackBoneNames[3] = b_miwusenlin_03
+    TrackBoneNames[4] = b_miwusenlin_04
+}
+Sequences[1] =
+{
+    Sequences[0] = AnimSequence'HT_DaDiTu.AnimSet.HT_DaDiTu_miwusenlin_Anims.AnimSequence_1'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_DaDiTu.AnimSet.HT_DaDiTu_miwusenlin
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

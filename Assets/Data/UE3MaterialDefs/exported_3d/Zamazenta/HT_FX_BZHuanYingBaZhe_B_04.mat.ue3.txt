@@ -1,0 +1,2 @@
+Diffuse=DM_FX_BeiErFeiShouChenShui_baise
+Opacity=ring_04

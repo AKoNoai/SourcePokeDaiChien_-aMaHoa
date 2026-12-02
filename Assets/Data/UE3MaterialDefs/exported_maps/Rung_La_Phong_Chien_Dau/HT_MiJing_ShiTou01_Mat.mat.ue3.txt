@@ -1,0 +1,2 @@
+Diffuse=TE_MiJing_ShiTou
+Opacity=TE_MiJing_ShiTou_E

@@ -1,0 +1,2 @@
+Diffuse=T_FX_hit2x2
+Opacity=T_FX_hit2x2

@@ -1,0 +1,2 @@
+Diffuse=dff978c0
+Opacity=dff978c0

@@ -1,0 +1,2 @@
+Diffuse=TV_glow
+Opacity=TV_glow

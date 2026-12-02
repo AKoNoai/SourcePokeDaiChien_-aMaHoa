@@ -1,0 +1,85 @@
+================================================================================
+  POKEDAICHIEN - DANH SACH TOAN BO 205 BIEU TUONG TINH NANG & MENU GIAO DIEN UI
+================================================================================
+
+Tat ca bieu tuong tinh nang, icon menu hoat dong, HUD giao dien chu thanh deu
+duoc giai ma va trich xuat thanh cong tu goi Texture Atlas goc cua game:
+  - File goc: 2723450440.upk + UI_HT_zhujiemian_android.tfc (2048x2048 RGBA)
+  - Thu muc luu toan bo 205 anh PNG: Xuat_Giao_Dien_UI\Bieu_Tuong_Tinh_Nang\
+
+================================================================================
+[PHAN 1] 23 BIEU TUONG TINH NANG CHINH (GIONG HET ANH MAU CUA BAN)
+================================================================================
+
+--- HANG 1 (TOP ROW) ---
+01. Ranking      - Bang Xep Hang             | File: icon_paihang.png
+02. Recharge     - Nap The                   | File: icon_chongzhi.png
+03. Event        - Su Kien / Le Hoi          | File: icon_huodong.png
+04. Activity     - Hoat Dong / Bao Luan      | File: Action_BaoLuan.png
+05. Check-in     - Diem Danh Hang Ngay       | File: icon_qiandao.png
+06. M-Card       - The Thang / Phuc Loi VIP  | File: icon_vipfuli.png
+07. VIP Bonus    - Dac Quyen VIP             | File: VIP.png
+08. Gift         - Qua Tang / Dai Le Bao     | File: icon_dalibao.png
+
+--- HANG 2 (MIDDLE ROW) ---
+09. 1st Recharge - Nap Dau (Lucario Phat Sang) | File: icon_shouchong1.png
+10. Attendance   - Diem Danh 7 Ngay (Marill)   | File: icon_qitiansong.png
+11. Turntable    - Vong Quay May Man 7 Mau     | File: icon_zhuanzhuanle.png
+12. Epics        - Tang Than Thu (Greninja)    | File: icon_songshenchong.png
+13. Trades       - Giao Dich (Wigglytuff Vang) | File: icon_shanguangduihuan.png
+14. Lucky Draw   - Rut Thuong (Magikarp / Meowth) | File: icon_zhaocaimao.png
+15. Total        - Tich Luy Nap / Quy Truong Thanh | File: icon_chengzhangjijin.png
+16. Top Spend    - Tieu Phi BXH / Dai Hoi The Gioi | File: icon_shijiedasai.png
+
+--- HANG 3 (BOTTOM ROW) ---
+17. Nature       - Tinh Cach / Do Giam (Pikachu)   | File: icon_tujian.png
+18. Lottery      - Xo So / Lac Lac Thuong          | File: icon_yaoyaole.png
+19. Islands      - Dao Tham Hiem / Bi Canh         | File: icon_mijing.png
+20. Bingo        - Ghep Hinh Bingo                 | File: icon_duiduile.png
+21. Pass         - Battle Pass / Chien Lenh        | File: icon_guanjunlianmeng.png
+22. Market       - Cho / Cua Hang                  | File: icon_shop.png
+23. Auction      - Dau Gia / Bua Go Paimai         | File: icon_paimaihang.png
+
+================================================================================
+[PHAN 2] CAC BIEU TUONG GIAO DIEN & TINH NANG BO SUNG (180+ ICONS)
+================================================================================
+
+- Giao dien nhan vat & Pet:
+  + icon_chongwu.png        : Menu Pokemon / Doi hinh
+  + icon_chongwujinhua.png   : Menu Tien hoa Pokemon
+  + icon_chongwuronghe.png   : Menu Dung hop Pokemon
+  + icon_bag.png             : Tui do vat pham
+  + icon_tianfu.png          : Cay Thien phu
+  + icon_chenghao.png        : Menu Danh Hieu
+  + icon_chengjiu.png        : Menu Thanh Tuu
+  + icon_haoyou.png          : Danh sach Ban be
+  + icon_shetuan.png         : Cong hoi / Bang hoi
+  + icon_renwu.png           : Nhiem vu hang ngay
+  + icon_tianfudian.png      : Diem thien phu
+  + icon_qinmidu.png         : Diem than mat Pokemon
+
+- Tien te & Tai nguyen:
+  + icon_jinbi.png           : Vang (Gold)
+  + icon_zuanshi.png         : Kim cuong (Diamond)
+  + icon_exp.png             : Kinh nghiem (EXP)
+  + icon_huobigonghui.png    : Xu bang hoi
+  + icon_shouliebi.png       : Xu san bat
+  + icon_duizhantabi.png     : Xu thap chien dau
+  + icon_shanguangbi.png     : Xu toa sang
+
+- Hoat dong chien dau & Pho ban:
+  + Action_Boss.png          : Tinh nang Boss the gioi
+  + Action_Gonghuizhan.png   : Chien tranh Bang hoi
+  + Action_ShouLie.png       : San bat Pokemon hoang da
+  + Action_guanjunliansai.png: Giai dau quan quan lien server
+  + icon_jixianduizhan.png   : Chien dau cuc han
+  + icon_kuafujixian.png     : Lien server cuc han
+  + icon_daoguanjineng.png   : Ky nang Dao quan
+
+================================================================================
+HUONG DAN XEM BIEU TUONG & GIAO DIEN:
+  1. Mo bang Trinh Duyet Web: nhap dup vao file view_menu_chuc_nang.html
+     (Giao dien truc quan, xem hinh anh goc chat luong cao, hover phong to)
+  2. Mo bang Tool Launcher  : chay file view_menu_chuc_nang.bat
+  3. Thu muc luu toan bo anh: Xuat_Giao_Dien_UI\Bieu_Tuong_Tinh_Nang\
+================================================================================

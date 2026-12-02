@@ -1,0 +1,2 @@
+Diffuse=HT_ChongWuYunShu_DiBiao03
+Opacity=HT_ChongWuYunShu_DiBiao03_A

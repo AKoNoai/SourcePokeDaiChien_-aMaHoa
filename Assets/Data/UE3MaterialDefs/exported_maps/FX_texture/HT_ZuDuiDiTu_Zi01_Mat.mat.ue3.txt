@@ -1,0 +1,2 @@
+Diffuse=HT_ZuDuiDiTu_Zi01
+Opacity=HT_ZuDuiDiTu_Zi01_Alpha

@@ -1,0 +1,2 @@
+Diffuse=HT_M_ALuoLaChuanShanShu_mask02
+Opacity=HT_M_ALuoLaChuanShanShu_mask02

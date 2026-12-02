@@ -1,0 +1,2 @@
+Diffuse=A_HitShine001_Emis
+Opacity=A_HitShine001_Emis

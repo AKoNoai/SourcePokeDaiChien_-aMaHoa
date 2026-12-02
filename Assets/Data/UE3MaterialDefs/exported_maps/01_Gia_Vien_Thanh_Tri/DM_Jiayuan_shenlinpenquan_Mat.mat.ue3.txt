@@ -1,0 +1,2 @@
+Diffuse=DM_Jiayuan_shenlinpenquan
+Opacity=DM_Jiayuan_shenlinpenquan_a

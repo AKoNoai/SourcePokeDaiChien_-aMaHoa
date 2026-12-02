@@ -1,0 +1,2 @@
+Diffuse=ramp_04
+Opacity=T_FX_volumelight

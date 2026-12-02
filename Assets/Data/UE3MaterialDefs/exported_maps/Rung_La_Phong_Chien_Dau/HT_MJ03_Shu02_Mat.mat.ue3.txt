@@ -1,0 +1,2 @@
+Diffuse=HT_MiJing_Shu
+Opacity=TE_MiJing_Shu_Alpha

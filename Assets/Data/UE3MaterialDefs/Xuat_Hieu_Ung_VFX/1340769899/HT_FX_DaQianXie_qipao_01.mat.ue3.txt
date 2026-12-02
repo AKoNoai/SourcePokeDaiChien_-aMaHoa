@@ -1,0 +1,2 @@
+Diffuse=T_FX_Qipao_001
+Opacity=FX_light003

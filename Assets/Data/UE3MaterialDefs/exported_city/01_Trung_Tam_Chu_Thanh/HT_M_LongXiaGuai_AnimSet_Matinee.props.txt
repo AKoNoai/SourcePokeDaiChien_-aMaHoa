@@ -1,0 +1,51 @@
+bAnimRotationOnly = false
+TrackBoneNames[23] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_Pelvis
+    TrackBoneNames[2] = b_Thigh_L
+    TrackBoneNames[3] = b_Calf_L
+    TrackBoneNames[4] = b_Thigh_R
+    TrackBoneNames[5] = b_Calf_R
+    TrackBoneNames[6] = b_Spine
+    TrackBoneNames[7] = b_Head
+    TrackBoneNames[8] = b_UpperArm_L
+    TrackBoneNames[9] = b_Forearm_l
+    TrackBoneNames[10] = b_QianZi_01_L
+    TrackBoneNames[11] = b_QianZi_02_L
+    TrackBoneNames[12] = b_UpperArm_R
+    TrackBoneNames[13] = b_Forearm_r
+    TrackBoneNames[14] = b_QianZi_01_R
+    TrackBoneNames[15] = b_QianZi_02_R
+    TrackBoneNames[16] = b_LianJie
+    TrackBoneNames[17] = b_Pelvis002
+    TrackBoneNames[18] = b_Thigh_B_L
+    TrackBoneNames[19] = b_Calf_B_L
+    TrackBoneNames[20] = b_Thigh_B_R
+    TrackBoneNames[21] = b_Calf_B_R
+    TrackBoneNames[22] = b_WeiBa
+}
+Sequences[13] =
+{
+    Sequences[0] = AnimSequence'HT_M_LongXiaGuai.AnimSet.HT_M_LongXiaGuai_AnimSet_Matinee.AnimSequence_26'
+    Sequences[1] = AnimSequence'HT_M_LongXiaGuai.AnimSet.HT_M_LongXiaGuai_AnimSet_Matinee.AnimSequence_27'
+    Sequences[2] = AnimSequence'HT_M_LongXiaGuai.AnimSet.HT_M_LongXiaGuai_AnimSet_Matinee.AnimSequence_28'
+    Sequences[3] = AnimSequence'HT_M_LongXiaGuai.AnimSet.HT_M_LongXiaGuai_AnimSet_Matinee.AnimSequence_29'
+    Sequences[4] = AnimSequence'HT_M_LongXiaGuai.AnimSet.HT_M_LongXiaGuai_AnimSet_Matinee.AnimSequence_30'
+    Sequences[5] = AnimSequence'HT_M_LongXiaGuai.AnimSet.HT_M_LongXiaGuai_AnimSet_Matinee.AnimSequence_31'
+    Sequences[6] = AnimSequence'HT_M_LongXiaGuai.AnimSet.HT_M_LongXiaGuai_AnimSet_Matinee.AnimSequence_32'
+    Sequences[7] = AnimSequence'HT_M_LongXiaGuai.AnimSet.HT_M_LongXiaGuai_AnimSet_Matinee.AnimSequence_33'
+    Sequences[8] = AnimSequence'HT_M_LongXiaGuai.AnimSet.HT_M_LongXiaGuai_AnimSet_Matinee.AnimSequence_34'
+    Sequences[9] = AnimSequence'HT_M_LongXiaGuai.AnimSet.HT_M_LongXiaGuai_AnimSet_Matinee.AnimSequence_35'
+    Sequences[10] = AnimSequence'HT_M_LongXiaGuai.AnimSet.HT_M_LongXiaGuai_AnimSet_Matinee.AnimSequence_36'
+    Sequences[11] = AnimSequence'HT_M_LongXiaGuai.AnimSet.HT_M_LongXiaGuai_AnimSet_Matinee.AnimSequence_37'
+    Sequences[12] = AnimSequence'HT_M_LongXiaGuai.AnimSet.HT_M_LongXiaGuai_AnimSet_Matinee.AnimSequence_0'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_M_LongXiaGuai.Mesh.HT_M_LongXiaGuai
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

@@ -1,0 +1,2 @@
+Diffuse=kuliu_yan
+Opacity=kuliu_yan

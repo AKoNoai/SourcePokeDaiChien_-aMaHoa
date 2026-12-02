@@ -1,0 +1,2 @@
+Diffuse=SF4_dds_0044
+Opacity=SF4_dds_0044

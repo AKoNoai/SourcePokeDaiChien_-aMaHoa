@@ -1,0 +1,2 @@
+Diffuse=DM_FX_XiaoChouHuangShou_light_z01
+Opacity=DM_FX_XiaoChouHuangShou_light_z01

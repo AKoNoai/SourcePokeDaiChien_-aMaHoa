@@ -1,0 +1,2 @@
+Diffuse=TE_CJ_ZhuCheng_GaoShiPai_002
+Opacity=ice04

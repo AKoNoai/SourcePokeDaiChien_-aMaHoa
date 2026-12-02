@@ -1,0 +1,2 @@
+Diffuse=ramp_02
+Opacity=ramp_02

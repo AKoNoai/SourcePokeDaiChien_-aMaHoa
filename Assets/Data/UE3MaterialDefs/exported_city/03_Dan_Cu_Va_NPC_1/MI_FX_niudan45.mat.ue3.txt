@@ -1,0 +1,2 @@
+Diffuse=T_FX_niudan44
+Opacity=T_FX_niudan4a

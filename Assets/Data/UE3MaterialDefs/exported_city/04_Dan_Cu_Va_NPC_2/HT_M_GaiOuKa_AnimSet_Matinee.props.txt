@@ -1,0 +1,57 @@
+bAnimRotationOnly = false
+TrackBoneNames[29] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_Pelvis
+    TrackBoneNames[2] = b_Spine01
+    TrackBoneNames[3] = b_Qi_L_01
+    TrackBoneNames[4] = b_Qi_L_02
+    TrackBoneNames[5] = b_Qi_L_03
+    TrackBoneNames[6] = b_Qi_L_04
+    TrackBoneNames[7] = b_Qi_L_06
+    TrackBoneNames[8] = b_Qi_L_05
+    TrackBoneNames[9] = b_Qi_L_07
+    TrackBoneNames[10] = b_Qi_R_01
+    TrackBoneNames[11] = b_Qi_R_02
+    TrackBoneNames[12] = b_Qi_R_03
+    TrackBoneNames[13] = b_Qi_R_04
+    TrackBoneNames[14] = b_Qi_R_06
+    TrackBoneNames[15] = b_Qi_R_05
+    TrackBoneNames[16] = b_Qi_R_07
+    TrackBoneNames[17] = b_Spine02
+    TrackBoneNames[18] = b_Spine03
+    TrackBoneNames[19] = b_Head
+    TrackBoneNames[20] = b_Pelvis002
+    TrackBoneNames[21] = b_WeiBa_L_01
+    TrackBoneNames[22] = b_WeiBa_L_02
+    TrackBoneNames[23] = b_WeiBa_L_03
+    TrackBoneNames[24] = b_WeiBa02
+    TrackBoneNames[25] = b_WeiBa_R_01
+    TrackBoneNames[26] = b_WeiBa_R_02
+    TrackBoneNames[27] = b_WeiBa_R_03
+    TrackBoneNames[28] = b_WeiBa01
+}
+Sequences[13] =
+{
+    Sequences[0] = AnimSequence'HT_M_GaiOuKa.AnimSet.HT_M_GaiOuKa_AnimSet_Matinee.AnimSequence_1'
+    Sequences[1] = AnimSequence'HT_M_GaiOuKa.AnimSet.HT_M_GaiOuKa_AnimSet_Matinee.AnimSequence_2'
+    Sequences[2] = AnimSequence'HT_M_GaiOuKa.AnimSet.HT_M_GaiOuKa_AnimSet_Matinee.AnimSequence_3'
+    Sequences[3] = AnimSequence'HT_M_GaiOuKa.AnimSet.HT_M_GaiOuKa_AnimSet_Matinee.AnimSequence_4'
+    Sequences[4] = AnimSequence'HT_M_GaiOuKa.AnimSet.HT_M_GaiOuKa_AnimSet_Matinee.AnimSequence_5'
+    Sequences[5] = AnimSequence'HT_M_GaiOuKa.AnimSet.HT_M_GaiOuKa_AnimSet_Matinee.AnimSequence_8'
+    Sequences[6] = AnimSequence'HT_M_GaiOuKa.AnimSet.HT_M_GaiOuKa_AnimSet_Matinee.AnimSequence_10'
+    Sequences[7] = AnimSequence'HT_M_GaiOuKa.AnimSet.HT_M_GaiOuKa_AnimSet_Matinee.AnimSequence_11'
+    Sequences[8] = AnimSequence'HT_M_GaiOuKa.AnimSet.HT_M_GaiOuKa_AnimSet_Matinee.AnimSequence_12'
+    Sequences[9] = AnimSequence'HT_M_GaiOuKa.AnimSet.HT_M_GaiOuKa_AnimSet_Matinee.AnimSequence_13'
+    Sequences[10] = AnimSequence'HT_M_GaiOuKa.AnimSet.HT_M_GaiOuKa_AnimSet_Matinee.AnimSequence_14'
+    Sequences[11] = AnimSequence'HT_M_GaiOuKa.AnimSet.HT_M_GaiOuKa_AnimSet_Matinee.AnimSequence_15'
+    Sequences[12] = AnimSequence'HT_M_GaiOuKa.AnimSet.HT_M_GaiOuKa_AnimSet_Matinee.AnimSequence_16'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_M_GaiOuKa.Mesh.HT_M_GaiOuKa
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

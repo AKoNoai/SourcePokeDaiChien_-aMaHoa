@@ -1,0 +1,2 @@
+Diffuse=caoxiyi_light_z02
+Opacity=T_FX_tieguxin_lazer

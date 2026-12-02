@@ -1,0 +1,2 @@
+Diffuse=bai
+Opacity=T_FX_move_004

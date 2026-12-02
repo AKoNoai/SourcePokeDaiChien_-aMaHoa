@@ -1,0 +1,2 @@
+Diffuse=DM_FX_BaiHeShou_shui_001
+Opacity=DM_FX_BaiHeShou_shui_001

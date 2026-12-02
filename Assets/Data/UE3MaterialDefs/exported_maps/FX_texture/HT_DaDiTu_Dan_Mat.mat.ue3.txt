@@ -1,0 +1,2 @@
+Diffuse=TE_DaDiTu_Dan
+Opacity=TE_DaDiTu_Dan_Alpha

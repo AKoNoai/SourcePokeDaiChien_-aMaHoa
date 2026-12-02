@@ -1,0 +1,1 @@
+{"id": "0086_HT_ZJ_Du", "category": "Fashion", "textures": [], "meshes": {"qiu": "Assets/Effects/VFX_Meshes/qiu.glb"}, "anims": {"CallPet": [{"t": 0.133, "ps": "HT_FX_Du_CallPet_01", "sock": "jinglingqiu", "bone": "b_Hand_R", "loc": [12.19, -7.27, 0.0], "emitters": [{"type": "mesh", "sm": "qiu", "tex": -1, "c": [1.0, 1.0, 1.0]}]}]}}

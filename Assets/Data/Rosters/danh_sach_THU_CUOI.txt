@@ -1,0 +1,203 @@
+================================================================================
+  POKEDAICHIEN - DANH SACH TOAN BO 32 THU CUOI POKEMON 3D (MOUNTS / ZUOQI)
+================================================================================
+
+Tat ca thu cuoi nam trong 1 file UPK duy nhat: 1457681642.upk (2.3 MB)
+Prefix HT_ZQ_ = He Thong ZuoQi (坐骑 = Thu Cuoi / Rideable Mount)
+
+28 AnimSet rieng cho thu cuoi (dong tac di chuyen tren the gioi)
+32 SkeletalMesh rieng cho thu cuoi (mo hinh 3D yen cuoi co nhan vat)
+
+================================================================================
+[NHOM 1] THU CUOI MAT DAT / BO HANH (LAND MOUNTS) - 11 con
+================================================================================
+01. Groudon (Cai Ou Ka - Than Dat Nguyen Ban)
+    - Mesh: HT_ZQ_GaiOuKa
+    - AnimSet: HT_ZQ_GaiOuKa_AnimSet
+    - Mo ta: Than Dat Groudon voi yen cuoi, di bo tren mat dat
+
+02. Shiny Groudon (Than Dat Sang Choi)
+    - Mesh: HT_ZQ_ShangGuangGaiOuKa
+    - AnimSet: HT_ZQ_GaiOuKa_AnimSet
+    - Mo ta: Phien ban sang choi (shiny) cua Groudon thu cuoi
+
+03. Tyranitar (Ban Ji La - Khung Long Giap)
+    - Mesh: HT_ZQ_BanJiLa
+    - AnimSet: HT_ZQ_BanJiLa_AnimSet
+    - Mo ta: Tyranitar mang giap nang voi yen cuoi tren lung
+
+04. Mega Tyranitar (Ban Ji La Sieu Tien Hoa)
+    - Mesh: HT_ZQ_MegaBanJiLa
+    - AnimSet: HT_ZQ_MegaBanJiLa_AnimSet
+    - Mo ta: Mega Evolution cua Tyranitar thu cuoi
+
+05. Koraidon (Co Lac Don - Xe Mo To Sinh Hoc Gen 9)
+    - Mesh: HT_ZQ_GuLeDun
+    - AnimSet: HT_ZQ_GuLeDun_AnimSet
+    - Mo ta: Thu cuoi xe mo to tu Pokemon Scarlet
+
+06. Miraidon (Mat Lac Don - Xe Dien Tuong Lai Gen 9)
+    - Mesh: HT_ZQ_MiLeDun
+    - AnimSet: HT_ZQ_MiLeDun_AnimSet
+    - Mo ta: Thu cuoi xe dien tu Pokemon Violet
+
+07. Infernape (Hou Jing Wang - Vua Khi Lua)
+    - Mesh: HT_ZQ_HouJingWang
+    - AnimSet: HT_ZQ_HouJingWang_AnimSet
+    - Mo ta: Khi lua Infernape voi yen cuoi, chay nhanh tren dat
+
+08. Rhyperior (Tie Jia Xi Niu - Sat Giap Thep)
+    - Mesh: HT_ZQ_TieJiaXiNiu
+    - AnimSet: HT_ZQ_TieJiaXiNiu_AnimSet
+    - Mo ta: Rhyperior giap thep nang, di bo vung chac
+
+09. Gogoat (Shan Yang - De Nui Cuoi)
+    - Mesh: HT_ZQ_ZuoQiShanYang
+    - AnimSet: HT_ZQ_ZuoQiShanYang_AnimSet
+    - Mo ta: De nui Gogoat voi yen cuoi, chay tren dong co
+
+10. Scizor (Ju Qian Tang Lang - Bo Ngua Khong Lo)
+    - Mesh: HT_ZQ_JuQianTangLang
+    - AnimSet: HT_ZQ_JuQianTangLang_AnimSet
+    - Mo ta: Scizor kim loai voi nguoi cuoi tren lung
+
+11. Drapion (Gou Pa Lu Weng - Bich Rua Doc)
+    - Mesh: HT_ZQ_GouPaLuWeng
+    - AnimSet: HT_ZQ_GouPaLuWeng_AnimSet
+    - Mo ta: Bo cap doc Drapion voi yen cuoi
+
+================================================================================
+[NHOM 2] THU CUOI BAY TREN KHONG (FLYING MOUNTS) - 10 con
+================================================================================
+12. Latias (La Di Ya Si - Phi Thuyen Do)
+    - Mesh: HT_ZQ_LaDiYaSi
+    - AnimSet: HT_ZQ_LaDiYaSi_AnimSet
+    - Mo ta: Latias bay voi nguoi cuoi tren lung (nhu hinh mau)
+
+13. Shiny Latias (Sang Choi La Di Ya Si)
+    - Mesh: HT_ZQ_ShanGuangLaDiYaSi
+    - AnimSet: HT_ZQ_LaDiYaSi_AnimSet
+    - Mo ta: Phien ban sang choi cua Latias thu cuoi
+
+14. Cresselia (Ke Lei Se Li Ya - Than Trang)
+    - Mesh: HT_ZQ_KeLeiSeLiYa
+    - AnimSet: HT_ZQ_KeLeiSeLiYa_AnimSet
+    - Mo ta: Than trang Cresselia bay tren khong
+
+15. Lunala (Lu Nai Ya La - Than Mat Trang)
+    - Mesh: HT_ZQ_LuNaiYaLa
+    - AnimSet: HT_ZQ_LuNaiYaLa_AnimSet
+    - Mo ta: Lunala canh doi khong lo bay trong dem
+
+16. Solgaleo (Suo Er Jia Lei Ou - Than Mat Troi)
+    - Mesh: HT_ZQ_SuoErJiaLeiOu
+    - AnimSet: HT_ZQ_SuoErJiaLeiOu_AnimSet
+    - Mo ta: Solgaleo than mat troi voi yen cuoi
+
+17. Zerneas (Zhe Er Ni Ya Si - Than Su Song)
+    - Mesh: HT_ZQ_ZheErNiYaSi
+    - AnimSet: HT_ZQ_ZheErNiYaSi_AnimSet
+    - Mo ta: Xerneas than su song voi sung trang tri
+
+18. Groudon Bay (Gu La Duo Chien Bay)
+    - Mesh: HT_ZQ_GuLaDuo
+    - AnimSet: HT_ZQ_GuLaDuo_AnimSet
+    - Mo ta: Groudon chien dau bay tren khong
+
+19. May Bay / Phi Co (Fei Ji_K)
+    - Mesh: HT_ZQ_FeiJi_K
+    - AnimSet: HT_ZQ_FeiJi_K_AnimSet
+    - Mo ta: Phi co / may bay thu cuoi
+
+20. Khinh Khi Cau (Guan Guang Qiu)
+    - Mesh: HT_ZQ_GuanGuangQiu
+    - AnimSet: HT_ZQ_GuanGuangQiu_AnimSet
+    - Mo ta: Khinh khi cau bay tren troi
+
+21. Than Ma Quy (Gui Wang - Ghost King)
+    - Mesh: HT_ZQ_Guiwang
+    - AnimSet: HT_ZQ_Guiwang_AnimSet
+    - Mo ta: Thu cuoi ma quy bay trong bong toi
+
+================================================================================
+[NHOM 3] THU CUOI XE MAY / PHUONG TIEN (VEHICLE MOUNTS) - 3 con
+================================================================================
+22. Xe Mo To Xi (Moto Phong Cach)
+    - Mesh: HT_ZQ_MoTuoXi
+    - AnimSet: HT_ZQ_MoTuoXi_AnimSet
+    - Mo ta: Xe mo to phong cach co hieu ung
+
+23. Xe Mo To K (Mo Tuo Che 02 K)
+    - Mesh: HT_ZQ_MoTuoChe02_K
+    - AnimSet: HT_ZQ_MoTuoChe02_K_AnimSet
+    - Mo ta: Xe mo to phien ban K
+
+24. Xe Mo To Hong (Mo Tuo Hong)
+    - Mesh: HT_ZQ_Motuohong
+    - AnimSet: HT_ZQ_Motuohong_AnimSet
+    - Mo ta: Xe mo to mau hong
+
+================================================================================
+[NHOM 4] THU CUOI DAC BIET / HUYEN THOAI (SPECIAL MOUNTS) - 4 con
+================================================================================
+25. Pikachu Cuoi (JD Pi Ka Qiu)
+    - Mesh: HT_ZQ_JDPiKaQiu
+    - AnimSet: HT_ZQ_JDPiKaQiu_AnimSet
+    - Mo ta: Pikachu khong lo co the cuoi duoc
+
+26. Robot Chien Dau (Ji Qi Ren_K - Mech)
+    - Mesh: HT_ZQ_JiQiRen_K
+    - AnimSet: HT_ZQ_JiQiRen_K_AnimSet
+    - Mo ta: Robot / Mech chien dau co yen cuoi
+
+27. Buzzwole/Pheromosa (Bi Li Ji Wen)
+    - Mesh: HT_ZQ_BiLiJiWen
+    - AnimSet: HT_ZQ_BiLiJiWen_AnimSet
+    - Mo ta: Ultra Beast thu cuoi
+
+28. Dialga Ride (Dai La Ji Weng - Than Thoi Gian)
+    - Mesh: HT_ZQ_DaiLaJiWeng
+    - AnimSet: HT_ZQ_DaiLaJiWeng_AnimSet
+    - Mo ta: Thu cuoi dang than thoi gian Dialga
+
+================================================================================
+[NHOM 5] THU CUOI YEN NGUA / SAO CHOI (COMET STEEDS) - 4 con
+================================================================================
+29. Comet Steed Ci (You Wei Xuan Yu Ci)
+    - Mesh: HT_ZQ_YouWeiXuanYuCi
+    - AnimSet: HT_ZQ_YouWeiXuanYuCi_AnimSet
+    - Mo ta: Ngua sao choi phien ban Ci (Glastrier)
+
+30. Shiny Comet Steed Ci (Sang Choi)
+    - Mesh: HT_ZQ_ShanGuangYouWeiXuanYuCi
+    - AnimSet: HT_ZQ_YouWeiXuanYuCi_AnimSet
+    - Mo ta: Phien ban sang choi cua Comet Steed Ci
+
+31. Comet Steed Xiong (You Wei Xuan Yu Xiong)
+    - Mesh: HT_ZQ_YouWeiXuanYuXiong
+    - AnimSet: HT_ZQ_YouWeiXuanYuXiong_AnimSet
+    - Mo ta: Ngua sao choi phien ban Xiong (Spectrier)
+
+32. Shiny Comet Steed Xiong (Sang Choi)
+    - Mesh: HT_ZQ_ShanGuangYouWeiXuanYuXiong
+    - AnimSet: HT_ZQ_YouWeiXuanYuXiong_AnimSet
+    - Mo ta: Phien ban sang choi cua Comet Steed Xiong
+
+================================================================================
+HUONG DAN XEM ANIMATION THU CUOI:
+  1. Chay: view_thu_cuoi.bat (hoac python view_thu_cuoi.py)
+  2. Chon thu cuoi theo so (1-32) roi nhan Enter
+  3. Trong UModel:
+     - Phim [ ] ]   : Chuyen dong tac (Idle, Walk, Run, Fly)
+     - Phim SPACE   : Bat/Tat chuyen dong
+     - Phim X       : Chay lap lai lien tuc (Loop)
+     - Phim Ctrl+A  : Chuyen doi bo dong tac
+     - Phim S       : Hien/An bo xuong (Skeleton)
+     - Phim B       : Hien ten cac xuong (Bone Names)
+
+GHI CHU:
+  - Tat ca 32 thu cuoi nam trong 1 file UPK duy nhat: 1457681642.upk
+  - Prefix HT_ZQ_ = He Thong ZuoQi (坐骑 = Thú Cưỡi / Mount)
+  - Mo hinh thu cuoi co yen cuoi rieng, khac voi mo hinh chien dau (HT_M_)
+  - AnimSet thu cuoi co dong tac di chuyen (Walk/Run/Fly), khac AnimSet chien dau
+================================================================================

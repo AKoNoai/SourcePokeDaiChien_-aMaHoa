@@ -1,0 +1,2 @@
+Diffuse=TE_DaDiTu_YingZi_D
+Opacity=HT_ChongWuYunShu_YingZi

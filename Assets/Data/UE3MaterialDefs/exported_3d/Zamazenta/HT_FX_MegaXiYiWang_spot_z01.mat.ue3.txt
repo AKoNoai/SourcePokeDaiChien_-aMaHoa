@@ -1,0 +1,2 @@
+Diffuse=megaxiyiwang_spot_z01
+Opacity=megaxiyiwang_spot_z01

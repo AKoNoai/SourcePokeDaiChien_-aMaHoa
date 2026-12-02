@@ -1,0 +1,2 @@
+Diffuse=TE_MiJing_Dan
+Opacity=TE_MiJing_Dan_Alpha

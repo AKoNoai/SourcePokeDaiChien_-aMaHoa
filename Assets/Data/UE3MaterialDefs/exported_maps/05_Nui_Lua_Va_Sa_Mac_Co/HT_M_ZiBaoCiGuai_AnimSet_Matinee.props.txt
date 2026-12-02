@@ -1,0 +1,34 @@
+bAnimRotationOnly = false
+TrackBoneNames[7] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_Pelvis
+    TrackBoneNames[2] = b_LuoSi_R
+    TrackBoneNames[3] = b_Magnet_F_R
+    TrackBoneNames[4] = b_Magnet_B
+    TrackBoneNames[5] = b_LuoSi_L
+    TrackBoneNames[6] = b_Magnet_F_L
+}
+Sequences[12] =
+{
+    Sequences[0] = AnimSequence'HT_M_ZiBaoCiGuai.AnimSet.HT_M_ZiBaoCiGuai_AnimSet_Matinee.AnimSequence_0'
+    Sequences[1] = AnimSequence'HT_M_ZiBaoCiGuai.AnimSet.HT_M_ZiBaoCiGuai_AnimSet_Matinee.AnimSequence_1'
+    Sequences[2] = AnimSequence'HT_M_ZiBaoCiGuai.AnimSet.HT_M_ZiBaoCiGuai_AnimSet_Matinee.AnimSequence_2'
+    Sequences[3] = AnimSequence'HT_M_ZiBaoCiGuai.AnimSet.HT_M_ZiBaoCiGuai_AnimSet_Matinee.AnimSequence_3'
+    Sequences[4] = AnimSequence'HT_M_ZiBaoCiGuai.AnimSet.HT_M_ZiBaoCiGuai_AnimSet_Matinee.AnimSequence_4'
+    Sequences[5] = AnimSequence'HT_M_ZiBaoCiGuai.AnimSet.HT_M_ZiBaoCiGuai_AnimSet_Matinee.AnimSequence_5'
+    Sequences[6] = AnimSequence'HT_M_ZiBaoCiGuai.AnimSet.HT_M_ZiBaoCiGuai_AnimSet_Matinee.AnimSequence_6'
+    Sequences[7] = AnimSequence'HT_M_ZiBaoCiGuai.AnimSet.HT_M_ZiBaoCiGuai_AnimSet_Matinee.AnimSequence_7'
+    Sequences[8] = AnimSequence'HT_M_ZiBaoCiGuai.AnimSet.HT_M_ZiBaoCiGuai_AnimSet_Matinee.AnimSequence_8'
+    Sequences[9] = AnimSequence'HT_M_ZiBaoCiGuai.AnimSet.HT_M_ZiBaoCiGuai_AnimSet_Matinee.AnimSequence_9'
+    Sequences[10] = AnimSequence'HT_M_ZiBaoCiGuai.AnimSet.HT_M_ZiBaoCiGuai_AnimSet_Matinee.AnimSequence_10'
+    Sequences[11] = AnimSequence'HT_M_ZiBaoCiGuai.AnimSet.HT_M_ZiBaoCiGuai_AnimSet_Matinee.AnimSequence_11'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_M_ZiBaoCiGuai.Mesh.HT_M_ZiBaoCiGuai
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

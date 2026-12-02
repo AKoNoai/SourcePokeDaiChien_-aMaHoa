@@ -1,0 +1,2 @@
+Diffuse=baoqi_tex_01
+Opacity=baoqi_tex_01

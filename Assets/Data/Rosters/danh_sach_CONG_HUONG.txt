@@ -1,0 +1,35 @@
+================================================================================
+  POKEDAICHIEN - DANH SÁCH POKÉMON CỘNG HƯỞNG
+  (LianJiLiu=联击流 / YiJiLiu=意击流 = Cộng Hưởng / Combo Resonance)
+  Tổng cộng: 5 gói Pokémon Cộng Hưởng
+================================================================================
+
+[001] Pokémon C.Hưởng : HT_M_WuDaoXiongShi_LianJiLiu_Flash       | File: 1124544339.upk       ( 724.0 KB)
+      Mô hình 3D    : HT_M_WuDaoXiongShi_LianJiLiu, HT_M_WuDaoXiongShi_LianJiLiu_Flash, HT_M_WuDaoXiongShi_LianJiLiu_Mat_Flash, HT_M_WuDaoXiongShi_LianJiLiu_Mat_HG
+      Chuyển động   : HT_M_WuDaoXiongShi_LianJiLiu_AnimSet_Walk
+      Kiểu C.Hưởng  : Liên Kích Lưu (连击流) - Chuỗi Combo
+      Cấp bậc       : Thường
+--------------------------------------------------------------------------------
+[002] Pokémon C.Hưởng : HT_M_PTChaoJiJuWuDaoXiongShi_AnimSet_Walk | File: 1189013033.upk       (1863.8 KB)
+      Mô hình 3D    : HT_M_ChaoJiJuWuDaoXiongShi_LianJiLiu_Mat_HG
+      Kiểu C.Hưởng  : Liên Kích Lưu (连击流) - Chuỗi Combo
+      Cấp bậc       : Thường
+--------------------------------------------------------------------------------
+[003] Pokémon C.Hưởng : HT_M_WuDaoXiongShi_LianJiLiu_Flash       | File: 1997529262.upk       (2458.6 KB)
+      Mô hình 3D    : HT_M_BZWuDaoXiongShi_LianJiLiu, HT_M_BZWuDaoXiongShi_LianJiLiu_Mat_BZFlash, HT_M_JDPTWuDaoXiongShi_LianJiLiu, HT_M_JDWuDaoXiongShi_LianJiLiu, HT_M_WuDaoXiongShi_LianJiLiu, HT_M_WuDaoXiongShi_LianJiLiu_Flash, HT_M_WuDaoXiongShi_LianJiLiu_Mat_HG
+      Chuyển động   : HT_M_JDPTWuDaoXiongShi_LianJiLiu_AnimSet_Walk, HT_M_JDWuDaoXiongShi_LianJiLiu_AnimSet_Walk
+      Kiểu C.Hưởng  : Liên Kích Lưu (连击流) - Chuỗi Combo
+      Cấp bậc       : JDPT Đỉnh Cao Đặc Biệt
+--------------------------------------------------------------------------------
+[004] Pokémon C.Hưởng : HT_M_WuDaoXiongShi_LianJiLiu_Flash       | File: 2535684264.upk       ( 742.8 KB)
+      Mô hình 3D    : HT_M_BZWuDaoXiongShi_LianJiLiu, HT_M_BZWuDaoXiongShi_LianJiLiu_Mat_BZFlash, HT_M_WuDaoXiongShi_LianJiLiu, HT_M_WuDaoXiongShi_LianJiLiu_Flash, HT_M_WuDaoXiongShi_LianJiLiu_Mat_HG
+      Chuyển động   : HT_M_BZWuDaoXiongShi_LianJiLiu_AnimSet_Walk
+      Kiểu C.Hưởng  : Liên Kích Lưu (连击流) - Chuỗi Combo
+      Cấp bậc       : BZ Bá Chủ
+--------------------------------------------------------------------------------
+[005] Pokémon C.Hưởng : HT_M_WuDaoXiongShi_LianJiLiu_Flash       | File: 3237598797.upk       ( 637.7 KB)
+      Mô hình 3D    : HT_M_WuDaoXiongShi_LianJiLiu_Flash, HT_M_WuDaoXiongShi_LianJiLiu_Mat_Flash, HT_M_WuDaoXiongShi_YiJiLiu, HT_M_WuDaoXiongShi_YiJiLiu_Mat_HG
+      Chuyển động   : HT_M_WuDaoXiongShi_YiJiLiu_AnimSet_Walk
+      Kiểu C.Hưởng  : Liên Kích Lưu (连击流) - Chuỗi Combo, Ý Kích Lưu (意击流) - Phản Đòn Combo
+      Cấp bậc       : Thường
+--------------------------------------------------------------------------------

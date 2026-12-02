@@ -1,0 +1,2 @@
+Diffuse=jiahao_jiaxue_tex
+Opacity=jiahao_jiaxue_tex

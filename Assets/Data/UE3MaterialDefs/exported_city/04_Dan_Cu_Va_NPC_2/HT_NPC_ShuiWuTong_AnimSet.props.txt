@@ -1,0 +1,57 @@
+bAnimRotationOnly = false
+TrackBoneNames[34] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_Pelvis
+    TrackBoneNames[2] = b_Thigh_L
+    TrackBoneNames[3] = b_Calf_L
+    TrackBoneNames[4] = b_Foot_L
+    TrackBoneNames[5] = b_Thigh_R
+    TrackBoneNames[6] = b_Calf_R
+    TrackBoneNames[7] = b_Foot_R
+    TrackBoneNames[8] = b_Spine
+    TrackBoneNames[9] = b_Head
+    TrackBoneNames[10] = b_zhui_01
+    TrackBoneNames[11] = b_yian_01
+    TrackBoneNames[12] = Bone029
+    TrackBoneNames[13] = b_UpperArm_L
+    TrackBoneNames[14] = b_Forearm_l
+    TrackBoneNames[15] = b_Hand_L
+    TrackBoneNames[16] = b_L-Finger01
+    TrackBoneNames[17] = b_L-Finger11
+    TrackBoneNames[18] = b_L_shouzhi_05
+    TrackBoneNames[19] = b_UpperArm_R
+    TrackBoneNames[20] = b_Forearm_r
+    TrackBoneNames[21] = b_Hand_R
+    TrackBoneNames[22] = b_-R-Finger11
+    TrackBoneNames[23] = b_R-Finger01
+    TrackBoneNames[24] = b_R_shouzhi_05
+    TrackBoneNames[25] = bone016
+    TrackBoneNames[26] = bone017
+    TrackBoneNames[27] = b_yiling_03
+    TrackBoneNames[28] = b_yiling_02
+    TrackBoneNames[29] = b_yiling_04
+    TrackBoneNames[30] = b_yiling_01
+    TrackBoneNames[31] = bone021
+    TrackBoneNames[32] = bone022
+    TrackBoneNames[33] = bone023
+}
+Sequences[8] =
+{
+    Sequences[0] = AnimSequence'HT_NPC_ShuiWuTong.AnimSet.HT_NPC_ShuiWuTong_AnimSet.AnimSequence_13'
+    Sequences[1] = AnimSequence'HT_NPC_ShuiWuTong.AnimSet.HT_NPC_ShuiWuTong_AnimSet.AnimSequence_14'
+    Sequences[2] = AnimSequence'HT_NPC_ShuiWuTong.AnimSet.HT_NPC_ShuiWuTong_AnimSet.AnimSequence_15'
+    Sequences[3] = AnimSequence'HT_NPC_ShuiWuTong.AnimSet.HT_NPC_ShuiWuTong_AnimSet.AnimSequence_16'
+    Sequences[4] = AnimSequence'HT_NPC_ShuiWuTong.AnimSet.HT_NPC_ShuiWuTong_AnimSet.AnimSequence_17'
+    Sequences[5] = AnimSequence'HT_NPC_ShuiWuTong.AnimSet.HT_NPC_ShuiWuTong_AnimSet.AnimSequence_0'
+    Sequences[6] = AnimSequence'HT_NPC_ShuiWuTong.AnimSet.HT_NPC_ShuiWuTong_AnimSet.AnimSequence_25'
+    Sequences[7] = AnimSequence'HT_NPC_ShuiWuTong.AnimSet.HT_NPC_ShuiWuTong_AnimSet.AnimSequence_26'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_NPC_ShuiWuTong.Mesh.HT_NPC_ShuiWuTong
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

@@ -1,0 +1,2 @@
+Diffuse=HT_Zd_Miwusenlin_Shuye
+Opacity=TE_Zd_Miwusenlin_shuye_Alpha

@@ -1,0 +1,2 @@
+Diffuse=HT_FX_guisi
+Opacity=HT_FX_guisi

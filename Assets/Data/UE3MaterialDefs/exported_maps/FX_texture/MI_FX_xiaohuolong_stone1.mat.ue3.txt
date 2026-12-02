@@ -1,0 +1,2 @@
+Diffuse=xiaohuolong_stone_Z01
+Opacity=stone_02_mask

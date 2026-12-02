@@ -1,0 +1,2 @@
+Diffuse=TE_XinShouCun_Cao02
+Opacity=TE_XinShouCun_Cao02_Alpha

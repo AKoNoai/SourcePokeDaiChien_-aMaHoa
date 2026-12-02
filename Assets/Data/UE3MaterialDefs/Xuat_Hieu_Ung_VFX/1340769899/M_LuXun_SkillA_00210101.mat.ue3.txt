@@ -1,0 +1,2 @@
+Diffuse=HT_FX_zhuangjiasha_neixing01
+Opacity=HT_FX_zhuangjiasha_neixing01

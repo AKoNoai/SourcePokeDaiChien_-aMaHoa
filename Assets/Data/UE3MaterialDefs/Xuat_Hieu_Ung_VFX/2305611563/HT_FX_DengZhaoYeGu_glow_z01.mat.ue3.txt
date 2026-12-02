@@ -1,0 +1,2 @@
+Diffuse=dengzhaoyegu_glow01
+Opacity=dengzhaoyegu_glow01

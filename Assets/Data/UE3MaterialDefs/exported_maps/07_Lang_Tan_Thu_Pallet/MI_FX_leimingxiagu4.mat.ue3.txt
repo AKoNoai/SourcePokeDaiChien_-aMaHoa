@@ -1,0 +1,2 @@
+Diffuse=T_FX_leimingxiagu1
+Opacity=T_FX_leimingxiagu1_a

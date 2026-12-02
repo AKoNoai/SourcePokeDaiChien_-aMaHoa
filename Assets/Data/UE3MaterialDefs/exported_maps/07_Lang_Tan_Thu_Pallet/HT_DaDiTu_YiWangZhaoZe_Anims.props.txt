@@ -1,0 +1,28 @@
+bAnimRotationOnly = false
+TrackBoneNames[12] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_yiwangzhaoze_01
+    TrackBoneNames[2] = b_yiwangzhaoze_02
+    TrackBoneNames[3] = b_yiwangzhaoze_03
+    TrackBoneNames[4] = b_yiwangzhaoze_04
+    TrackBoneNames[5] = b_yiwangzhaoze_05
+    TrackBoneNames[6] = Bone001
+    TrackBoneNames[7] = Bone002
+    TrackBoneNames[8] = Bone003
+    TrackBoneNames[9] = Bone005
+    TrackBoneNames[10] = Bone006
+    TrackBoneNames[11] = Bone007
+}
+Sequences[1] =
+{
+    Sequences[0] = AnimSequence'HT_DaDiTu.AnimSet.HT_DaDiTu_YiWangZhaoZe_Anims.AnimSequence_0'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_DaDiTu.AnimSet.HT_DaDiTu_YiWangZhaoZe
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

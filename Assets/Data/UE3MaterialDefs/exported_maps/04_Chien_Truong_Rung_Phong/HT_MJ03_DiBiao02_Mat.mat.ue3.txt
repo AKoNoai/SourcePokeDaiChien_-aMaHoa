@@ -1,0 +1,2 @@
+Diffuse=HT_MJ_Cao02
+Opacity=TE_MJ_Cao_Alpha

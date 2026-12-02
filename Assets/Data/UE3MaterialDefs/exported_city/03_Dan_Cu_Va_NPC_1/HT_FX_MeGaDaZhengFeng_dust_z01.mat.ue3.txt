@@ -1,0 +1,2 @@
+Diffuse=lichisha_dust_z02
+Opacity=kabishou_dust_z01

@@ -1,0 +1,2 @@
+Diffuse=baolongshou_yanwu_01
+Opacity=baolongshou_yanwu_01

@@ -1,0 +1,22 @@
+bAnimRotationOnly = false
+TrackBoneNames[6] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_jianxiaohuoshan_03
+    TrackBoneNames[2] = b_jianxiaohuoshan_02
+    TrackBoneNames[3] = b_jianxiaohuoshan_05
+    TrackBoneNames[4] = b_jianxiaohuoshan_01
+    TrackBoneNames[5] = b_jianxiaohuoshan_04
+}
+Sequences[1] =
+{
+    Sequences[0] = AnimSequence'HT_DaDiTu.AnimSet.HT_DaDiTu_JianXiaoHuoShan_Anims.AnimSequence_4'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_DaDiTu.AnimSet.HT_DaDiTu_JianXiaoHuoShan
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

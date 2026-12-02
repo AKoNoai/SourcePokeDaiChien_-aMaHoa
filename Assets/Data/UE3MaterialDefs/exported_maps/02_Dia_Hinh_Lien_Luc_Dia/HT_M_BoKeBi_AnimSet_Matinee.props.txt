@@ -1,0 +1,45 @@
+bAnimRotationOnly = false
+TrackBoneNames[18] =
+{
+    TrackBoneNames[0] = Root
+    TrackBoneNames[1] = b_Root
+    TrackBoneNames[2] = b_Pelvis
+    TrackBoneNames[3] = b_Spine
+    TrackBoneNames[4] = b_Spine1
+    TrackBoneNames[5] = b_UpperArm_R
+    TrackBoneNames[6] = b_Forearm_r
+    TrackBoneNames[7] = b_Head
+    TrackBoneNames[8] = b_UpperArm_L
+    TrackBoneNames[9] = b_Forearm_l
+    TrackBoneNames[10] = b_Thigh_R
+    TrackBoneNames[11] = b_Calf_R
+    TrackBoneNames[12] = b_Foot_R
+    TrackBoneNames[13] = b_-Toe_L
+    TrackBoneNames[14] = b_Thigh_L
+    TrackBoneNames[15] = b_Calf_L
+    TrackBoneNames[16] = b_Foot_L
+    TrackBoneNames[17] = b_-Toe_R
+}
+Sequences[12] =
+{
+    Sequences[0] = AnimSequence'HT_M_BoKeBi.AnimSet.HT_M_BoKeBi_AnimSet_Matinee.AnimSequence_1'
+    Sequences[1] = AnimSequence'HT_M_BoKeBi.AnimSet.HT_M_BoKeBi_AnimSet_Matinee.AnimSequence_2'
+    Sequences[2] = AnimSequence'HT_M_BoKeBi.AnimSet.HT_M_BoKeBi_AnimSet_Matinee.AnimSequence_3'
+    Sequences[3] = AnimSequence'HT_M_BoKeBi.AnimSet.HT_M_BoKeBi_AnimSet_Matinee.AnimSequence_4'
+    Sequences[4] = AnimSequence'HT_M_BoKeBi.AnimSet.HT_M_BoKeBi_AnimSet_Matinee.AnimSequence_5'
+    Sequences[5] = AnimSequence'HT_M_BoKeBi.AnimSet.HT_M_BoKeBi_AnimSet_Matinee.AnimSequence_6'
+    Sequences[6] = AnimSequence'HT_M_BoKeBi.AnimSet.HT_M_BoKeBi_AnimSet_Matinee.AnimSequence_7'
+    Sequences[7] = AnimSequence'HT_M_BoKeBi.AnimSet.HT_M_BoKeBi_AnimSet_Matinee.AnimSequence_8'
+    Sequences[8] = AnimSequence'HT_M_BoKeBi.AnimSet.HT_M_BoKeBi_AnimSet_Matinee.AnimSequence_9'
+    Sequences[9] = AnimSequence'HT_M_BoKeBi.AnimSet.HT_M_BoKeBi_AnimSet_Matinee.AnimSequence_10'
+    Sequences[10] = AnimSequence'HT_M_BoKeBi.AnimSet.HT_M_BoKeBi_AnimSet_Matinee.AnimSequence_11'
+    Sequences[11] = AnimSequence'HT_M_BoKeBi.AnimSet.HT_M_BoKeBi_AnimSet_Matinee.AnimSequence_12'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_M_BoKeBi.Mesh.HT_M_BoKeBi
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

@@ -1,0 +1,2 @@
+Diffuse=arcane_hydra_spiral_A
+Opacity=arcane_hydra_spiral_A

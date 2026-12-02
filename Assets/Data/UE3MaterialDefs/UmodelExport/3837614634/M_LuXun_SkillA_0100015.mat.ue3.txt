@@ -1,0 +1,2 @@
+Diffuse=ice04
+Opacity=ice04

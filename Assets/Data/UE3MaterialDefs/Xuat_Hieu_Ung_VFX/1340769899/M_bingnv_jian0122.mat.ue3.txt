@@ -1,0 +1,2 @@
+Diffuse=wenli_00313
+Opacity=wenli_00313

@@ -1,0 +1,2 @@
+Diffuse=HT_jianzhu_02
+Opacity=HT_jianzhu_02_Alpha

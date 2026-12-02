@@ -1,0 +1,2 @@
+Diffuse=TE_MJ_PuBu
+Opacity=01010101010111

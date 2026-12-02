@@ -1,0 +1,878 @@
+fileFormatVersion: 2
+guid: 3df2e4b834b1055c8ead016faf629562
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 31242697609512544
+    second: Dongtaitouxiang4_pikaqiu_00
+  - first:
+      213: 40617020511890941
+    second: Dongtaitouxiang4_pikaqiu_01
+  - first:
+      213: 62622395356545339
+    second: Dongtaitouxiang4_pikaqiu_02
+  - first:
+      213: 60878429783744960
+    second: Dongtaitouxiang4_pikaqiu_03
+  - first:
+      213: 37356926862844065
+    second: Dongtaitouxiang4_pikaqiu_04
+  - first:
+      213: 38129386168847799
+    second: Dongtaitouxiang4_pikaqiu_05
+  - first:
+      213: 13648825329430222
+    second: Dongtaitouxiang4_pikaqiu_06
+  - first:
+      213: 43280821794264178
+    second: Dongtaitouxiang4_pikaqiu_07
+  - first:
+      213: 30844079097311421
+    second: Dongtaitouxiang4_pikaqiu_08
+  - first:
+      213: 46077593522421835
+    second: Dongtaitouxiang4_pikaqiu_09
+  - first:
+      213: 50862988019130976
+    second: Dongtaitouxiang4_pikaqiu_10
+  - first:
+      213: 980922715832056
+    second: Dongtaitouxiang4_pikaqiu_11
+  - first:
+      213: 68551479148721333
+    second: Dongtaitouxiang4_pikaqiu_12
+  - first:
+      213: 15046300129434810
+    second: Dongtaitouxiang4_pikaqiu_13
+  - first:
+      213: 67146292576519114
+    second: Dongtaitouxiang4_pikaqiu_14
+  - first:
+      213: 67910626144400152
+    second: Dongtaitouxiang4_pikaqiu_15
+  - first:
+      213: 61957069163166807
+    second: Dongtaitouxiang4_pikaqiu_16
+  - first:
+      213: 70869770788520250
+    second: Dongtaitouxiang4_pikaqiu_17
+  - first:
+      213: 21979098328189461
+    second: Dongtaitouxiang4_pikaqiu_18
+  - first:
+      213: 69119809727803479
+    second: Dongtaitouxiang4_pikaqiu_19
+  - first:
+      213: 15356280072110221
+    second: Dongtaitouxiang4_pikaqiu_20
+  - first:
+      213: 69894067902496343
+    second: Dongtaitouxiang4_pikaqiu_21
+  - first:
+      213: 32607419542751828
+    second: Dongtaitouxiang4_pikaqiu_22
+  - first:
+      213: 553967518709233
+    second: Dongtaitouxiang4_pikaqiu_23
+  - first:
+      213: 25913833407571238
+    second: Dongtaitouxiang4_pikaqiu_24
+  - first:
+      213: 37936954157022037
+    second: Dongtaitouxiang4_pikaqiu_25
+  - first:
+      213: 45900790643653638
+    second: Dongtaitouxiang4_pikaqiu_26
+  - first:
+      213: 59891712053405669
+    second: Dongtaitouxiang4_pikaqiu_27
+  - first:
+      213: 29749826012457465
+    second: Dongtaitouxiang4_pikaqiu_28
+  - first:
+      213: 62176450372620490
+    second: Dongtaitouxiang4_pikaqiu_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  doesMipmapHaveCorrectPhysicalSize: 1
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5202a67a99361180c6e4712070fbc84
+      internalID: 31242697609512544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_01
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f280f52420fd70487d77e4db5369a3
+      internalID: 40617020511890941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_02
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef09dc18aa75a8f8846d9d242e7b9ac3
+      internalID: 62622395356545339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_03
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae664ec1622c87b7d4f32b8dfd66c07f
+      internalID: 60878429783744960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_04
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627a2d9346686c5f0347513479d7edf8
+      internalID: 37356926862844065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_05
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c59c5e47a68cca93f0fd95619299537
+      internalID: 38129386168847799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_06
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ccc0a0bbd7d331bd7041785402f7bb9
+      internalID: 13648825329430222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_07
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0052eb497e2585616a039e64ef54719
+      internalID: 43280821794264178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_08
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44aded3cb125ebce7ae5ceaa2bb9497
+      internalID: 30844079097311421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_09
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2aee81014fdcdfa687c0337101b8924
+      internalID: 46077593522421835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04f0eab3959b55701d61b20e83ffa91
+      internalID: 50862988019130976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_11
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d19bfd4b2c26b4869ba04690c91a8b10
+      internalID: 980922715832056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_12
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a92705fcedf61e1e638233e71dbb2f
+      internalID: 68551479148721333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_13
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5094e53c576585c1e58d607693bf35
+      internalID: 15046300129434810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_14
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f34c963ff960a91ef4b18f7aa7a942
+      internalID: 67146292576519114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_15
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae6ba060fcb14d814060ce473706da1
+      internalID: 67910626144400152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_16
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86f4ea7be4b85c590e9e60983a07c7d
+      internalID: 61957069163166807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_17
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c6e6b59a1523c231c0f65d2f0eab79
+      internalID: 70869770788520250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_18
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66b826d54cf40032d494015ad0ef8552
+      internalID: 21979098328189461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_19
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 990e330c5c1db3d82f41cb46a8ccccbe
+      internalID: 69119809727803479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3904be67638f8f08f7fc26971035cb5
+      internalID: 15356280072110221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_21
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e2689945c33b0edd0ba3183110a6d8
+      internalID: 69894067902496343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_22
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdff6d49b936689592c84b213a11a3b3
+      internalID: 32607419542751828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_23
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed4984d710f6de847ab52435c56ffad
+      internalID: 553967518709233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_24
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a952a3f6e509d36cdfcc03303ff34a7b
+      internalID: 25913833407571238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_25
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac02d685ddf5c89e04b81e7df22382af
+      internalID: 37936954157022037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_26
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aedeaa5119e85bd37628b65e17c90b9
+      internalID: 45900790643653638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_27
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa9c745bd8f4c0db08f73322e42513c
+      internalID: 59891712053405669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_28
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3309d597185619465d5d67917524ebb
+      internalID: 29749826012457465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dongtaitouxiang4_pikaqiu_29
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25def53c3cbd49b2cdfade4c48dd60ef
+      internalID: 62176450372620490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6c60d8da13a1fa7c0eeb92555f397f47
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dongtaitouxiang4_pikaqiu_00: 31242697609512544
+      Dongtaitouxiang4_pikaqiu_01: 40617020511890941
+      Dongtaitouxiang4_pikaqiu_02: 62622395356545339
+      Dongtaitouxiang4_pikaqiu_03: 60878429783744960
+      Dongtaitouxiang4_pikaqiu_04: 37356926862844065
+      Dongtaitouxiang4_pikaqiu_05: 38129386168847799
+      Dongtaitouxiang4_pikaqiu_06: 13648825329430222
+      Dongtaitouxiang4_pikaqiu_07: 43280821794264178
+      Dongtaitouxiang4_pikaqiu_08: 30844079097311421
+      Dongtaitouxiang4_pikaqiu_09: 46077593522421835
+      Dongtaitouxiang4_pikaqiu_10: 50862988019130976
+      Dongtaitouxiang4_pikaqiu_11: 980922715832056
+      Dongtaitouxiang4_pikaqiu_12: 68551479148721333
+      Dongtaitouxiang4_pikaqiu_13: 15046300129434810
+      Dongtaitouxiang4_pikaqiu_14: 67146292576519114
+      Dongtaitouxiang4_pikaqiu_15: 67910626144400152
+      Dongtaitouxiang4_pikaqiu_16: 61957069163166807
+      Dongtaitouxiang4_pikaqiu_17: 70869770788520250
+      Dongtaitouxiang4_pikaqiu_18: 21979098328189461
+      Dongtaitouxiang4_pikaqiu_19: 69119809727803479
+      Dongtaitouxiang4_pikaqiu_20: 15356280072110221
+      Dongtaitouxiang4_pikaqiu_21: 69894067902496343
+      Dongtaitouxiang4_pikaqiu_22: 32607419542751828
+      Dongtaitouxiang4_pikaqiu_23: 553967518709233
+      Dongtaitouxiang4_pikaqiu_24: 25913833407571238
+      Dongtaitouxiang4_pikaqiu_25: 37936954157022037
+      Dongtaitouxiang4_pikaqiu_26: 45900790643653638
+      Dongtaitouxiang4_pikaqiu_27: 59891712053405669
+      Dongtaitouxiang4_pikaqiu_28: 29749826012457465
+      Dongtaitouxiang4_pikaqiu_29: 62176450372620490
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2 @@
+Diffuse=kabishou_dust_z01
+Opacity=kabishou_dust_z01

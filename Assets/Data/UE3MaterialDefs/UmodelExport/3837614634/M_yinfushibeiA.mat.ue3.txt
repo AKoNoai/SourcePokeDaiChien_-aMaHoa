@@ -1,0 +1,2 @@
+Diffuse=aerzhousi_xingkong
+Opacity=01010101010111

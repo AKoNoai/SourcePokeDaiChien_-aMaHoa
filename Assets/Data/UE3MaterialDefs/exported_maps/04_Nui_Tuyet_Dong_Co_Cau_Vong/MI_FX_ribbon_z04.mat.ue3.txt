@@ -1,0 +1,2 @@
+Diffuse=ribbon_z02
+Opacity=ribbon_z03

@@ -1,0 +1,2 @@
+Diffuse=common_knife_z01
+Opacity=common_knife_z01

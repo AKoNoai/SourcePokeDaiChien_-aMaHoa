@@ -1,0 +1,14 @@
+bAnimRotationOnly = false
+TrackBoneNames[2] = { b_Root, Bone001 }
+Sequences[1] =
+{
+    Sequences[0] = AnimSequence'HT_LeiMingXiaGu.AnimSet.HT_LeiMingXiaGu_01_AnimSet.AnimSequence_1'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_LeiMingXiaGu.Mesh.HT_LeiMingXiaGu_01
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

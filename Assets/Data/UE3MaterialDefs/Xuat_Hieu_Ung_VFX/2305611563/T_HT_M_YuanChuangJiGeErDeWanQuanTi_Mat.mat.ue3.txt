@@ -1,0 +1,2 @@
+Diffuse=T_HT_M_YuanChuangJiGeErDeWanQuanTi
+Opacity=T_HT_M_JiGeErDeWanQuanTi_Alpha

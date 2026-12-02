@@ -1,0 +1,2 @@
+Diffuse=8_4_huo
+Opacity=8_4_huo

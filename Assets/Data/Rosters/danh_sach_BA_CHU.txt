@@ -1,0 +1,845 @@
+================================================================================
+  POKEDAICHIEN - DANH SÁCH POKÉMON BÁ CHỦ
+  (BZ=Bá Chủ霸主 | JD=Đỉnh Cao绝顶 | GM=Cực Mạnh高猛 | JDBZ=JDGM=Tối Thượng)
+  Tổng cộng: 170 gói Pokémon Bá Chủ
+================================================================================
+
+
+────────────────────────────────────────────────────────────────────────────────
+  === JDGM - Bá Chủ Tối Thượng (JueDao GaoMeng) ===
+────────────────────────────────────────────────────────────────────────────────
+
+[001] Pokémon Bá Chủ : HT_M_AiMuLiDuo_Flash                     | File: 1400058137.upk       ( 815.8 KB)
+      Mô hình 3D   : HT_M_GMAiMuLiDuo_Mat_Flash, HT_M_JDGMAiMuLiDuo, HT_M_JDPTGMAiMuLiDuo
+      Chuyển động  : HT_M_JDGMAiMuLiDuo_AnimSet_Walk, HT_M_JDPTGMAiMuLiDuo_AnimSet_Walk
+      Loại Bá Chủ  : JDGM - Bá Chủ Tối Thượng (JueDao GaoMeng)
+--------------------------------------------------------------------------------
+[002] Pokémon Bá Chủ : HT_M_KaPuMouMou_GM_Mat_Flash             | File: 1416469364.upk       ( 291.7 KB)
+      Mô hình 3D   : HT_M_JDGMKaPuMouMou
+      Loại Bá Chủ  : JDGM - Bá Chủ Tối Thượng (JueDao GaoMeng)
+--------------------------------------------------------------------------------
+[003] Pokémon Bá Chủ : HT_M_JDGMGuLeDun                         | File: 1652837648.upk       (1793.6 KB)
+      Mô hình 3D   : HT_M_JDGMGuLeDun, HT_M_JDPTGMGuLeDun
+      Loại Bá Chủ  : JDGM - Bá Chủ Tối Thượng (JueDao GaoMeng)
+--------------------------------------------------------------------------------
+[004] Pokémon Bá Chủ : HT_M_JDGMFengWang_AnimSet_Walk           | File: 2269197896.upk       (1443.7 KB)
+      Mô hình 3D   : HT_M_GMFengWang, HT_M_JDGMFengWang
+      Chuyển động  : HT_M_JDGMFengWang_AnimSet_Walk
+      Loại Bá Chủ  : JDGM - Bá Chủ Tối Thượng (JueDao GaoMeng)
+--------------------------------------------------------------------------------
+[005] Pokémon Bá Chủ : HT_M_gmShuiJun_Mat_Flash                 | File: 2823960705.upk       (1062.0 KB)
+      Mô hình 3D   : HT_M_JDGMShuiJun, HT_M_JDPTGMShuiJun
+      Chuyển động  : HT_M_JDGMShuiJun_AnimSet_Walk, HT_M_JDPTGMShuiJun_AnimSet_Walk
+      Loại Bá Chủ  : JDGM - Bá Chủ Tối Thượng (JueDao GaoMeng)
+--------------------------------------------------------------------------------
+[006] Pokémon Bá Chủ : HT_M_AErZhouSi_Mat_HG                    | File: 3887682385.upk       ( 791.0 KB)
+      Mô hình 3D   : HT_M_GMAErZhouSi_WuShuXing_Mat_Flash, HT_M_JDGMAErZhouSi_WuShuXing
+      Loại Bá Chủ  : JDGM - Bá Chủ Tối Thượng (JueDao GaoMeng)
+--------------------------------------------------------------------------------
+[007] Pokémon Bá Chủ : HT_M_MiLeDun02                           | File: 4046183381.upk       (1574.0 KB)
+      Mô hình 3D   : HT_M_JDGMMiLeDun, HT_M_JDGMMiLeDun_Animset, HT_M_JDPTGMMiLeDun, HT_M_JDPTGMMiLeDun_Animset
+      Loại Bá Chủ  : JDGM - Bá Chủ Tối Thượng (JueDao GaoMeng)
+--------------------------------------------------------------------------------
+[008] Pokémon Bá Chủ : HT_M_AErZhouSi_Mat_HG                    | File: 4217522546.upk       ( 441.9 KB)
+      Mô hình 3D   : HT_M_JDGMAErZhouSi_GangTie
+      Chuyển động  : HT_M_JDGMAErZhouSi_GangTie_AnimSet_Walk
+      Loại Bá Chủ  : JDGM - Bá Chủ Tối Thượng (JueDao GaoMeng)
+--------------------------------------------------------------------------------
+[009] Pokémon Bá Chủ : HT_M_AErZhouSi_Mat_GM_Flash              | File: 671733481.upk        ( 381.4 KB)
+      Mô hình 3D   : HT_M_GMAErZhouSi, HT_M_JDGMAErZhouSi
+      Chuyển động  : HT_M_JDGMAErZhouSi_AnimSet_Walk
+      Loại Bá Chủ  : JDGM - Bá Chủ Tối Thượng (JueDao GaoMeng)
+--------------------------------------------------------------------------------
+[010] Pokémon Bá Chủ : HT_M_XuWuYiDe                            | File: 770057057.upk        (1181.7 KB)
+      Mô hình 3D   : HT_M_GMXuWuYiDe_01_Mat_Flash, HT_M_GMXuWuYiDe_Mat_Flash, HT_M_JDGMXuWuYiDe, HT_M_JDPTGMXuWuYiDe
+      Chuyển động  : HT_M_JDGMXuWuYiDe_AnimSet_Walk, HT_M_JDPTGMXuWuYiDe_AnimSet_Walk
+      Loại Bá Chủ  : JDGM - Bá Chủ Tối Thượng (JueDao GaoMeng)
+--------------------------------------------------------------------------------
+
+────────────────────────────────────────────────────────────────────────────────
+  === JDBZ - Bá Chủ Đỉnh Cao (JueDing BaZhu) ===
+────────────────────────────────────────────────────────────────────────────────
+
+[011] Pokémon Bá Chủ : HT_M_DunZhiWang                          | File: 1056959673.upk       (1933.7 KB)
+      Mô hình 3D   : HT_M_JDBZDunZhiWang, HT_M_JDPTBZDunZhiWang
+      Loại Bá Chủ  : JDBZ - Bá Chủ Đỉnh Cao (JueDing BaZhu)
+--------------------------------------------------------------------------------
+[012] Pokémon Bá Chủ : HT_M_GuLeDun02                           | File: 2657823478.upk       (1770.1 KB)
+      Mô hình 3D   : HT_M_JDBZGuLeDun, HT_M_JDBZGuLeDun_Animset, HT_M_JDPTBZGuLeDun, HT_M_JDPTBZGuLeDun_Animset
+      Loại Bá Chủ  : JDBZ - Bá Chủ Đỉnh Cao (JueDing BaZhu)
+--------------------------------------------------------------------------------
+[013] Pokémon Bá Chủ : HT_M_JDBZYCJiGeErDeWanQuanTi             | File: 380791292.upk        (1943.4 KB)
+      Mô hình 3D   : HT_M_JDBZYCJiGeErDeWanQuanTi, HT_M_JDPTBZYCJiGeErDeWanQuanTi
+      Chuyển động  : HT_M_JDBZYCJiGeErDeWanQuanTi_AnimSet_Walk
+      Loại Bá Chủ  : JDBZ - Bá Chủ Đỉnh Cao (JueDing BaZhu)
+--------------------------------------------------------------------------------
+[014] Pokémon Bá Chủ : HT_M_JDBZGangKaiYa_Mat02                 | File: 699997876.upk        (1813.4 KB)
+      Mô hình 3D   : HT_M_JDBZGangKaiYa, HT_M_JDBZGangKaiYa_Mat02
+      Chuyển động  : HT_M_JDBZGangKaiYa_AnimSet_Walk, HT_M_JDPTBZGangKaiYa_AnimSet_Walk
+      Loại Bá Chủ  : JDBZ - Bá Chủ Đỉnh Cao (JueDing BaZhu)
+--------------------------------------------------------------------------------
+[015] Pokémon Bá Chủ : HT_M_JianZhiWang                         | File: 918577718.upk        (1915.8 KB)
+      Mô hình 3D   : HT_M_JDBZJianZhiWang, HT_M_JDPTBZJianZhiWang
+      Loại Bá Chủ  : JDBZ - Bá Chủ Đỉnh Cao (JueDing BaZhu)
+--------------------------------------------------------------------------------
+
+────────────────────────────────────────────────────────────────────────────────
+  === JDPT - Đặc Biệt Đỉnh Cao (JueDing PuTong) ===
+────────────────────────────────────────────────────────────────────────────────
+
+[016] Pokémon Bá Chủ : HT_M_JDPTBZShuiJun_AnimSet_Walk          | File: 1421696871.upk       (1039.6 KB)
+      Mô hình 3D   : HT_M_JDBZShuiJun, HT_M_JDPTBZShuiJun
+      Chuyển động  : HT_M_JDBZShuiJun_AnimSet_Walk, HT_M_JDPTBZShuiJun_AnimSet_Walk
+      Loại Bá Chủ  : JDPT - Đặc Biệt Đỉnh Cao (JueDing PuTong)
+--------------------------------------------------------------------------------
+[017] Pokémon Bá Chủ : HT_M_JDPTBZCangYanRenGui                 | File: 1722895866.upk       (1295.4 KB)
+      Mô hình 3D   : HT_M_JDBZCangYanRenGui, HT_M_JDGMCangYanRenGui, HT_M_JDPTBZCangYanRenGui, HT_M_JDPTGMCangYanRenGui
+      Loại Bá Chủ  : JDPT - Đặc Biệt Đỉnh Cao (JueDing PuTong)
+--------------------------------------------------------------------------------
+[018] Pokémon Bá Chủ : HT_M_MegaWuJiTaiNa_Mat_HG                | File: 1872808018.upk       (1393.4 KB)
+      Mô hình 3D   : HT_M_JDBZWuJiTaiNa, HT_M_JDPTBZWuJiTaiNa
+      Chuyển động  : HT_M_JDBZWuJiTaiNa_AnimSet_Walk, HT_M_JDPTBZWuJiTaiNa_AnimSet_Walk
+      Loại Bá Chủ  : JDPT - Đặc Biệt Đỉnh Cao (JueDing PuTong)
+--------------------------------------------------------------------------------
+[019] Pokémon Bá Chủ : HT_M_YanDi_Mat_HG                        | File: 1897944685.upk       (1063.2 KB)
+      Mô hình 3D   : HT_M_GMYanDi, HT_M_GMYanDi_Mat_Flash, HT_M_JDGMYanDi, HT_M_JDPTGMYanDi
+      Chuyển động  : HT_M_GMYanDi_AnimSet_Matinee, HT_M_JDGMYanDi_AnimSet_Walk, HT_M_JDPTGMYanDi_AnimSet_Walk
+      Loại Bá Chủ  : JDPT - Đặc Biệt Đỉnh Cao (JueDing PuTong)
+--------------------------------------------------------------------------------
+[020] Pokémon Bá Chủ : HT_M_MiLeDun02                           | File: 230997043.upk        (1551.5 KB)
+      Mô hình 3D   : HT_M_JDBZMiLeDun, HT_M_JDBZMiLeDun_Animsrt, HT_M_JDPTBZMiLeDun, HT_M_JDPTBZMiLeDun_Animsrt
+      Loại Bá Chủ  : JDPT - Đặc Biệt Đỉnh Cao (JueDing PuTong)
+--------------------------------------------------------------------------------
+[021] Pokémon Bá Chủ : HT_M_XuWuYiDe_Mat_Flash                  | File: 2343748543.upk       (1158.9 KB)
+      Mô hình 3D   : HT_M_JDBZXuWuYiDe, HT_M_JDPTBZXuWuYiDe
+      Chuyển động  : HT_M_JDBZXuWuYiDe_AnimSet_Walk, HT_M_JDPTBZXuWuYiDe_AnimSet_Walk
+      Loại Bá Chủ  : JDPT - Đặc Biệt Đỉnh Cao (JueDing PuTong)
+--------------------------------------------------------------------------------
+[022] Pokémon Bá Chủ : HT_M_JDPTGMHongLianKaiQi                 | File: 247794631.upk        (1091.4 KB)
+      Mô hình 3D   : HT_M_JDBZHongLianKaiQi, HT_M_JDGMHongLianKaiQi, HT_M_JDPTBZHongLianKaiQi, HT_M_JDPTGMHongLianKaiQi
+      Chuyển động  : HT_M_JDGMHongLianKaiQi_AnimSet_Walk, HT_M_JDPTBZHongLianKaiQi_AnimSet_Walk
+      Loại Bá Chủ  : JDPT - Đặc Biệt Đỉnh Cao (JueDing PuTong)
+--------------------------------------------------------------------------------
+[023] Pokémon Bá Chủ : HT_M_JiGeErDeWanQuanTi                   | File: 3820833512.upk       (2024.2 KB)
+      Mô hình 3D   : HT_M_JDGMYCJiGeErDeWanQuanTi, HT_M_JDPTGMYCJiGeErDeWanQuanTi
+      Chuyển động  : HT_M_JDGMYCJiGeErDeWanQuanTi_AnimSet_Walk, HT_M_JDPTGMYCJiGeErDeWanQuanTi_AnimSet_Walk
+      Loại Bá Chủ  : JDPT - Đặc Biệt Đỉnh Cao (JueDing PuTong)
+--------------------------------------------------------------------------------
+[024] Pokémon Bá Chủ : HT_M_JDPTBZCangYanRenGui                 | File: 3856896217.upk       (1268.8 KB)
+      Mô hình 3D   : HT_M_JDBZCangYanRenGui, HT_M_JDPTBZCangYanRenGui
+      Loại Bá Chủ  : JDPT - Đặc Biệt Đỉnh Cao (JueDing PuTong)
+--------------------------------------------------------------------------------
+[025] Pokémon Bá Chủ : HT_M_JDPTBZLvGangLong                    | File: 677020749.upk        ( 762.8 KB)
+      Mô hình 3D   : HT_M_JDBZLvGangLong, HT_M_JDLvGangLong02, HT_M_JDLvGangLong03, HT_M_JDPTBZLvGangLong
+      Loại Bá Chủ  : JDPT - Đặc Biệt Đỉnh Cao (JueDing PuTong)
+--------------------------------------------------------------------------------
+
+────────────────────────────────────────────────────────────────────────────────
+  === JD - Jue Ding (Đỉnh Cao Nhất) ===
+────────────────────────────────────────────────────────────────────────────────
+
+[026] Pokémon Bá Chủ : HT_M_JDLvGangLong02                      | File: 101034432.upk        ( 772.1 KB)
+      Mô hình 3D   : HT_M_JDGMLvGangLong, HT_M_JDLvGangLong02, HT_M_JDLvGangLong03, HT_M_JDPTGMLvGangLong
+      Loại Bá Chủ  : JD - Jue Ding (Đỉnh Cao Nhất)
+--------------------------------------------------------------------------------
+[027] Pokémon Bá Chủ : HT_M_JDPiKaQiu_AnimSet_Walk              | File: 2732909221.upk       ( 813.9 KB)
+      Mô hình 3D   : HT_M_JDPTPiKaQiu, HT_M_JDPiKaQiu
+      Chuyển động  : HT_M_JDPiKaQiu_AnimSet_Walk
+      Loại Bá Chủ  : JD - Jue Ding (Đỉnh Cao Nhất)
+--------------------------------------------------------------------------------
+[028] Pokémon Bá Chủ : HT_M_JDMeiLuTaiTan                       | File: 654127282.upk        ( 757.6 KB)
+      Mô hình 3D   : HT_M_JDMeiLuTaiTan, HT_M_JDPTMeiLuTaiTan
+      Chuyển động  : HT_M_JDMeiLuTaiTan_AnimSet_walk, HT_M_JDPTMeiLuTaiTan_AnimSet_walk
+      Loại Bá Chủ  : JD - Jue Ding (Đỉnh Cao Nhất)
+--------------------------------------------------------------------------------
+
+────────────────────────────────────────────────────────────────────────────────
+  === BZ - Bá Chủ (Overlord / 霸主) ===
+────────────────────────────────────────────────────────────────────────────────
+
+[029] Pokémon Bá Chủ : HT_M_DaiOuQiXiSiPuTongXing_Flash         | File: 1057455719.upk       ( 493.1 KB)
+      Mô hình 3D   : HT_M_BZDaiOuQiXiSi, HT_M_BZDaiOuQiXiSiPuTongXing, HT_M_BZDaiOuQiXiSi_BZFlash, HT_M_BZDaiOuQiXiSi_Mat_BZFlash
+      Chuyển động  : HT_M_BZDaiOuQiXiSiPuTongXing_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[030] Pokémon Bá Chủ : HT_M_HuaShiGuLong_Flash                  | File: 108955954.upk        ( 483.4 KB)
+      Mô hình 3D   : HT_M_BZHuaShiGuLong
+      Chuyển động  : HT_M_BZHuaShiGuLong_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[031] Pokémon Bá Chủ : HT_M_BZXuWuYiDeJSX                       | File: 1145167368.upk       ( 958.7 KB)
+      Mô hình 3D   : HT_M_BZXuWuYiDeJSX, HT_M_BZXuWuYiDeJSX_Flash
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[032] Pokémon Bá Chủ : HT_M_LuoQiYa                             | File: 1178422694.upk       ( 752.8 KB)
+      Mô hình 3D   : HT_M_BZPaLuQiYa_BZFlash, HT_M_GMPaLuQiYa, HT_M_GMPaLuQiYa_Mat_GMFlash
+      Chuyển động  : HT_M_GMPaLuQiYa_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[033] Pokémon Bá Chủ : HT_M_JDPTBZAnHeiQiuLeiMu_AnimSet_Walk    | File: 1196621608.upk       (1288.4 KB)
+      Mô hình 3D   : HT_M_BZAnHeiQiuLeiMu02_Mat_BZFlash, HT_M_BZAnHeiQiuLeiMu_Alpha, HT_M_BZAnHeiQiuLeiMu_BZFlash, HT_M_BZAnHeiQiuLeiMu_Mat_BZFlash, HT_M_JDBZAnHeiQiuLeiMu, HT_M_JDPTBZAnHeiQiuLeiMu
+      Chuyển động  : HT_M_JDBZAnHeiQiuLeiMu_AnimSet_Walk, HT_M_JDPTBZAnHeiQiuLeiMu_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[034] Pokémon Bá Chủ : HT_M_LuoQiYa                             | File: 1221134760.upk       ( 801.6 KB)
+      Mô hình 3D   : HT_M_BZQiYuanQiLaDiNa, HT_M_BZQiYuanQiLaDiNa_Flash
+      Chuyển động  : HT_M_BZQiYuanQiLaDiNa_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[035] Pokémon Bá Chủ : HT_M_BZKeLeiSeLiYa                       | File: 1222348555.upk       ( 229.8 KB)
+      Mô hình 3D   : HT_M_BZKeLeiSeLiYa, HT_M_BZKeLeiSeLiYa_BZFlash, HT_M_BZKeLeiSeLiYa_Mat_BZFlash
+      Chuyển động  : HT_M_BZKeLeiSeLiYa_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[036] Pokémon Bá Chủ : HT_M_JDPTDiAnXi                          | File: 1252745536.upk       (1387.5 KB)
+      Mô hình 3D   : HT_M_BZDiAnXi, HT_M_BZDiAnXi02, HT_M_BZDiAnXi_BZFlash, HT_M_BZDiAnXi_Mat_BZFlash, HT_M_JDDiAnXi, HT_M_JDPTDiAnXi
+      Chuyển động  : HT_M_JDDiAnXi_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[037] Pokémon Bá Chủ : HT_M_GMYiPeiErTaEr_Mat_GMFlash           | File: 1265725077.upk       ( 593.9 KB)
+      Mô hình 3D   : HT_M_BZYiPeiErTaEr, HT_M_BZYiPeiErTaEr_BZFlash, HT_M_GMYiPeiErTaEr, HT_M_GMYiPeiErTaEr_Mat_GMFlash
+      Chuyển động  : HT_M_GMYiPeiErTaEr_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[038] Pokémon Bá Chủ : HT_M_MegaDiAnXi01_Mat_HG                 | File: 1294290627.upk       (1670.4 KB)
+      Mô hình 3D   : HT_M_BZYanBaiQiuLeiMu_Alpha, HT_M_BZYanBaiQiuLeiMu_BZFlash, HT_M_BZYanBaiQiuLeiMu_Mat_BZFlash, HT_M_JDBZYanBaiQiuLeiMu, HT_M_JDPTBZYanBaiQiuLeiMu
+      Chuyển động  : HT_M_JDBZYanBaiQiuLeiMu_AnimSet_Walk, HT_M_JDPTBZYanBaiQiuLeiMu_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[039] Pokémon Bá Chủ : HT_M_LeiGong                             | File: 1314500279.upk       ( 625.2 KB)
+      Mô hình 3D   : HT_M_BZLeiGong, HT_M_BZLeiGong_BZFlash, HT_M_BZLeiGong_Mat_BZFlash
+      Chuyển động  : HT_M_BZLeiGong_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[040] Pokémon Bá Chủ : HT_M_JDGMDiAnXi_AnimSet_Walk             | File: 1315023499.upk       (1405.0 KB)
+      Mô hình 3D   : HT_M_BZDiAnXi, HT_M_BZDiAnXi02, HT_M_BZDiAnXi_BZFlash, HT_M_GMDiAnXi_Mat_GMFlash, HT_M_JDGMDiAnXi, HT_M_JDPTGMDiAnXi
+      Chuyển động  : HT_M_JDGMDiAnXi_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[041] Pokémon Bá Chủ : HT_M_HeiAnLuoQiYa_Flash                  | File: 1375561771.upk       ( 680.1 KB)
+      Mô hình 3D   : HT_M_BZHeiAnLuoQiYa
+      Chuyển động  : HT_M_BZHeiAnLuoQiYa_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[042] Pokémon Bá Chủ : HT_M_BZFeiLuoMeiLang                     | File: 1432718421.upk       ( 643.7 KB)
+      Mô hình 3D   : HT_M_BZFeiLuoMeiLang, HT_M_BZFeiLuoMeiLang01_Mat_Flash, HT_M_BZFeiLuoMeiLang_Flash, HT_M_BZFeiLuoMeiLang_Mat_Flash
+      Chuyển động  : HT_M_BZFeiLuoMeiLang_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[043] Pokémon Bá Chủ : HT_M_BZKaPuDieDie_Mat_BZFlash            | File: 1441183717.upk       ( 612.5 KB)
+      Mô hình 3D   : HT_M_BZKaPuDieDie, HT_M_BZKaPuDieDie02, HT_M_BZKaPuDieDie_Mat_BZFlash
+      Chuyển động  : HT_M_BZKaPuDieDie_AnimSet_walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[044] Pokémon Bá Chủ : HT_M_Heianfengwang_Flash                 | File: 1513836300.upk       ( 755.1 KB)
+      Mô hình 3D   : HT_M_BZHeiAnFengWang
+      Chuyển động  : HT_M_BZHeiAnFengWang_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[045] Pokémon Bá Chủ : HT_M_BZDaiOuQiXiSiFangYuXing_AnimSet_Walk | File: 1547627413.upk       ( 536.7 KB)
+      Mô hình 3D   : HT_M_BZDaiOuQiXiSiFangYuXing, HT_M_BZDaiOuQiXiSiFangYuXing_Mat_Flash
+      Chuyển động  : HT_M_BZDaiOuQiXiSiFangYuXing_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[046] Pokémon Bá Chủ : HT_M_HeZhongQiuLeiMu_AnimSet_Walk        | File: 1638179501.upk       ( 724.8 KB)
+      Mô hình 3D   : HT_M_BZHeZhongQiuLeiMu_01_Flash
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[047] Pokémon Bá Chủ : HT_M_JDMaXiaDuo_AnimSet_Walk             | File: 1662275884.upk       (1194.6 KB)
+      Mô hình 3D   : HT_M_BZMaXiaDuo, HT_M_JDMaXiaDuo, HT_M_JDPTMaXiaDuo
+      Chuyển động  : HT_M_JDMaXiaDuo_AnimSet_Walk, HT_M_JDPTMaXiaDuo_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[048] Pokémon Bá Chủ : HT_M_JiGeErDeWanQuanTi                   | File: 167811220.upk        ( 943.4 KB)
+      Mô hình 3D   : HT_M_BZJiGeErDeWanQuanTi, HT_M_BZJiGeErDeWanQuanTi_BZFlash, HT_M_GMJiGeErDeWanQuanTi, HT_M_GMJiGeErDeWanQuanTi_Mat_GMFlash
+      Chuyển động  : HT_M_GMJiGeErDeWanQuanTi_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[049] Pokémon Bá Chủ : HT_M_YanDi_Mat_HG                        | File: 1716032418.upk       ( 675.5 KB)
+      Mô hình 3D   : HT_M_BZYanDi
+      Chuyển động  : HT_M_BZYanDi_AnimSet_Matinee, HT_M_BZYanDi_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[050] Pokémon Bá Chủ : HT_M_BZDaiOuQiXiSiGongJiXing             | File: 1722305564.upk       ( 480.0 KB)
+      Mô hình 3D   : HT_M_BZDaiOuQiXiSiGongJiXing, HT_M_BZDaiOuQiXiSiGongJiXing_BZFlash, HT_M_BZDaiOuQiXiSiGongJiXing_Mat_BZFlash
+      Chuyển động  : HT_M_BZDaiOuQiXiSiGongJiXing_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[051] Pokémon Bá Chủ : HT_M_BZMeGaChaoMeng_AnimSet_Walk         | File: 1741088559.upk       ( 583.3 KB)
+      Mô hình 3D   : HT_M_BZMeGaChaoMeng
+      Chuyển động  : HT_M_BZMeGaChaoMeng_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[052] Pokémon Bá Chủ : HT_M_MiLeDun02                           | File: 1752474752.upk       ( 856.2 KB)
+      Mô hình 3D   : HT_M_BZMiLeDun, HT_M_BZMiLeDun_Animsrt
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[053] Pokémon Bá Chủ : HT_M_YiPeiErTaEr                         | File: 1763291901.upk       ( 580.4 KB)
+      Mô hình 3D   : HT_M_BZYiPeiErTaEr, HT_M_BZYiPeiErTaEr_BZFlash, HT_M_BZYiPeiErTaEr_Mat_BZFlash
+      Chuyển động  : HT_M_BZYiPeiErTaEr_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[054] Pokémon Bá Chủ : HT_M_BZBiKeTiNi_BZFlash                  | File: 1788192179.upk       ( 527.1 KB)
+      Mô hình 3D   : HT_M_BZBiKeTiNi, HT_M_BZBiKeTiNi_BZFlash, HT_M_BZBiKeTiNi_Mat_BZFlash, HT_M_JDbiketini
+      Chuyển động  : HT_M_JDbiketini_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[055] Pokémon Bá Chủ : HT_M_HuanYingBaZhe_Flash                 | File: 1842684641.upk       (1286.2 KB)
+      Mô hình 3D   : HT_M_BZHuanYingBaZhe
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[056] Pokémon Bá Chủ : HT_M_FengWang_Mat_HG                     | File: 1916854775.upk       ( 755.3 KB)
+      Mô hình 3D   : HT_M_BZFengWang
+      Chuyển động  : HT_M_BZFengWang_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[057] Pokémon Bá Chủ : HT_M_BZDianShuMu                         | File: 192229419.upk        ( 409.6 KB)
+      Mô hình 3D   : HT_M_BZDianShuMu, HT_M_BZDianShuMu_Mat_Flash
+      Chuyển động  : HT_M_BZDianShuMu_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[058] Pokémon Bá Chủ : HT_M_BZHaiZhiMoWu                        | File: 1952285706.upk       ( 650.4 KB)
+      Mô hình 3D   : HT_M_BZHaiZhiMoWu
+      Chuyển động  : HT_M_BZHaiZhiMoWu_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[059] Pokémon Bá Chủ : HT_M_BZAnHeiQiuLeiMu_AnimSet_Walk        | File: 2026670764.upk       ( 672.3 KB)
+      Mô hình 3D   : HT_M_BZAnHeiQiuLeiMu, HT_M_BZAnHeiQiuLeiMu02_Mat_BZFlash, HT_M_BZAnHeiQiuLeiMu_Alpha, HT_M_BZAnHeiQiuLeiMu_BZFlash, HT_M_BZAnHeiQiuLeiMu_Mat_BZFlash
+      Chuyển động  : HT_M_BZAnHeiQiuLeiMu_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[060] Pokémon Bá Chủ : HT_M_BZKaPuMouMou                        | File: 2050143993.upk       ( 268.2 KB)
+      Mô hình 3D   : HT_M_BZKaPuMouMou, HT_M_JDBZKaPuMouMou
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[061] Pokémon Bá Chủ : HT_M_EShiDaWang_Mat_HG                   | File: 2059766952.upk       ( 897.4 KB)
+      Mô hình 3D   : HT_M_BZEShiDaWang, HT_M_BZEShiDaWang_Mat_Flash
+      Chuyển động  : HT_M_BZEShiDaWang_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[062] Pokémon Bá Chủ : HT_M_BZGaiNuoSaiKeTe_Mat_Flash           | File: 2066414500.upk       ( 308.1 KB)
+      Mô hình 3D   : HT_M_BZGaiNuoSaiKeTe, HT_M_BZGaiNuoSaiKeTe_Mat_Flash
+      Chuyển động  : HT_M_BZGaiNuoSaiKeTe_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[063] Pokémon Bá Chủ : HT_M_MeiLuMeiTan                         | File: 2211816926.upk       ( 708.7 KB)
+      Mô hình 3D   : HT_M_BZMeiLuMeiTan_Mat_Flash, HT_M_JDMeiLuMeiTan, HT_M_JDPTMeiLuMeiTan
+      Chuyển động  : HT_M_JDMeiLuMeiTan_AnimSet_walk, HT_M_JDPTMeiLuMeiTan_AnimSet_walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[064] Pokémon Bá Chủ : HT_M_BZBoErKaiNiEn                       | File: 2223797684.upk       ( 350.6 KB)
+      Mô hình 3D   : HT_M_BZBoErKaiNiEn, HT_M_BZBoErKaiNiEn_Mat_Flash
+      Chuyển động  : HT_M_BZBoErKaiNiEn_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[065] Pokémon Bá Chủ : HT_M_LvGangQiaoLong02                    | File: 2226080480.upk       ( 829.7 KB)
+      Mô hình 3D   : HT_M_BZLvGangQiaoLong
+      Chuyển động  : HT_M_BZLvGangQiaoLong_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[066] Pokémon Bá Chủ : HT_M_BZGuLaDuo                           | File: 2254004521.upk       ( 374.9 KB)
+      Mô hình 3D   : HT_M_BZGuLaDuo, HT_M_BZGuLaDuo_Alpha, HT_M_BZGuLaDuo_Flash, HT_M_BZGuLaDuo_Mat_Flash, HT_M_BZGuLaDuo_liudong
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[067] Pokémon Bá Chủ : HT_M_KaPuMingMing_Flash                  | File: 2298700056.upk       ( 453.9 KB)
+      Mô hình 3D   : HT_M_BZKaPuMingMing, HT_M_BZKaPuMingMing_Mat_Flash
+      Chuyển động  : HT_M_BZKaPuMingMing_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[068] Pokémon Bá Chủ : HT_M_BZSuoErJiaLeiOu_AnimSet_Walk        | File: 235666401.upk        ( 837.8 KB)
+      Mô hình 3D   : HT_M_BZSuoErJiaLeiOu, HT_M_BZSuoErJiaLeiOu_BZFlash, HT_M_BZSuoErJiaLeiOu_Mat_BZFlash
+      Chuyển động  : HT_M_BZSuoErJiaLeiOu_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[069] Pokémon Bá Chủ : HT_M_ZheErNiYaSi_Mat_HG                  | File: 2364733498.upk       ( 503.5 KB)
+      Mô hình 3D   : HT_M_BZZheErNiYaSi, HT_M_BZZheErNiYaSi_BZFlash, HT_M_BZZheErNiYaSi_Mat_BZFlash
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[070] Pokémon Bá Chủ : HT_M_JDBZHongLianKaiQi_AnimSet_Walk      | File: 2375538404.upk       (1036.4 KB)
+      Mô hình 3D   : HT_M_BZHongLianKaiQi, HT_M_JDBZHongLianKaiQi, HT_M_JDPTBZHongLianKaiQi
+      Chuyển động  : HT_M_JDBZHongLianKaiQi_AnimSet_Walk, HT_M_JDPTBZHongLianKaiQi_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[071] Pokémon Bá Chủ : HT_M_YanDi_Mat_HG                        | File: 2450417544.upk       (1040.9 KB)
+      Mô hình 3D   : HT_M_BZYanDi, HT_M_JDBZYanDi, HT_M_JDPTBZYanDi
+      Chuyển động  : HT_M_BZYanDi_AnimSet_Matinee, HT_M_JDBZYanDi_AnimSet_Walk, HT_M_JDPTBZYanDi_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[072] Pokémon Bá Chủ : HT_M_DaiOuQiXiSiSuDuXing_Flash           | File: 2515590409.upk       ( 111.8 KB)
+      Mô hình 3D   : HT_M_BZDaiOuQiXiSiSuDuXing_BZFlash, HT_M_BZDaiOuQiXiSiSuDuXing_Mat_BZFlash
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[073] Pokémon Bá Chủ : HT_M_AErZhouSi_Mat_HG                    | File: 2675061450.upk       ( 354.8 KB)
+      Mô hình 3D   : HT_M_BZAErZhouSi
+      Chuyển động  : HT_M_BZAErZhouSi_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[074] Pokémon Bá Chủ : HT_M_JDPTBZAiMuLiDuo                     | File: 2680667610.upk       ( 759.4 KB)
+      Mô hình 3D   : HT_M_BZAiMuLiDuo_Mat_Flash, HT_M_JDBZAiMuLiDuo, HT_M_JDPTBZAiMuLiDuo
+      Chuyển động  : HT_M_JDPTBZAiMuLiDuo_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[075] Pokémon Bá Chủ : HT_M_AErZhouSi_Mat_HG                    | File: 270895106.upk        ( 437.9 KB)
+      Mô hình 3D   : HT_M_BZAErZhouSi_GangTie, HT_M_GMAErZhouSi_GangTie
+      Chuyển động  : HT_M_GMAErZhouSi_GangTie_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[076] Pokémon Bá Chủ : HT_M_LuoQiYa                             | File: 2739449330.upk       ( 392.2 KB)
+      Mô hình 3D   : HT_M_BZZhiYuJian, HT_M_BZZhiYuJian_BZFlash, HT_M_BZZhiYuJian_Mat_BZFlash
+      Chuyển động  : HT_M_BZZhiYuJian_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[077] Pokémon Bá Chủ : HT_M_BZHuPaJieFang_AnimSet_Walk          | File: 2750195408.upk       ( 964.0 KB)
+      Mô hình 3D   : HT_M_BZHuPaJieFang
+      Chuyển động  : HT_M_BZHuPaJieFang_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[078] Pokémon Bá Chủ : HT_M_AErZhouSi_Mat_HG                    | File: 285254567.upk        ( 767.0 KB)
+      Mô hình 3D   : HT_M_BZAErZhouSi_WuShuXing_Mat_Flash, HT_M_JDBZAErZhouSi_WuShuXing
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[079] Pokémon Bá Chủ : HT_M_BZHeZhongQiuLeiMu                   | File: 2869939120.upk       ( 856.5 KB)
+      Mô hình 3D   : HT_M_BZHeZhongQiuLeiMu, HT_M_BZHeZhongQiuLeiMu_01_Flash
+      Chuyển động  : HT_M_BZHeZhongQiuLeiMu_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[080] Pokémon Bá Chủ : HT_M_BZMeGaChaoMeng                      | File: 2876402668.upk       ( 608.4 KB)
+      Mô hình 3D   : HT_M_BZMeGaChaoMeng, HT_M_GMMeGaChaoMeng
+      Chuyển động  : HT_M_GMMeGaChaoMeng_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[081] Pokémon Bá Chủ : HT_M_BZYanBaiQiuLeiMu_AnimSet_Walk       | File: 2890351946.upk       ( 811.1 KB)
+      Mô hình 3D   : HT_M_BZYanBaiQiuLeiMu, HT_M_BZYanBaiQiuLeiMu_Alpha, HT_M_BZYanBaiQiuLeiMu_BZFlash, HT_M_BZYanBaiQiuLeiMu_Mat_BZFlash
+      Chuyển động  : HT_M_BZYanBaiQiuLeiMu_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[082] Pokémon Bá Chủ : HT_M_JiGeErDeWanQuanTi                   | File: 2891216970.upk       ( 908.9 KB)
+      Mô hình 3D   : HT_M_BZJiGeErDeWanQuanTi, HT_M_BZJiGeErDeWanQuanTi_BZFlash, HT_M_BZJiGeErDeWanQuanTi_Mat_BZFlash
+      Chuyển động  : HT_M_BZJiGeErDeWanQuanTi_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[083] Pokémon Bá Chủ : HT_M_GMYanBaiQiuLeiMu_Mat_GMFlash        | File: 292837857.upk        (1733.4 KB)
+      Mô hình 3D   : HT_M_BZYanBaiQiuLeiMu_Alpha, HT_M_BZYanBaiQiuLeiMu_BZFlash, HT_M_GMYanBaiQiuLeiMu_Mat_GMFlash, HT_M_JDGMYanBaiQiuLeiMu, HT_M_JDPTGMYanBaiQiuLeiMu
+      Chuyển động  : HT_M_JDGMYanBaiQiuLeiMu_AnimSet_Walk, HT_M_JDPTGMYanBaiQiuLeiMu_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[084] Pokémon Bá Chủ : HT_M_BZHongLianKaiQi                     | File: 2986976096.upk       ( 523.4 KB)
+      Mô hình 3D   : HT_M_BZHongLianKaiQi
+      Chuyển động  : HT_M_BZHongLianKaiQi_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[085] Pokémon Bá Chủ : HT_M_LeiGong                             | File: 2998323537.upk       ( 653.6 KB)
+      Mô hình 3D   : HT_M_BZLeiGong_BZFlash, HT_M_GMLeiGong, HT_M_GMLeiGong_Mat_BZFlash
+      Chuyển động  : HT_M_GMLeiGong_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[086] Pokémon Bá Chủ : HT_M_BZKaiLuDiOu_AnimSet_Walk            | File: 3059848805.upk       ( 486.8 KB)
+      Mô hình 3D   : HT_M_BZKaiLuDiOu, HT_M_BZKaiLuDiOu_BZFlash
+      Chuyển động  : HT_M_BZKaiLuDiOu_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[087] Pokémon Bá Chủ : HT_M_BZXuWuYiDeJSX                       | File: 3137724799.upk       ( 893.9 KB)
+      Mô hình 3D   : HT_M_BZXuWuYiDeJSX, HT_M_BZXuWuYiDeJSX_Flash
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[088] Pokémon Bá Chủ : HT_M_JDPTGMAnHeiQiuLeiMu                 | File: 3288343051.upk       ( 902.4 KB)
+      Mô hình 3D   : HT_M_BZAnHeiQiuLeiMu_BZFlash, HT_M_JDGMAnHeiQiuLeiMu, HT_M_JDPTGMAnHeiQiuLeiMu
+      Chuyển động  : HT_M_JDGMAnHeiQiuLeiMu_AnimSet_Walk, HT_M_JDPTGMAnHeiQiuLeiMu_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[089] Pokémon Bá Chủ : HT_M_BZMaXiaDuo_AnimSet_Walk             | File: 3306200869.upk       ( 638.8 KB)
+      Mô hình 3D   : HT_M_BZMaXiaDuo
+      Chuyển động  : HT_M_BZMaXiaDuo_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[090] Pokémon Bá Chủ : HT_M_HeiAnDiYaLuKa_Alpha                 | File: 3371651240.upk       ( 701.8 KB)
+      Mô hình 3D   : HT_M_BZHeiAnDiYaLuKa
+      Chuyển động  : HT_M_BZHeiAnDiYaLuKa_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[091] Pokémon Bá Chủ : HT_M_ALuoLaChuanShanShu_mask02           | File: 3407996088.upk       ( 730.7 KB)
+      Mô hình 3D   : HT_M_BZDizhimowu
+      Chuyển động  : HT_M_BZDizhimowu_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[092] Pokémon Bá Chủ : HT_M_BZKaPuQiQi01                        | File: 3413066954.upk       ( 486.9 KB)
+      Mô hình 3D   : HT_M_BZKaPuQiQi, HT_M_BZKaPuQiQi01
+      Chuyển động  : HT_M_BZKaPuQiQi_AnimSet_WalK
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[093] Pokémon Bá Chủ : HT_M_BZWuJiTaiNa_AnimSet_Walk            | File: 342859954.upk        ( 681.8 KB)
+      Mô hình 3D   : HT_M_BZWuJiTaiNa
+      Chuyển động  : HT_M_BZWuJiTaiNa_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[094] Pokémon Bá Chủ : HT_M_BZBiKeTiNi_BZFlash                  | File: 3432082362.upk       ( 243.9 KB)
+      Mô hình 3D   : HT_M_BZBiKeTiNi, HT_M_BZBiKeTiNi_BZFlash, HT_M_BZBiKeTiNi_Mat_BZFlash
+      Chuyển động  : HT_M_BZBiKeTiNi_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[095] Pokémon Bá Chủ : HT_M_BZXueLaBi_BZFlash                   | File: 3436311081.upk       ( 813.6 KB)
+      Mô hình 3D   : HT_M_BZXueLaBi_BZFlash, HT_M_BZXueLaBi_Mat_BZFlash, HT_M_JDPTXueLaBi, HT_M_JDXueLaBi
+      Chuyển động  : HT_M_JDPTXueLaBi_AnimSet_Walk, HT_M_JDXueLaBi_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[096] Pokémon Bá Chủ : HT_M_ShuiJingDaYanShe_Mat_Flash          | File: 3472063830.upk       ( 320.3 KB)
+      Mô hình 3D   : HT_M_BZShuiJingDaYanShe
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[097] Pokémon Bá Chủ : HT_M_LongJuanYunLingShou_Flash           | File: 3486143771.upk       ( 516.0 KB)
+      Mô hình 3D   : HT_M_BZLongJuanYunLingShou
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[098] Pokémon Bá Chủ : HT_M_ALuoLaChuanShanShu_mask02           | File: 3493012167.upk       ( 911.4 KB)
+      Mô hình 3D   : HT_M_BZJieLaAoLa, HT_M_BZJieLaAoLa_BZFlash, HT_M_BZJieLaAoLa_Mat_BZFlash
+      Chuyển động  : HT_M_BZJieLaAoLa_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[099] Pokémon Bá Chủ : HT_M_SuoLuoYaKe_Flash                    | File: 3551768318.upk       ( 438.0 KB)
+      Mô hình 3D   : HT_M_BZSuoLuoYaKe
+      Chuyển động  : HT_M_BZSuoLuoYaKe_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[100] Pokémon Bá Chủ : HT_M_BZLeiDianYunLingShou_AnimSet_Walk   | File: 3601799085.upk       ( 438.8 KB)
+      Mô hình 3D   : HT_M_BZLeiDianYunLingShou, HT_M_BZLeiDianYunLingShou_Mat_BZFlash
+      Chuyển động  : HT_M_BZLeiDianYunLingShou_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[101] Pokémon Bá Chủ : HT_M_XuWuYiDe_Mat_Flash                  | File: 3639080158.upk       ( 618.3 KB)
+      Mô hình 3D   : HT_M_BZXuWuYiDe
+      Chuyển động  : HT_M_BZXuWuYiDe_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[102] Pokémon Bá Chủ : HT_M_BZCangYanRenGui                     | File: 3665683805.upk       ( 622.2 KB)
+      Mô hình 3D   : HT_M_BZCangYanRenGui
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[103] Pokémon Bá Chủ : HT_M_BZDaKeLaiYi_Flash                   | File: 3690205469.upk       ( 571.9 KB)
+      Mô hình 3D   : HT_M_BZDaKeLaiYi, HT_M_BZDaKeLaiYi_Flash, HT_M_BZDaKeLaiYi_Mat_Flash
+      Chuyển động  : HT_M_BZDaKeLaiYi_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[104] Pokémon Bá Chủ : HT_M_AErZhouSi_Mat_HG                    | File: 3693510494.upk       ( 380.2 KB)
+      Mô hình 3D   : HT_M_BZAErZhouSi_GangTie
+      Chuyển động  : HT_M_BZAErZhouSi_GangTie_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[105] Pokémon Bá Chủ : HT_M_BZPaLuQiYa                          | File: 3765022072.upk       (1065.0 KB)
+      Mô hình 3D   : HT_M_BZPaLuQiYa, HT_M_BZPaLuQiYa_BZFlash, HT_M_BZPaLuQiYa_Mat_BZFlash
+      Chuyển động  : HT_M_BZPaLuQiYa_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[106] Pokémon Bá Chủ : HT_M_BZDiYaLuKa_BZFlash                  | File: 3767336531.upk       ( 467.3 KB)
+      Mô hình 3D   : HT_M_BZDiYaLuKa, HT_M_BZDiYaLuKa_BZFlash, HT_M_BZDiYaLuKa_Mat_BZFlash
+      Chuyển động  : HT_M_BZDiYaLuKa_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[107] Pokémon Bá Chủ : HT_M_AErZhouSi_Mat_HG                    | File: 3782942118.upk       ( 757.9 KB)
+      Mô hình 3D   : HT_M_BZAErZhouSi_WuShuXing, HT_M_BZAErZhouSi_WuShuXing_Mat_Flash
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[108] Pokémon Bá Chủ : HT_M_BZXueLaBi_AnimSet_Walk              | File: 3783799717.upk       ( 334.0 KB)
+      Mô hình 3D   : HT_M_BZXueLaBi, HT_M_BZXueLaBi_BZFlash, HT_M_BZXueLaBi_Mat_BZFlash
+      Chuyển động  : HT_M_BZXueLaBi_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[109] Pokémon Bá Chủ : HT_M_DaiOuQiXiSiSuDuXing                 | File: 3794783207.upk       ( 333.7 KB)
+      Mô hình 3D   : HT_M_BZDaiOuQiXiSiSuDuXing, HT_M_BZDaiOuQiXiSiSuDuXing_BZFlash, HT_M_BZDaiOuQiXiSiSuDuXing_Mat_BZFlash
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[110] Pokémon Bá Chủ : HT_M_AiMuLiDuo_Flash                     | File: 3825784122.upk       ( 431.6 KB)
+      Mô hình 3D   : HT_M_BZAiMuLiDuo, HT_M_BZAiMuLiDuo_Mat_Flash
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[111] Pokémon Bá Chủ : HT_M_AErZhouSi_Mat_BZ_Flash              | File: 3837614634.upk       ( 363.2 KB)
+      Mô hình 3D   : HT_M_BZAErZhouSi, HT_M_JDBZAErZhouSi
+      Chuyển động  : HT_M_JDBZAErZhouSi_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[112] Pokémon Bá Chủ : HT_M_WuJiTaiNa                           | File: 3945504709.upk       ( 664.0 KB)
+      Mô hình 3D   : HT_M_BZWuJiTaiNa
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[113] Pokémon Bá Chủ : HT_M_LuoQiYa                             | File: 3948558332.upk       ( 799.6 KB)
+      Mô hình 3D   : HT_M_BZLuoQiYa
+      Chuyển động  : HT_M_BZLuoQiYa_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[114] Pokémon Bá Chủ : HT_M_DaiOuQiXiSiSuDuXing                 | File: 3977909204.upk       ( 352.7 KB)
+      Mô hình 3D   : HT_M_BZDaiOuQiXiSiSuDuXing, HT_M_BZDaiOuQiXiSiSuDuXing_BZFlash, HT_M_BZDaiOuQiXiSiSuDuXing_Mat_BZFlash
+      Chuyển động  : HT_M_BZDaiOuQiXiSiSuDuXing_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[115] Pokémon Bá Chủ : HT_M_BZFeiLuoMeiLang_Flash               | File: 40130391.upk         ( 135.4 KB)
+      Mô hình 3D   : HT_M_BZFeiLuoMeiLang_Flash
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[116] Pokémon Bá Chủ : HT_M_GMYanBaiQiuLeiMu                    | File: 4027994728.upk       ( 848.4 KB)
+      Mô hình 3D   : HT_M_BZYanBaiQiuLeiMu_Alpha, HT_M_BZYanBaiQiuLeiMu_BZFlash, HT_M_GMYanBaiQiuLeiMu, HT_M_GMYanBaiQiuLeiMu_Mat_GMFlash
+      Chuyển động  : HT_M_GMYanBaiQiuLeiMu_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[117] Pokémon Bá Chủ : HT_M_BZJieKeLuoMu                        | File: 4063420160.upk       ( 403.2 KB)
+      Mô hình 3D   : HT_M_BZJieKeLuoMu, HT_M_BZJieKeLuoMu_BZFlash, HT_M_BZJieKeLuoMu_Mat_BZFlash
+      Chuyển động  : HT_M_BZJieKeLuoMu_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[118] Pokémon Bá Chủ : HT_M_ALuoLaChuanShanShu_mask02           | File: 4116567172.upk       ( 919.2 KB)
+      Mô hình 3D   : HT_M_BZLeiDianYunLingShou, HT_M_BZLeiDianYunLingShou_Mat_BZFlash, HT_M_JDBZLeiDianYunLingShou, HT_M_JDPTBZLeiDianYunLingShou
+      Chuyển động  : HT_M_JDBZLeiDianYunLingShou_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[119] Pokémon Bá Chủ : HT_M_XiDuoLanEn_Flash                    | File: 4148368212.upk       ( 408.1 KB)
+      Mô hình 3D   : HT_M_BZXiDuoLanEn
+      Chuyển động  : HT_M_BZXiDuoLanEn_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[120] Pokémon Bá Chủ : HT_M_LuNaiYaLa                           | File: 4166172280.upk       ( 568.6 KB)
+      Mô hình 3D   : HT_M_BZLuNaiYaLa, HT_M_BZLuNaiYaLa_BZFlash, HT_M_BZLuNaiYaLa_Mat_BZFlash
+      Chuyển động  : HT_M_BZLuNaiYaLa_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[121] Pokémon Bá Chủ : HT_M_GMAnHeiQiuLeiMu                     | File: 4221458319.upk       ( 703.2 KB)
+      Mô hình 3D   : HT_M_BZAnHeiQiuLeiMu_BZFlash, HT_M_GMAnHeiQiuLeiMu
+      Chuyển động  : HT_M_GMAnHeiQiuLeiMu_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[122] Pokémon Bá Chủ : HT_M_BZGuLeDun_Animset                   | File: 4225446469.upk       ( 982.1 KB)
+      Mô hình 3D   : HT_M_BZGuLeDun, HT_M_BZGuLeDun_Animset
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[123] Pokémon Bá Chủ : HT_M_BZJiLaQi_Mat_Flash                  | File: 4254436872.upk       ( 438.0 KB)
+      Mô hình 3D   : HT_M_BZJiLaQi, HT_M_BZJiLaQi_Mat_Flash
+      Chuyển động  : HT_M_BZJiLaQi_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[124] Pokémon Bá Chủ : HT_M_BZKaPuMouMou                        | File: 4261430821.upk       ( 263.7 KB)
+      Mô hình 3D   : HT_M_BZKaPuMouMou
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[125] Pokémon Bá Chủ : HT_M_BZChaoMengX_Mat_BZFlash             | File: 4269866484.upk       ( 380.5 KB)
+      Mô hình 3D   : HT_M_BZChaoMengX, HT_M_BZChaoMengX_BZFlash, HT_M_BZChaoMengX_Mat_BZFlash
+      Chuyển động  : HT_M_BZChaoMengX_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[126] Pokémon Bá Chủ : HT_M_MAGALieKongZuo_Flash                | File: 460374990.upk        (1389.8 KB)
+      Mô hình 3D   : HT_M_BZMegaLieKongZuo, HT_M_BZMegaLieKongZuo_Mat_BZFlash
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[127] Pokémon Bá Chủ : HT_M_ALuoLaChuanShanShu_mask02           | File: 478653956.upk        ( 810.5 KB)
+      Mô hình 3D   : HT_M_BZJieLaAoLa_BZFlash, HT_M_GMJieLaAoLa, HT_M_GMJieLaAoLa_BZFlash, HT_M_GMJieLaAoLa_Mat_BZFlash
+      Chuyển động  : HT_M_GMJieLaAoLa_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[128] Pokémon Bá Chủ : HT_M_DaiOuQiXiSiPuTongXing_Flash         | File: 493855247.upk        ( 457.7 KB)
+      Mô hình 3D   : HT_M_BZDaiOuQiXiSi, HT_M_BZDaiOuQiXiSiPuTongXing, HT_M_BZDaiOuQiXiSi_BZFlash, HT_M_BZDaiOuQiXiSi_Mat_BZFlash
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[129] Pokémon Bá Chủ : HT_M_MeGaChaoMengX                       | File: 495663542.upk        (1346.9 KB)
+      Mô hình 3D   : HT_M_BZZhuangJiaChaoMeng
+      Chuyển động  : HT_M_BZZhuangJiaChaoMeng_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[130] Pokémon Bá Chủ : HT_M_XiaoZhiPiKaQiu                      | File: 51136587.upk         ( 330.7 KB)
+      Mô hình 3D   : HT_M_BZXiaoZhiPiKaQiu
+      Chuyển động  : HT_M_BZXiaoZhiPiKaQiu_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[131] Pokémon Bá Chủ : HT_M_BZAnHeiChaoMengX_Flash              | File: 539785303.upk        (1359.1 KB)
+      Mô hình 3D   : HT_M_BZAnHeiChaoMengX_Flash, HT_M_GMAnHeiChaoMengX
+      Chuyển động  : HT_M_GMAnHeiChaoMengX_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[132] Pokémon Bá Chủ : HT_M_MegaDiAnXi01_Mat_HG                 | File: 555079318.upk        (1449.9 KB)
+      Mô hình 3D   : HT_M_BZFengWang, HT_M_JDFengWang
+      Chuyển động  : HT_M_JDFengWang_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[133] Pokémon Bá Chủ : HT_M_BZDiAnXi                            | File: 576171782.upk        ( 743.7 KB)
+      Mô hình 3D   : HT_M_BZDiAnXi, HT_M_BZDiAnXi02, HT_M_BZDiAnXi_BZFlash, HT_M_GMDiAnXi, HT_M_GMDiAnXi_Mat_GMFlash
+      Chuyển động  : HT_M_GMDiAnXi_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[134] Pokémon Bá Chủ : HT_M_BZDaiOuQiXiSiGongJiXing             | File: 591874986.upk        ( 449.3 KB)
+      Mô hình 3D   : HT_M_BZDaiOuQiXiSiGongJiXing, HT_M_BZDaiOuQiXiSiGongJiXing_BZFlash, HT_M_BZDaiOuQiXiSiGongJiXing_Mat_BZFlash
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[135] Pokémon Bá Chủ : HT_M_BZGaiNuoSaiKeTe_Mat_Flash           | File: 605868498.upk        ( 327.7 KB)
+      Mô hình 3D   : HT_M_BZGaiNuoSaiKeTe_HuoYan, HT_M_BZGaiNuoSaiKeTe_Mat_Flash
+      Chuyển động  : HT_M_BZGaiNuoSaiKeTe_HuoYan_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[136] Pokémon Bá Chủ : HT_M_BZMaJiYaNa_AnimSet_Walk             | File: 628383081.upk        ( 320.0 KB)
+      Mô hình 3D   : HT_M_BZMaJiYaNa
+      Chuyển động  : HT_M_BZMaJiYaNa_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[137] Pokémon Bá Chủ : HT_M_BZChaoJiPengHuoLong                 | File: 633717889.upk        ( 567.8 KB)
+      Mô hình 3D   : HT_M_BZChaoJiPengHuoLong
+      Chuyển động  : HT_M_BZChaoJiPengHuoLong_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[138] Pokémon Bá Chủ : HT_M_MeiLuMeiTan                         | File: 6463697.upk          ( 425.1 KB)
+      Mô hình 3D   : HT_M_BZMeiLuMeiTan, HT_M_BZMeiLuMeiTan_Mat_Flash
+      Chuyển động  : HT_M_BZMeiLuMeiTan_AnimSet_walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[139] Pokémon Bá Chủ : HT_M_BZDiAnXi                            | File: 647849165.upk        ( 727.3 KB)
+      Mô hình 3D   : HT_M_BZDiAnXi, HT_M_BZDiAnXi02, HT_M_BZDiAnXi_BZFlash, HT_M_BZDiAnXi_Mat_BZFlash
+      Chuyển động  : HT_M_BZDiAnXi_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[140] Pokémon Bá Chủ : HT_M_BZBaoJiWen_AnimSet_Walk             | File: 675128640.upk        ( 434.9 KB)
+      Mô hình 3D   : HT_M_BZBaoJiWen, HT_M_BZBaoJiWen_BZFlash, HT_M_BZBaoJiWen_Mat_BZFlash
+      Chuyển động  : HT_M_BZBaoJiWen_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[141] Pokémon Bá Chủ : HT_M_XiaoZhiJiaHeRengWa_Mat_HG           | File: 681386589.upk        ( 710.1 KB)
+      Mô hình 3D   : HT_M_BZJiaHeRenWa
+      Chuyển động  : HT_M_BZJiaHeRenWa_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[142] Pokémon Bá Chủ : HT_M_LeiLeiShi_Flash                     | File: 685426151.upk        ( 474.7 KB)
+      Mô hình 3D   : HT_M_BZLeiLeiShou
+      Chuyển động  : HT_M_BZLeiLeiShou_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[143] Pokémon Bá Chủ : HT_M_LeiXiLaMu                           | File: 712662524.upk        ( 663.3 KB)
+      Mô hình 3D   : HT_M_BZLeiXiLaMu, HT_M_BZLeiXiLaMu_BZFlash, HT_M_BZLeiXiLaMu_Mat_BZFlash
+      Chuyển động  : HT_M_BZLeiXiLaMu_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[144] Pokémon Bá Chủ : HT_M_JDLieKongZuo                        | File: 808516416.upk        (3920.1 KB)
+      Mô hình 3D   : HT_M_BZMegaLieKongZuo_Mat_BZFlash, HT_M_JDLieKongZuo, HT_M_JDPTLieKongZuo
+      Chuyển động  : HT_M_JDLieKongZuo_AnimSet_Walk, HT_M_JDPTLieKongZuo_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[145] Pokémon Bá Chủ : HT_M_BZShuiJun_AnimSet_Walk              | File: 822953940.upk        ( 595.3 KB)
+      Mô hình 3D   : HT_M_BZShuiJun
+      Chuyển động  : HT_M_BZShuiJun_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[146] Pokémon Bá Chủ : HT_M_BZAnHeiChaoMengX_Flash              | File: 829382150.upk        (1322.0 KB)
+      Mô hình 3D   : HT_M_BZAnHeiChaoMengX, HT_M_BZAnHeiChaoMengX_Flash
+      Chuyển động  : HT_M_BZAnHeiChaoMengX_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[147] Pokémon Bá Chủ : HT_M_GMChaoMengX_AnimSet_Walk            | File: 842297655.upk        ( 409.7 KB)
+      Mô hình 3D   : HT_M_BZChaoMengX_BZFlash, HT_M_GMChaoMengX, HT_M_GMChaoMengX_Mat_BZFlash
+      Chuyển động  : HT_M_GMChaoMengX_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[148] Pokémon Bá Chủ : HT_M_MAGALieKongZuo_Flash                | File: 892333635.upk        (1389.8 KB)
+      Mô hình 3D   : HT_M_BZMegaLieKongZuo, HT_M_BZMegaLieKongZuo_Mat_BZFlash
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[149] Pokémon Bá Chủ : HT_M_AErZhouSi_Mat_HG                    | File: 929152558.upk        ( 385.4 KB)
+      Mô hình 3D   : HT_M_BZAErZhouSi_GangTie, HT_M_JDBZAErZhouSi_GangTie
+      Chuyển động  : HT_M_JDBZAErZhouSi_GangTie_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+[150] Pokémon Bá Chủ : HT_M_BZMaJiYaNaHunXin                    | File: 974821670.upk        ( 410.5 KB)
+      Mô hình 3D   : HT_M_BZMaJiYaNaHunXin
+      Chuyển động  : HT_M_BZMaJiYaNaHunXin_AnimSet_Walk
+      Loại Bá Chủ  : BZ - Bá Chủ (Overlord / 霸主)
+--------------------------------------------------------------------------------
+
+────────────────────────────────────────────────────────────────────────────────
+  === GM - Gao Meng (Cực Mạnh / 高猛) ===
+────────────────────────────────────────────────────────────────────────────────
+
+[151] Pokémon Bá Chủ : HT_M_GMDiYaLuKa                          | File: 1188568717.upk       ( 496.0 KB)
+      Mô hình 3D   : HT_M_GMDiYaLuKa
+      Chuyển động  : HT_M_GMDiYaLuKa_AnimSet_Walk
+      Loại Bá Chủ  : GM - Gao Meng (Cực Mạnh / 高猛)
+--------------------------------------------------------------------------------
+[152] Pokémon Bá Chủ : HT_M_GMGuLeDun                           | File: 120870307.upk        (1004.2 KB)
+      Mô hình 3D   : HT_M_GMGuLeDun
+      Loại Bá Chủ  : GM - Gao Meng (Cực Mạnh / 高猛)
+--------------------------------------------------------------------------------
+[153] Pokémon Bá Chủ : HT_M_AErZhouSi_Mat_GM_Flash              | File: 1405533705.upk       ( 377.6 KB)
+      Mô hình 3D   : HT_M_GMAErZhouSi
+      Chuyển động  : HT_M_GMAErZhouSi_AnimSet_Walk
+      Loại Bá Chủ  : GM - Gao Meng (Cực Mạnh / 高猛)
+--------------------------------------------------------------------------------
+[154] Pokémon Bá Chủ : HT_M_GMCangYanRenGui                     | File: 1496266878.upk       ( 643.0 KB)
+      Mô hình 3D   : HT_M_GMCangYanRenGui
+      Loại Bá Chủ  : GM - Gao Meng (Cực Mạnh / 高猛)
+--------------------------------------------------------------------------------
+[155] Pokémon Bá Chủ : HT_M_KaPuMingMing_Flash                  | File: 1603789342.upk       ( 488.9 KB)
+      Mô hình 3D   : HT_M_GMKaPuMingMing, HT_M_GMKaPuMingMing_Mat_Flash
+      Chuyển động  : HT_M_GMKaPuMingMing_AnimSet_Walk
+      Loại Bá Chủ  : GM - Gao Meng (Cực Mạnh / 高猛)
+--------------------------------------------------------------------------------
+[156] Pokémon Bá Chủ : HT_M_JiGeErDeWanQuanTi                   | File: 2086925375.upk       (1185.4 KB)
+      Mô hình 3D   : HT_M_GMYCJiGeErDeWanQuanTi
+      Chuyển động  : HT_M_GMYCJiGeErDeWanQuanTi_AnimSet_Walk
+      Loại Bá Chủ  : GM - Gao Meng (Cực Mạnh / 高猛)
+--------------------------------------------------------------------------------
+[157] Pokémon Bá Chủ : HT_M_GMXuWuYiDe                          | File: 2125665280.upk       ( 644.3 KB)
+      Mô hình 3D   : HT_M_GMXuWuYiDe, HT_M_GMXuWuYiDe_01_Mat_Flash, HT_M_GMXuWuYiDe_Mat_Flash
+      Chuyển động  : HT_M_GMXuWuYiDe_AnimSet_Walk
+      Loại Bá Chủ  : GM - Gao Meng (Cực Mạnh / 高猛)
+--------------------------------------------------------------------------------
+[158] Pokémon Bá Chủ : HT_M_YanDi_Mat_HG                        | File: 2238095943.upk       ( 701.0 KB)
+      Mô hình 3D   : HT_M_GMYanDi, HT_M_GMYanDi_Mat_Flash
+      Chuyển động  : HT_M_GMYanDi_AnimSet_Matinee, HT_M_GMYanDi_AnimSet_Walk
+      Loại Bá Chủ  : GM - Gao Meng (Cực Mạnh / 高猛)
+--------------------------------------------------------------------------------
+[159] Pokémon Bá Chủ : HT_M_GMMiLeDun_Animset                   | File: 2493236070.upk       ( 876.1 KB)
+      Mô hình 3D   : HT_M_GMMiLeDun, HT_M_GMMiLeDun_Animset
+      Loại Bá Chủ  : GM - Gao Meng (Cực Mạnh / 高猛)
+--------------------------------------------------------------------------------
+[160] Pokémon Bá Chủ : HT_M_gmShuiJun_Mat_Flash                 | File: 3454148658.upk       ( 614.7 KB)
+      Mô hình 3D   : HT_M_GMShuiJun
+      Chuyển động  : HT_M_GMShuiJun_AnimSet_Walk
+      Loại Bá Chủ  : GM - Gao Meng (Cực Mạnh / 高猛)
+--------------------------------------------------------------------------------
+[161] Pokémon Bá Chủ : HT_M_KaPuMouMou_GM_Mat_Flash             | File: 3495914408.upk       ( 285.8 KB)
+      Mô hình 3D   : HT_M_GMKaPuMouMou
+      Loại Bá Chủ  : GM - Gao Meng (Cực Mạnh / 高猛)
+--------------------------------------------------------------------------------
+[162] Pokémon Bá Chủ : HT_M_FengWang                            | File: 3558080809.upk       ( 724.5 KB)
+      Mô hình 3D   : HT_M_GMFengWang
+      Loại Bá Chủ  : GM - Gao Meng (Cực Mạnh / 高猛)
+--------------------------------------------------------------------------------
+[163] Pokémon Bá Chủ : HT_M_GMLvGangQiaoLong_AnimSet_Walk       | File: 3640548802.upk       ( 850.2 KB)
+      Mô hình 3D   : HT_M_GMLvGangQiaoLong
+      Chuyển động  : HT_M_GMLvGangQiaoLong_AnimSet_Walk
+      Loại Bá Chủ  : GM - Gao Meng (Cực Mạnh / 高猛)
+--------------------------------------------------------------------------------
+[164] Pokémon Bá Chủ : HT_M_GMXiDuoLanEn_AnimSet_Walk           | File: 3642506969.upk       ( 433.4 KB)
+      Mô hình 3D   : HT_M_GMXiDuoLanEn, HT_M_GMXiDuoLanEn_GMFlash
+      Chuyển động  : HT_M_GMXiDuoLanEn_AnimSet_Walk
+      Loại Bá Chủ  : GM - Gao Meng (Cực Mạnh / 高猛)
+--------------------------------------------------------------------------------
+[165] Pokémon Bá Chủ : HT_M_GMDaKeLaiYi_Mat_Flash               | File: 390110686.upk        ( 596.3 KB)
+      Mô hình 3D   : HT_M_GMDaKeLaiYi, HT_M_GMDaKeLaiYi_Flash, HT_M_GMDaKeLaiYi_Mat_Flash
+      Chuyển động  : HT_M_GMDaKeLaiYi_AnimSet_Walk
+      Loại Bá Chủ  : GM - Gao Meng (Cực Mạnh / 高猛)
+--------------------------------------------------------------------------------
+[166] Pokémon Bá Chủ : HT_M_GMLuoQiYa                           | File: 397758490.upk        ( 812.6 KB)
+      Mô hình 3D   : HT_M_GMLuoQiYa
+      Chuyển động  : HT_M_GMLuoQiYa_AnimSet_Walk
+      Loại Bá Chủ  : GM - Gao Meng (Cực Mạnh / 高猛)
+--------------------------------------------------------------------------------
+[167] Pokémon Bá Chủ : HT_M_AErZhouSi_Mat_HG                    | File: 398650704.upk        ( 862.3 KB)
+      Mô hình 3D   : HT_M_GMAErZhouSi_WuShuXing, HT_M_GMAErZhouSi_WuShuXing_Mat_Flash
+      Chuyển động  : HT_M_GMAErZhouSi_WuShuXing_AnimSet_Walk
+      Loại Bá Chủ  : GM - Gao Meng (Cực Mạnh / 高猛)
+--------------------------------------------------------------------------------
+[168] Pokémon Bá Chủ : HT_M_GMQiYuanQiLaDiNa                    | File: 4003326326.upk       ( 834.5 KB)
+      Mô hình 3D   : HT_M_GMQiYuanQiLaDiNa, HT_M_GMQiYuanQiLaDiNa_Flash
+      Chuyển động  : HT_M_GMQiYuanQiLaDiNa_AnimSet_Walk
+      Loại Bá Chủ  : GM - Gao Meng (Cực Mạnh / 高猛)
+--------------------------------------------------------------------------------
+[169] Pokémon Bá Chủ : HT_M_GMAiMuLiDuo_AnimSet_Walk            | File: 683432441.upk        ( 488.7 KB)
+      Mô hình 3D   : HT_M_GMAiMuLiDuo, HT_M_GMAiMuLiDuo_Mat_Flash
+      Chuyển động  : HT_M_GMAiMuLiDuo_AnimSet_Walk
+      Loại Bá Chủ  : GM - Gao Meng (Cực Mạnh / 高猛)
+--------------------------------------------------------------------------------
+[170] Pokémon Bá Chủ : HT_M_GMHongLianKaiQi                     | File: 828079683.upk        ( 545.0 KB)
+      Mô hình 3D   : HT_M_GMHongLianKaiQi
+      Chuyển động  : HT_M_GMHongLianKaiQi_AnimSet_Walk
+      Loại Bá Chủ  : GM - Gao Meng (Cực Mạnh / 高猛)
+--------------------------------------------------------------------------------

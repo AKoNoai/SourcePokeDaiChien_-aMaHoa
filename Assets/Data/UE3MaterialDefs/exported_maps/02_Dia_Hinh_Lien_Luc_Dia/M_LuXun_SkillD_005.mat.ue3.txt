@@ -1,0 +1,2 @@
+Diffuse=T_FX_Stars_001
+Opacity=T_FX_Stars_001

@@ -1,0 +1,2 @@
+Diffuse=DM_JiaYuan_ShuiZuGuan
+Opacity=DM_JiaYuan_ShuiZuGuan_Alpha

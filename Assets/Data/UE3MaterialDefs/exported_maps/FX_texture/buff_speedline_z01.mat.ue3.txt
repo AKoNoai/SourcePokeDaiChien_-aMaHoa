@@ -1,0 +1,2 @@
+Diffuse=buff_speedline
+Opacity=buff_speedline

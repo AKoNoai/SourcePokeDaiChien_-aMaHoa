@@ -1,0 +1,14 @@
+bAnimRotationOnly = false
+TrackBoneNames[2] = { b_Root, b_liulihupan_01 }
+Sequences[1] =
+{
+    Sequences[0] = AnimSequence'HT_DaDiTu.AnimSet.HT_DaDiTu_LiuLiHuPan_Anims.AnimSequence_4'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_DaDiTu.AnimSet.HT_DaDiTu_LiuLiHuPan
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

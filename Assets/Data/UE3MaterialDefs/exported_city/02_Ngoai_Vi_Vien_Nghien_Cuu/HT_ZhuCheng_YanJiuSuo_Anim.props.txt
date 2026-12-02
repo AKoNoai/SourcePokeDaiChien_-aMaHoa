@@ -1,0 +1,20 @@
+bAnimRotationOnly = false
+TrackBoneNames[4] =
+{
+    TrackBoneNames[0] = b_Root
+    TrackBoneNames[1] = b_yanjiusuo_01
+    TrackBoneNames[2] = b_yanjiusuo_02
+    TrackBoneNames[3] = b_yanjiusuo_03
+}
+Sequences[1] =
+{
+    Sequences[0] = AnimSequence'HT_ZhuCheng.Anim.HT_ZhuCheng_YanJiuSuo_Anim.AnimSequence_0'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_ZhuCheng.Mesh.HT_ZhuCheng_YanJiuSuo
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

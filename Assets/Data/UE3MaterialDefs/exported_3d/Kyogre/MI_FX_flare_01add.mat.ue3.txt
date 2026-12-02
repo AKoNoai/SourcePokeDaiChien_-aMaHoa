@@ -1,0 +1,2 @@
+Diffuse=flare_01
+Opacity=flare_01

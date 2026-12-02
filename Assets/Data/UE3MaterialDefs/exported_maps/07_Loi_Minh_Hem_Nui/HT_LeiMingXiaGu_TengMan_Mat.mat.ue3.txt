@@ -1,0 +1,2 @@
+Diffuse=TE_LeiMingXiaGu_TengMan
+Opacity=TE_LeiMingXiaGu_TengMan_Alpha

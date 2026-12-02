@@ -1,0 +1,2 @@
+Diffuse=xulie_yan088_5x5
+Opacity=xulie_yan088_5x5

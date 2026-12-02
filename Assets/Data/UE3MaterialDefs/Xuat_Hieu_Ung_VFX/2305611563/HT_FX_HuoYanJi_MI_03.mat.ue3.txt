@@ -1,0 +1,2 @@
+Diffuse=T_FX_lichisha_xuanzhuan01
+Opacity=T_FX_lichisha_xuanzhuan01

@@ -1,0 +1,2 @@
+Diffuse=TE_ShiJieDaSai_Wujian04
+Opacity=TE_ShiJieDaSai_Wujian04_Alpha

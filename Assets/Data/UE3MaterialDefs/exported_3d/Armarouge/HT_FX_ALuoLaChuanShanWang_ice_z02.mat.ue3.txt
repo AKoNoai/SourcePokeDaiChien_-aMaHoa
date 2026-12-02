@@ -1,0 +1,2 @@
+Diffuse=HT_FX_ALuoLaChuanShanWang_shitou_z01
+Opacity=HT_FX_ALuoLaChuanShanWang_shitou_z01

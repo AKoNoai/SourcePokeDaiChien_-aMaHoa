@@ -1,0 +1,2 @@
+Diffuse=fx_blood_088
+Opacity=fx_blood_088_zhezhao

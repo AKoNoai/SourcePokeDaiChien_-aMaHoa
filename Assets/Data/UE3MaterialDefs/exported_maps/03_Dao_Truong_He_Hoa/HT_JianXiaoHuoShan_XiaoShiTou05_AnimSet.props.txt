@@ -1,0 +1,14 @@
+bAnimRotationOnly = false
+TrackBoneNames[2] = { b_Root, b_XuanFu }
+Sequences[1] =
+{
+    Sequences[0] = AnimSequence'HT_JianXiaoHuoShan.AnimSet.HT_JianXiaoHuoShan_XiaoShiTou05_AnimSet.AnimSequence_5'
+}
+UseTranslationBoneNames[0] = {}
+ForceMeshTranslationBoneNames[0] = {}
+PreviewSkelMeshName = HT_JianXiaoHuoShan.Mesh.HT_JianXiaoHuoShan_XiaoShiTou05
+BulkDataBlocks[0] = {}
+KeyFrameSize = 0
+RotationChannels = 0
+TranslationChannels = 0
+m_pBioAnimSetData = None

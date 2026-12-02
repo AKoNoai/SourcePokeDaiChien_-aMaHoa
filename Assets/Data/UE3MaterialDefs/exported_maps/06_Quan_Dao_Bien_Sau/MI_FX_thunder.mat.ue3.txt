@@ -1,0 +1,2 @@
+Diffuse=T_FX_leimingxiagu_thunder
+Opacity=T_FX_leimingxiagu_thunder_a

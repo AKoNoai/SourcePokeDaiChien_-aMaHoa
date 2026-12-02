@@ -1,0 +1,158 @@
+{
+  "elapsed_seconds": 107.16,
+  "assets_non_meta_files": 40844,
+  "assets_size_mb": 2934.9,
+  "raw_archive_files": 32773,
+  "raw_archive_size_mb": 5132.6,
+  "extension_counts_in_assets": {
+    ".png": 20029,
+    ".txt": 7229,
+    ".mat": 4749,
+    ".glb": 4623,
+    ".tga": 1577,
+    ".ogg": 1340,
+    ".json": 1198,
+    ".jpg": 29,
+    ".anim": 18,
+    ".prefab": 18,
+    ".mp3": 9,
+    ".asset": 9,
+    ".cs": 7,
+    ".unity": 4,
+    ".ttf": 4,
+    ".shader": 1
+  },
+  "guid_count": 36582,
+  "duplicate_guids": 0,
+  "orphan_metas": 0,
+  "missing_metas": 0,
+  "zero_byte_files": [
+    "Assets\\Data\\UE3MaterialDefs\\exported_city\\01_Trung_Tam_Chu_Thanh\\HT_CJ_ZhuCheng_GangXiDaoGuan_Anims.config.txt",
+    "Assets\\Data\\UE3MaterialDefs\\exported_city\\01_Trung_Tam_Chu_Thanh\\HT_CJ_ZhuCheng_GaoShiPai_Anims.config.txt",
+    "Assets\\Data\\UE3MaterialDefs\\exported_city\\01_Trung_Tam_Chu_Thanh\\HT_CJ_ZhuCheng_HuoXiDaoGuan_Anims.config.txt",
+    "Assets\\Data\\UE3MaterialDefs\\exported_city\\01_Trung_Tam_Chu_Thanh\\HT_CJ_ZhuCheng_MiJing_Anims.config.txt",
+    "Assets\\Data\\UE3MaterialDefs\\exported_city\\01_Trung_Tam_Chu_Thanh\\HT_CJ_ZhuCheng_NPC01_Anims.config.txt",
+    "Assets\\Data\\UE3MaterialDefs\\exported_city\\01_Trung_Tam_Chu_Thanh\\HT_CJ_ZhuCheng_yanjiusuo_01_Anims.config.txt",
+    "Assets\\Data\\UE3MaterialDefs\\exported_city\\01_Trung_Tam_Chu_Thanh\\HT_M_LongXiaGuai_AnimSet_Matinee.config.txt",
+    "Assets\\Data\\UE3MaterialDefs\\exported_city\\01_Trung_Tam_Chu_Thanh\\HT_ZhuCheng_gaoshipai_01_Anims.config.txt",
+    "Assets\\Data\\UE3MaterialDefs\\exported_city\\01_Trung_Tam_Chu_Thanh\\HT_ZhuCheng_gonggaoban_Anims.config.txt",
+    "Assets\\Data\\UE3MaterialDefs\\exported_city\\02_Ngoai_Vi_Vien_Nghien_Cuu\\HT_ZhuCheng_ChuanSongMen_Anim.config.txt",
+    "Assets\\Data\\UE3MaterialDefs\\exported_city\\02_Ngoai_Vi_Vien_Nghien_Cuu\\HT_ZhuCheng_gaoshipai_01_Anims.config.txt",
+    "Assets\\Data\\UE3MaterialDefs\\exported_city\\02_Ngoai_Vi_Vien_Nghien_Cuu\\HT_ZhuCheng_gonggaoban_Anims.config.txt",
+    "Assets\\Data\\UE3MaterialDefs\\exported_city\\02_Ngoai_Vi_Vien_Nghien_Cuu\\HT_ZhuCheng_YanJiuSuo_Anim.config.txt",
+    "Assets\\Data\\UE3MaterialDefs\\exported_city\\03_Dan_Cu_Va_NPC_1\\HT_M_ALuoLaSanDiShu_AnimSet.config.txt",
+    "Assets\\Data\\UE3MaterialDefs\\exported_city\\03_Dan_Cu_Va_NPC_1\\HT_M_ALuoLaSanDiShu_Matinee_AnimSet.config.txt",
+    "Assets\\Data\\UE3MaterialDefs\\exported_city\\03_Dan_Cu_Va_NPC_1\\HT_M_GaiOuKa_AnimSet_Matinee.config.txt",
+    "Assets\\Data\\UE3MaterialDefs\\exported_city\\03_Dan_Cu_Va_NPC_1\\HT_NiuDan_BaoXiang_AnimSet.config.txt",
+    "Assets\\Data\\UE3MaterialDefs\\exported_city\\03_Dan_Cu_Va_NPC_1\\HT_NPC_Chao_AnimSet.config.txt",
+    "Assets\\Data\\UE3MaterialDefs\\exported_city\\03_Dan_Cu_Va_NPC_1\\HT_NPC_ChuYin_AnimSet.config.txt",
+    "Assets\\Data\\UE3MaterialDefs\\exported_city\\03_Dan_Cu_Va_NPC_1\\HT_NPC_FaTongBoShi_AnimSet.config.txt"
+  ],
+  "glb_total": 4623,
+  "glb_broken": [],
+  "glb_external_uri": [],
+  "glb_animated_models": 1353,
+  "glb_embedded_animation_clips": 20920,
+  "yaml_checked": 4791,
+  "yaml_bad_header": [],
+  "dangling_guids": [],
+  "json_total": 1198,
+  "json_broken": [],
+  "audio_total": 1349,
+  "audio_broken": [],
+  "font_total": 4,
+  "font_broken": [],
+  "completeness_checks": {
+    "Pokemon_3D_GLB": {
+      "source": 1125,
+      "unity": 1125,
+      "pass": true
+    },
+    "Fashion_3D_GLB": {
+      "source": 172,
+      "unity": 172,
+      "pass": true
+    },
+    "Mounts_3D_GLB": {
+      "source": 32,
+      "unity": 32,
+      "pass": true
+    },
+    "Dolls_3D_GLB": {
+      "source": 25,
+      "unity": 25,
+      "pass": true
+    },
+    "Effects_3D_GLB": {
+      "source": 518,
+      "unity": 518,
+      "pass": true
+    },
+    "Maps_Complete_GLB": {
+      "source": 23,
+      "unity": 23,
+      "pass": true
+    },
+    "Stage_Pedestals_GLB": {
+      "source": 8,
+      "unity": 8,
+      "pass": true
+    },
+    "Modular_City_GLB": {
+      "source": 488,
+      "unity": 488,
+      "pass": true
+    },
+    "Modular_World_GLB": {
+      "source": 1238,
+      "unity": 1238,
+      "pass": true
+    },
+    "Exported_3D_GLB": {
+      "source": 71,
+      "unity": 71,
+      "pass": true
+    },
+    "UmodelExport_GLB": {
+      "source": 6,
+      "unity": 6,
+      "pass": true
+    },
+    "Audio_BGM_MP3": {
+      "source": 9,
+      "unity": 9,
+      "pass": true
+    },
+    "Audio_SFX_OGG": {
+      "source": 1340,
+      "unity": 1340,
+      "pass": true
+    },
+    "Fonts_TTF": {
+      "source": 4,
+      "unity": 4,
+      "pass": true
+    },
+    "Animated_GIF_Sheets": {
+      "source": 18,
+      "unity": 18,
+      "pass": true
+    },
+    "Animated_Avatar_Clips": {
+      "source": 18,
+      "unity": 18,
+      "pass": true
+    },
+    "Animated_Avatar_Prefabs": {
+      "source": 18,
+      "unity": 18,
+      "pass": true
+    },
+    "JSON_Databases_Total": {
+      "source": 24,
+      "unity": 24,
+      "pass": true
+    }
+  },
+  "all_checks_passed": true
+}
